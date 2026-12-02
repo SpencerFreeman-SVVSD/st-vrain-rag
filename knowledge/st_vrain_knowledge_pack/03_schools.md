@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-11-29T09:54:23.259313-07:00
+generated_at: 2026-12-01T22:42:18.925991-07:00
 coverage_window_days: 90
 section_title: Schools
 ---
@@ -43,14 +43,19 @@ Source: https://www.svvsd.org/schools/enrollment/
 ### Charter School Registration
 
 - Canonical URL: https://www.svvsd.org/schools/enrollment/charter-school-registration/
-- Last modified: 2026-11-19T06:46:18-07:00
+- Last modified: 2026-12-01T05:55:00-07:00
 
 Please select the school year and charter school that you wish to register with.
 Aspen Ridge Preparatory 2026-2027
+Aspen Ridge Preparatory 2027-2028
 Firestone Charter Academy 2026-2027
+Firestone Charter Academy 2027-2028
 Flagstaff Academy 2026-2027
-St. Vrain Community Montessori Enrollment
+Flagstaff Academy 2027-2028
+St. Vrain Community Montessori 2026-2027
+St. Vrain Community Montessori 2027-2028
 Twin Peaks Classical Academy 2026-2027
+Twin Peaks Classical Academy 2027-2028
 
 Source: https://www.svvsd.org/schools/enrollment/charter-school-registration/
 
@@ -129,8 +134,13 @@ Source: https://www.svvsd.org/schools/enrollment/enrollment-statistics/
 ### New Student Registration
 
 - Canonical URL: https://www.svvsd.org/schools/enrollment/new-student-registration/
-- Last modified: 2026-11-17T13:11:12-07:00
+- Last modified: 2026-12-01T09:16:36-07:00
 
+Preschool Registration
+Preschool registration for the 2027-2028 school year will be available on Dec. 8th.
+Preschoolers must be three or four years of age on or before October 1 to enroll.
+Preschool does not need to complete Open Enrollment.
+Learn more about preschool
 New Student Registration
 Online Registration is a great option for families that are new to St. Vrain Valley Schools. Parents and Guardians fill out an online application that includes information about members of the household, emergency contacts and student data. Application processing will be handled by Central Registration and notification will be sent via email as an application moves through the approval process. Processing time will vary based on time of the year and demand. Upon application approval, it is necessary for the family to contact the school(s) to complete the registration process.
 Begin the online registration process if:
@@ -143,11 +153,8 @@ Your student is 5 on or before Oct. 1 and you are registering for Kindergarten
 2027-2028 School Year K-12 Registration
 Charter School Registration
 **Please apply for open enrollment if you wish for your student to attend a school other than your neighborhood school for grades K – 12.
-Preschool does not need to Open Enroll.
+Preschool does not need to complete Open Enrollment.
 Open enrollment Application
-Preschool Registration
-Preschoolers must be three or four years of age on or before October 1 to enroll.
-Learn more about preschool
 Frequently Asked Questions
 Who?
 To be completed by the parent or legal guardian of a student who has never attended any school within St. Vrain Valley School District.
@@ -163,7 +170,7 @@ Source: https://www.svvsd.org/schools/enrollment/new-student-registration/
 ### Open Enrollment
 
 - Canonical URL: https://www.svvsd.org/schools/enrollment/open-enrollment/
-- Last modified: 2026-11-17T08:34:51-07:00
+- Last modified: 2026-12-01T05:58:05-07:00
 
 Open Enrollment
 Open Enrollment is an opportunity to request that your student attend a school of choice, which is outside of their attendance area. Students who do not live within district boundaries, but want to attend a school in St. Vrain, need to complete the Open Enrollment form.
@@ -180,6 +187,7 @@ STEP 2
 :
 Upon being offered a seat through Open Enrollment, you will need to accept that seat and then you will need to Register with that school.
 Register for 2026-2027
+Register for 2027-2028
 Frequently Asked Questions
 Who?
 Open Enrollment is an opportunity for a student to attend a school of choice which is outside of their attendance area. In district students applying to a school outside their attendance area, as well as students who do not live within district boundaries but want to attend a school in St. Vrain, need to complete the form.
@@ -202,11 +210,11 @@ https://svvsdcoc.scriborder.com/
 . The online application will go “live” at 6am on December 1st, 2026.
 Q: When will I know if my open enrollment request is approved?
 A:
-Per school board policy, December 1st, 2026 is the earliest an open enrollment application can be submitted for 2027-2028 school year. Applications are accepted on a first come, first served basis through December 16,2026. Parents will be notified by January 17, 2027 as to whether or not they have been accepted. If accepted, parents have until January 31, 2027 to accept the open enrollment spot.
-Q: It’s after December 16th, is it too late to submit an open enrollment
+Per school board policy, December 1st, 2026 is the earliest an open enrollment application can be submitted for 2027-2028 school year. Applications are accepted on a first come, first served basis through December 15, 2026. Parents will be notified by January 17, 2027 as to whether or not they have been accepted. If accepted, parents have until January 31, 2027 to accept the open enrollment spot.
+Q: It’s after December 15th, is it too late to submit an open enrollment
 application for the upcoming school year?
 A:
-While the initial open enrollment period runs from December 1st, 2026 – December 16, 2026, applications may be submitted after December 16, but they may be subject to a wait list. In addition, certain grades or special programs may not have availability.
+While the initial open enrollment period runs from December 1st, 2026 – December 15, 2026, applications may be submitted after December 15, but they may be subject to a wait list. In addition, certain grades or special programs may not have availability.
 Q: May I submit an open enrollment application to more than one school?
 A:
 Yes, you may request open enrollment at more than one St. Vrain Valley School. Each school must receive your open enrollment request and we ask you to prioritize your school choices. While you may submit applications to more than one school, your student will only be allowed to enroll (build a schedule, etc…) in one SVVSD school.

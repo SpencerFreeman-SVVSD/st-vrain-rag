@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-11-29T09:54:23.259313-07:00
+generated_at: 2026-12-01T22:42:18.925991-07:00
 coverage_window_days: 90
 section_title: Latest news and alerts
 ---
@@ -7,6 +7,21 @@ section_title: Latest news and alerts
 # Latest news and alerts
 
 ### District news
+
+### A Domino Effect for Good: Cetennial Elementary Donates 500+ Boxes of Cereal
+
+- Published: 2026-12-01T11:06:21-07:00
+- Source URL: https://www.svvsd.org/2026/12/01/a-domino-effect-for-good-cetennial-elementary-donates-500-boxes-of-cereal/
+
+In the weeks leading up to Thanksgiving, Centennial Elementary families and community members donated at least 560 boxes of cereal, to be donated to the Carbon Valley Help Center. “Our goal was 500,” said Sarah Larson, Innovation Lab Teacher, “so our community really exceeded expectations.” The project was part of Centennial Cares, a program where students use innovation and design thinking on projects that give back to the local community.
+Larson and her students had an idea: before donating, what if they could use the boxes to produce a domino effect through the entire school? “We had done something like this years ago, but there weren’t quite enough boxes to loop the entire school,” Larson said, “so our students were really motivated to try again and donate more boxes to make it a whole school event.”
+Innovation Lab students tested out the distance needed between each box, working in groups to line up all of the cereal. Then, the entire school came out from their classrooms, to very carefully line the halls. Anticipation built as students near the starting line counted down. “Three, two, one!” A selected student tipped the first box over, and off they went, speeding up through the hallways, followed closely by the cheers of students echoing after them.
+In the aftermath, Innovation Lab students collected each box, stacking them for donation. Members of the Carbon Valley Help Center were present for the domino run, cheering alongside the students, with Executive Director Anita Ray commenting that this number of donations would last through the winter holidays.
+The project embodies Centennial Elementary’s Innovation with Heart philosophy, engaging the entire school community, making a tangible difference, and having fun in the process.
+Watch a video of the domino run
+.
+
+Source: https://www.svvsd.org/2026/12/01/a-domino-effect-for-good-cetennial-elementary-donates-500-boxes-of-cereal/
 
 ### Miles Has a Story
 
@@ -260,27 +275,6 @@ These experiences prepare students for college business administration programs 
 Learn More about Longmont’s High School of Business Program
 
 Source: https://www.svvsd.org/2026/11/06/longmont-high-students-score-in-top-10-on-national-business-exams/
-
-### Second Graders Discover Science Close to Home at Sandstone Ranch
-
-- Published: 2026-11-06T13:11:40-07:00
-- Source URL: https://www.svvsd.org/2026/11/06/second-graders-discover-science-close-to-home-at-sandstone-ranch/
-
-Gathered around a container of pond water, Longmont Estates Elementary second graders leaned closer. They slowed down, watching intently as they discovered the small creatures living in the water. Along the pond’s shore, a snapping turtle sunning itself inspired another quiet gathering. Students observed in awe, careful to leave it undisturbed.
-These moments of discovery shaped a recent field trip to Sandstone Ranch, where students explored how the natural world connects to what they are learning in their classrooms.
-“This field trip connects with second grade’s study of habitats and plant and animal adaptations,” said Kyle Houghton, a second-grade teacher at Longmont Estates Elementary.
-Longmont Estates is one of 25 schools participating in the program, which is offered at no cost to schools. According to Mike O’Toole, St. Vrain Valley Schools’ science coordinator, more than 12,000 second graders have participated over the past 15 years. The experience gives students an opportunity to explore the natural resources within their own community, supported by City of Longmont volunteers who share their time and love of nature.
-Students rotated through four stations, each offering a different way to investigate the landscape and the living things that depend on it.
-At the water station, students examined pond life and learned how wildlife populations can provide clues about water quality. A container of pond water became an opportunity to pause, look closely, and discover life they might otherwise have overlooked.
-Another station connected the landscape to the area’s geological history. Students learned about Sandstone Ranch’s rock formations while practicing their cardinal directions with the help of a memorable phrase: “Never Eat Soggy Waffles.”
-Binoculars offered a closer look at another part of the habitat. Students searched for bird nests in trees and along cliffs, learning how birds build shelters and use the landscape to meet their needs.
-At the barn and surrounding fields, students considered what life might have been like when the area was settled and explored ways to find food. They learned how different types of scat can help identify and track animals, swept nets through the grass to catch grasshoppers, and had the opportunity to try commercially prepared, cooked and seasoned crickets.
-For many, tasting a cricket was simply a chance to try something new. A few particularly enthusiastic students enjoyed the experience enough to ask for more.
-Throughout the day, volunteers helped students connect their discoveries to a larger understanding of the environment, encouraging them to observe carefully and respect the wildlife around them. O’Toole emphasized his appreciation for the volunteers and the value of helping children explore the community they call home.
-For the second graders, that exploration brought classroom science into focus. Whether peering into pond water, locating a nest through binoculars, or quietly watching a turtle, students experienced the joy of discovering how much there is to learn close to home.
-See the photo album
-
-Source: https://www.svvsd.org/2026/11/06/second-graders-discover-science-close-to-home-at-sandstone-ranch/
 
 ### District alerts
 

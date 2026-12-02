@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-11-29T09:54:23.259313-07:00
+generated_at: 2026-12-01T22:42:18.925991-07:00
 source_count: 8
 source_urls:
   - https://www.svvsd.org/wp-sitemap.xml
@@ -491,6 +491,21 @@ Source: https://www.svvsd.org/about/district-overview/awards-recognitions/
 
 ### District news
 
+### A Domino Effect for Good: Cetennial Elementary Donates 500+ Boxes of Cereal
+
+- Published: 2026-12-01T11:06:21-07:00
+- Source URL: https://www.svvsd.org/2026/12/01/a-domino-effect-for-good-cetennial-elementary-donates-500-boxes-of-cereal/
+
+In the weeks leading up to Thanksgiving, Centennial Elementary families and community members donated at least 560 boxes of cereal, to be donated to the Carbon Valley Help Center. “Our goal was 500,” said Sarah Larson, Innovation Lab Teacher, “so our community really exceeded expectations.” The project was part of Centennial Cares, a program where students use innovation and design thinking on projects that give back to the local community.
+Larson and her students had an idea: before donating, what if they could use the boxes to produce a domino effect through the entire school? “We had done something like this years ago, but there weren’t quite enough boxes to loop the entire school,” Larson said, “so our students were really motivated to try again and donate more boxes to make it a whole school event.”
+Innovation Lab students tested out the distance needed between each box, working in groups to line up all of the cereal. Then, the entire school came out from their classrooms, to very carefully line the halls. Anticipation built as students near the starting line counted down. “Three, two, one!” A selected student tipped the first box over, and off they went, speeding up through the hallways, followed closely by the cheers of students echoing after them.
+In the aftermath, Innovation Lab students collected each box, stacking them for donation. Members of the Carbon Valley Help Center were present for the domino run, cheering alongside the students, with Executive Director Anita Ray commenting that this number of donations would last through the winter holidays.
+The project embodies Centennial Elementary’s Innovation with Heart philosophy, engaging the entire school community, making a tangible difference, and having fun in the process.
+Watch a video of the domino run
+.
+
+Source: https://www.svvsd.org/2026/12/01/a-domino-effect-for-good-cetennial-elementary-donates-500-boxes-of-cereal/
+
 ### Miles Has a Story
 
 - Published: 2026-11-20T11:54:42-07:00
@@ -744,27 +759,6 @@ Learn More about Longmont’s High School of Business Program
 
 Source: https://www.svvsd.org/2026/11/06/longmont-high-students-score-in-top-10-on-national-business-exams/
 
-### Second Graders Discover Science Close to Home at Sandstone Ranch
-
-- Published: 2026-11-06T13:11:40-07:00
-- Source URL: https://www.svvsd.org/2026/11/06/second-graders-discover-science-close-to-home-at-sandstone-ranch/
-
-Gathered around a container of pond water, Longmont Estates Elementary second graders leaned closer. They slowed down, watching intently as they discovered the small creatures living in the water. Along the pond’s shore, a snapping turtle sunning itself inspired another quiet gathering. Students observed in awe, careful to leave it undisturbed.
-These moments of discovery shaped a recent field trip to Sandstone Ranch, where students explored how the natural world connects to what they are learning in their classrooms.
-“This field trip connects with second grade’s study of habitats and plant and animal adaptations,” said Kyle Houghton, a second-grade teacher at Longmont Estates Elementary.
-Longmont Estates is one of 25 schools participating in the program, which is offered at no cost to schools. According to Mike O’Toole, St. Vrain Valley Schools’ science coordinator, more than 12,000 second graders have participated over the past 15 years. The experience gives students an opportunity to explore the natural resources within their own community, supported by City of Longmont volunteers who share their time and love of nature.
-Students rotated through four stations, each offering a different way to investigate the landscape and the living things that depend on it.
-At the water station, students examined pond life and learned how wildlife populations can provide clues about water quality. A container of pond water became an opportunity to pause, look closely, and discover life they might otherwise have overlooked.
-Another station connected the landscape to the area’s geological history. Students learned about Sandstone Ranch’s rock formations while practicing their cardinal directions with the help of a memorable phrase: “Never Eat Soggy Waffles.”
-Binoculars offered a closer look at another part of the habitat. Students searched for bird nests in trees and along cliffs, learning how birds build shelters and use the landscape to meet their needs.
-At the barn and surrounding fields, students considered what life might have been like when the area was settled and explored ways to find food. They learned how different types of scat can help identify and track animals, swept nets through the grass to catch grasshoppers, and had the opportunity to try commercially prepared, cooked and seasoned crickets.
-For many, tasting a cricket was simply a chance to try something new. A few particularly enthusiastic students enjoyed the experience enough to ask for more.
-Throughout the day, volunteers helped students connect their discoveries to a larger understanding of the environment, encouraging them to observe carefully and respect the wildlife around them. O’Toole emphasized his appreciation for the volunteers and the value of helping children explore the community they call home.
-For the second graders, that exploration brought classroom science into focus. Whether peering into pond water, locating a nest through binoculars, or quietly watching a turtle, students experienced the joy of discovering how much there is to learn close to home.
-See the photo album
-
-Source: https://www.svvsd.org/2026/11/06/second-graders-discover-science-close-to-home-at-sandstone-ranch/
-
 ### District alerts
 
 No recent alert items were found within the configured coverage window.
@@ -808,14 +802,19 @@ Source: https://www.svvsd.org/schools/enrollment/
 ### Charter School Registration
 
 - Canonical URL: https://www.svvsd.org/schools/enrollment/charter-school-registration/
-- Last modified: 2026-11-19T06:46:18-07:00
+- Last modified: 2026-12-01T05:55:00-07:00
 
 Please select the school year and charter school that you wish to register with.
 Aspen Ridge Preparatory 2026-2027
+Aspen Ridge Preparatory 2027-2028
 Firestone Charter Academy 2026-2027
+Firestone Charter Academy 2027-2028
 Flagstaff Academy 2026-2027
-St. Vrain Community Montessori Enrollment
+Flagstaff Academy 2027-2028
+St. Vrain Community Montessori 2026-2027
+St. Vrain Community Montessori 2027-2028
 Twin Peaks Classical Academy 2026-2027
+Twin Peaks Classical Academy 2027-2028
 
 Source: https://www.svvsd.org/schools/enrollment/charter-school-registration/
 
@@ -894,8 +893,13 @@ Source: https://www.svvsd.org/schools/enrollment/enrollment-statistics/
 ### New Student Registration
 
 - Canonical URL: https://www.svvsd.org/schools/enrollment/new-student-registration/
-- Last modified: 2026-11-17T13:11:12-07:00
+- Last modified: 2026-12-01T09:16:36-07:00
 
+Preschool Registration
+Preschool registration for the 2027-2028 school year will be available on Dec. 8th.
+Preschoolers must be three or four years of age on or before October 1 to enroll.
+Preschool does not need to complete Open Enrollment.
+Learn more about preschool
 New Student Registration
 Online Registration is a great option for families that are new to St. Vrain Valley Schools. Parents and Guardians fill out an online application that includes information about members of the household, emergency contacts and student data. Application processing will be handled by Central Registration and notification will be sent via email as an application moves through the approval process. Processing time will vary based on time of the year and demand. Upon application approval, it is necessary for the family to contact the school(s) to complete the registration process.
 Begin the online registration process if:
@@ -908,11 +912,8 @@ Your student is 5 on or before Oct. 1 and you are registering for Kindergarten
 2027-2028 School Year K-12 Registration
 Charter School Registration
 **Please apply for open enrollment if you wish for your student to attend a school other than your neighborhood school for grades K – 12.
-Preschool does not need to Open Enroll.
+Preschool does not need to complete Open Enrollment.
 Open enrollment Application
-Preschool Registration
-Preschoolers must be three or four years of age on or before October 1 to enroll.
-Learn more about preschool
 Frequently Asked Questions
 Who?
 To be completed by the parent or legal guardian of a student who has never attended any school within St. Vrain Valley School District.
@@ -928,7 +929,7 @@ Source: https://www.svvsd.org/schools/enrollment/new-student-registration/
 ### Open Enrollment
 
 - Canonical URL: https://www.svvsd.org/schools/enrollment/open-enrollment/
-- Last modified: 2026-11-17T08:34:51-07:00
+- Last modified: 2026-12-01T05:58:05-07:00
 
 Open Enrollment
 Open Enrollment is an opportunity to request that your student attend a school of choice, which is outside of their attendance area. Students who do not live within district boundaries, but want to attend a school in St. Vrain, need to complete the Open Enrollment form.
@@ -945,6 +946,7 @@ STEP 2
 :
 Upon being offered a seat through Open Enrollment, you will need to accept that seat and then you will need to Register with that school.
 Register for 2026-2027
+Register for 2027-2028
 Frequently Asked Questions
 Who?
 Open Enrollment is an opportunity for a student to attend a school of choice which is outside of their attendance area. In district students applying to a school outside their attendance area, as well as students who do not live within district boundaries but want to attend a school in St. Vrain, need to complete the form.
@@ -967,11 +969,11 @@ https://svvsdcoc.scriborder.com/
 . The online application will go “live” at 6am on December 1st, 2026.
 Q: When will I know if my open enrollment request is approved?
 A:
-Per school board policy, December 1st, 2026 is the earliest an open enrollment application can be submitted for 2027-2028 school year. Applications are accepted on a first come, first served basis through December 16,2026. Parents will be notified by January 17, 2027 as to whether or not they have been accepted. If accepted, parents have until January 31, 2027 to accept the open enrollment spot.
-Q: It’s after December 16th, is it too late to submit an open enrollment
+Per school board policy, December 1st, 2026 is the earliest an open enrollment application can be submitted for 2027-2028 school year. Applications are accepted on a first come, first served basis through December 15, 2026. Parents will be notified by January 17, 2027 as to whether or not they have been accepted. If accepted, parents have until January 31, 2027 to accept the open enrollment spot.
+Q: It’s after December 15th, is it too late to submit an open enrollment
 application for the upcoming school year?
 A:
-While the initial open enrollment period runs from December 1st, 2026 – December 16, 2026, applications may be submitted after December 16, but they may be subject to a wait list. In addition, certain grades or special programs may not have availability.
+While the initial open enrollment period runs from December 1st, 2026 – December 15, 2026, applications may be submitted after December 15, but they may be subject to a wait list. In addition, certain grades or special programs may not have availability.
 Q: May I submit an open enrollment application to more than one school?
 A:
 Yes, you may request open enrollment at more than one St. Vrain Valley School. Each school must receive your open enrollment request and we ask you to prioritize your school choices. While you may submit applications to more than one school, your student will only be allowed to enroll (build a schedule, etc…) in one SVVSD school.
@@ -2679,7 +2681,7 @@ Source: https://www.svvsd.org/departments/assessment-curriculum-instruction/curr
 ### Spring 2027 eCredit Recovery
 
 - Canonical URL: https://www.svvsd.org/departments/assessment-curriculum-instruction/curriculum/elearning/ecredit-recovery/spring-ecredit-recovery26/
-- Last modified: 2026-09-30T14:13:44-06:00
+- Last modified: 2026-11-30T13:23:27-07:00
 
 Overview
 Students who have failed specific core course have another opportunity for success through the SVVSD eCredit Recovery Program. St. Vrain Valley School District offers this hybrid credit recovery program that allows students to recover credit by retaking only the concepts in which they were previously unsuccessful through a blended learning model
@@ -2704,21 +2706,24 @@ Tuesday/Thursdays from 3:00 – 5:00pm
 for
 10 Weeks
 at the following locations:
-Frederick High School
--TBD
-Longmont High School
-– TBD
+Erie HS
+– English, Social Studies, Health, & PF
+Frederick HS
+– English, Social Studies, Math, Science, Health, & PFL
+Longmont HS
+– English, Social Studies, Health, & PF
 Lyons HS
-– TBD
-Lyons HS will be held on Wednesdays & Thursdays from 2:50-4:50.
-Mead High School
-– TBD
-Niwot High School
-– TBD
-Silver Creek High School
-– TBD
-Skyline High School
-– TBD
+– English, Social Studies, Math, Science, Health, & PFL
+Mead HS
+– English, Social Studies, Math, Science, Health, & PFL
+Mead HS will be held on Mondays & Thursdays from 3:00 – 5:00 PM
+.
+Niwot HS
+– English, Social Studies, Math, Health, & PFL
+Silver Creek HS
+– Math, Health, & PFL
+Skyline HS
+– English, Social Studies, Math, Health, & PFL
 If the location you would like attend is
 FULL
 please CLICK HERE to fill out the waitlist.
@@ -2732,7 +2737,7 @@ Communication from the eLearning office and/or the eCredit teacher will make stu
 please watch your email for notifications of these changes
 . Thanks in advance for your understanding!
 Required Parent/Guardian Orientation:
-ONLINE Parent Orientation will be REQUIRED for ALL PARENTS that have a student enrolled in the Spring 2026 eCredit Session. This orientation is a video and
+ONLINE Parent Orientation will be REQUIRED for ALL PARENTS that have a student enrolled in the Spring 2027 eCredit Session. This orientation is a video and
 can be found here for English
 and
 aqui para espanol
@@ -2744,16 +2749,15 @@ $150/course = 0.5 credits
 $75/course= 0.5 credits ONLY IF your student is approved for Education Benefits. Must be on file with your home high school.
 SENIORS ONLY Early bird registration
 – $75/course for seniors who register between
-Dec. 15 – Jan. 11
+Dec. 14 – Jan. 11
 for a course that student has received an F on their transcript.
 Please ONLY REGISTER your student for ONE COURSE at a attime.
-If a student finishes their 1st course ON or BEFORE Thursday, March 24th, 2026 they will be given a link to register for a 2nd course and receive a discounted rate. ($75/$40). If you do register for a
+If a student finishes their 1st course ON or BEFORE Thursday, March 11th, 2027 they will be given a link to register for a 2nd course and receive a discounted rate. ($75/$40). If you do register for a
 2nd course
 , we will
 automatically refund
 the fees and you will need to register again once the 1st course within our timeline.
-Spring 2027 Registration
-Our Next Session: Summer 2026 –
+Our Next Session: Summer 2027 –
 CLICK HERE
 for more information.
 
@@ -8862,7 +8866,7 @@ Source: https://www.svvsd.org/departments/early-childhood/preschool/2026-2027-pr
 ### 2027-2028 Preschool Registration
 
 - Canonical URL: https://www.svvsd.org/departments/early-childhood/preschool/2027-2028-preschool-registration/
-- Last modified: 2026-11-23T10:30:44-07:00
+- Last modified: 2026-12-01T08:41:10-07:00
 
 High-Quality Preschool Programs in St. Vrain
 St. Vrain Valley Schools offers high-quality preschool programs across the district that support children’s learning, growth, and connection to their school community. Families can choose from half-day morning and afternoon sessions, with full-day programs available at select schools.
@@ -8932,17 +8936,17 @@ Highlands Elementary
 Morning session (8:55-11:35 a.m.)
 Afternoon session (12:55-3:35 p.m.)
 Red Hawk Elementary
-Morning session (8:55-11:35 a.m.)
-Afternoon session (12:50-3:30 p.m.)
+Morning session (8:55-11:55 a.m.)
+Afternoon session (12:30-3:30 p.m.)
 Full-day session (8:55 a.m. – 3:30 p.m.)
 Soaring Heights PK-8
-Morning session (8:40-11:20 a.m.)
-Afternoon session (12:30-3:10 p.m.)
+Morning session (8:15-11:15 a.m.)
+Afternoon session (11:45-2:45 p.m.)
 Full-day session (8:40 a.m. – 3:10 p.m.)
 Frederick
 Grand View Elementary
-Morning session (9:00-11:40 a.m.)
-Afternoon session (1:00-3:40 p.m.)
+Morning session (8:55-11:55 a.m.)
+Afternoon session (12:35-3:35 p.m.)
 Full-day session (9:00 a.m. – 3:40 p.m.)
 Spark! Discovery Preschool
 Morning session (8:30-11:30 a.m.)
@@ -8960,8 +8964,8 @@ Burlington Elementary
 Morning session (8:25-11:25 a.m.)
 Afternoon session (12:10-3:10 p.m.)
 Central Elementary
-Morning session (8:35-11:15 a.m.)
-Afternoon session (12:20-3:00 p.m.)
+Morning session (8:30-11:30 a.m.)
+Afternoon session (12:00-3:00 p.m.)
 Columbine Elementary
 Full-day session (8:30 a.m. – 3:00 p.m.)
 Eagle Crest Elementary
@@ -8979,8 +8983,8 @@ Morning session (8:20-11:00 a.m.)
 Afternoon session (12:20-3:00 p.m.)
 Full-day session (8:20 a.m. – 3:00 p.m.)
 Mountain View Elementary
-Morning session (8:25-11:05 a.m.)
-Afternoon session (12:20-3:00 p.m.)
+Morning session (8:10-11:10 a.m.)
+Afternoon session (12:10-3:10 p.m.)
 Full-day session (8:25 a.m. – 3:00 p.m.)
 Northridge Elementary
 Morning session (8:15-11:15 a.m.)
@@ -9000,8 +9004,8 @@ Morning session (8:25-11:25 a.m.)
 Afternoon session (12:25-3:25 p.m.)
 Full-day session (8:25 a.m. – 3:25 p.m.)
 Mead Elementary
-Morning session (8:45-11:25 a.m.)
-Afternoon session (12:45-3:25 p.m.)
+Morning session (8:45-11:45 a.m.)
+Afternoon session (12:25-3:25 p.m.)
 Niwot
 Niwot Elementary
 Morning session (9:00-11:40 a.m.)
@@ -10532,7 +10536,7 @@ Source: https://www.svvsd.org/departments/human-resources/benefits/welcome-to-st
 ### Current Employees
 
 - Canonical URL: https://www.svvsd.org/departments/human-resources/current-employees/
-- Last modified: 2026-11-17T13:38:50-07:00
+- Last modified: 2026-12-01T10:41:53-07:00
 
 Current Staff Resources
 Current St. Vrain Valley Schools employees can access a variety of resources and information to support them throughout the school year. Find important calendars, salary schedules, benefits information, professional development resources, employee forms and more below.
@@ -10555,8 +10559,8 @@ Lateral Moves
 Guidelines
 How to Check Original Teacher Licensure
 How to View My OPD Transcript
+Lateral Moves Portal
 Lateral Moves User Guide
-Request Form
 FAQs
 Request a Sub
 Licensure Information
@@ -11204,7 +11208,7 @@ Source: https://www.svvsd.org/departments/human-resources/new-employee-informati
 ### Certified Employees
 
 - Canonical URL: https://www.svvsd.org/departments/human-resources/new-employee-information/certified-employees/
-- Last modified: 2026-11-17T13:35:44-07:00
+- Last modified: 2026-12-01T10:40:36-07:00
 
 New Employee Information
 Congratulations on your new position with St. Vrain Valley Schools!
@@ -11231,8 +11235,8 @@ Lateral Moves
 Guidelines
 How to Check Original Teacher Licensure
 How to View My OPD Transcript
+Lateral Moves Portal
 Lateral Moves User Guideline
-Request Form
 FAQs
 Professional Development
 St. Vrain Valley Schools provides ongoing educational support for certified, administrative and classified personnel, offering over 40 low cost continuing education classes each semester. For more information regarding Professional Development visit
@@ -18131,7 +18135,7 @@ Source: https://www.svvsd.org/departments/student-services/student-support-servi
 ### Supporting LGBTQ Students
 
 - Canonical URL: https://www.svvsd.org/departments/student-services/supporting-lgbtq-students/
-- Last modified: 2026-04-24T13:48:49-06:00
+- Last modified: 2026-11-30T15:42:22-07:00
 
 In St. Vrain Valley Schools, our unwavering commitment lies in prioritizing the safety and well-being of all students. Fostering the development of a child into a healthy and productive young adult is a very complex and multifaceted endeavor. To ensure that we are creating an environment that will best serve our students, we partner very closely with parents and families to understand and meet the needs of every child. Working collaboratively with students, parents, teachers, coaches, and child development experts, we serve our community by providing a positive, enriching environment that will help every student reach their highest academic potential.
 St. Vrain Anti-Discrimination Policies
@@ -18147,7 +18151,7 @@ Curriculum development and review
 Student support
 Parent and community education
 Local LGBTQIA+ Resources for Parents
-Out Boulder County
+Rocky Mountain Equality Center
 Human Rights Campaign
 Additional Community Resources
 
@@ -22362,72 +22366,6 @@ Rating Source: Rating based on 1-Year Performance Report
 
 Source: https://www.cde.state.co.us/schoolview/frameworks/official/0470/
 
-### Accreditation Contract Plain Text
-
-- Canonical URL: https://ed.cde.state.co.us/accountability/accreditationcontractplaintext/
-
-Accreditation Contract Plain Text
-Return to:
-District Accreditation Contract page
-Performance Frameworks site
-Colorado State Board of Education - School District Accreditation Contract
-District Name
-District Accreditation Rating:
-Final Rating
-Year
-1. Parties
-2. Length of Contract
-3. Renegotiation
-4. Attainment on Performance Indicators
-5. Adoption and Implementation of District Plan
-6. Accreditation of Public Schools and Adoption and Implementation of School Plans
-7. Accreditation of Online Schools
-8. Consequences of Continued Low Performance
-9. Substantial and Good-Faith Compliance with Applicable Statutes, Regulations, and Department Policies and Procedures
-10. Consequences for Non-Compliance
-11. Monitoring Compliance with Contract
-12. Signatures
-This contract is between the local school board for (
-District Name
-), hereinafter referred to as the District, and the Colorado State Board of Education, hereinafter referred to as the State Board, to administer accreditation in accordance with part 2 of article 11 of title 22 and 1 CCR 301-1.
-This accreditation contract shall have a term of one year.
-The contract may be renegotiated at any time by the parties, based upon appropriate and reasonable changes in circumstances upon which the original terms of the contract were based.
-The District will be responsible for overseeing the academic programs offered in its schools and ensuring that those programs meet or exceed state and local expectations for levels of attainment on the statewide performance indicators, as specified in 1 CCR 301-1.
-The District shall create, adopt and implement article, plan type, as required by the Colorado Department of Education (Department), in accordance with the time frames specified in 1 CCR 301-1. Said plan will conform to all of the requirements specified in 1 CCR 301-1.
-The District will implement a system of accrediting all of its schools, as described in section 22-11-307, C.R.S., which may include measures specifically for those schools that have been designated as Alternative Education Campuses, in accordance with the provisions of 1 CCR 301-57. The District will ensure that plans are implemented for each school in compliance with the requirements of the State Board pursuant to 1 CCR 301-1.
-The District will implement a system of accrediting its online schools, as defined in section 22-30.7-102(9.5), C.R.S. This system shall adhere to section 22-11-307, C.R.S., including a review of the online school’s alignment to the quality standards outlined in section 22-30.7-105(3)(b), C.R.S., and compliance with statutory or regulatory requirements, in accordance with section 22-30.7-103(3)(m), C.R.S.
-If District is on clock or on watch
-If a District continues to perform at a level that results in being Accredited with a Priority Improvement Plan or Turnaround Plan, the State Board must direct the District to take significant action, in accordance with section 22-11-209, C.R.S. For purposes of calculating whether a district has been Accredited with Priority Improvement or Accredited with Turnaround Plan for a number of years, as described in section 22-11-207(4), C.R.S., the Department will exclude the 2020, 2021 and 2022 accreditation ratings, as required by subsection 22-11-207(4)(c), C.R.S. The Department will treat the 2023 accreditation ratings as if they were consecutive to the 2019 accreditation ratings.
-If any schools are on clock or watch
-Schools that continue to perform at a level that results in being required to adopt a Priority Improvement or Turnaround Plan will be subject to restructuring or closure, in accordance with the provisions of section 22-11-210, C.R.S. For purposes of calculating whether a public school has been required to implement a Priority Improvement or Turnaround Plan for a number of years, as described in section 22-11-210(1)(d)(II), C.R.S., the Department will exclude the 2020, 2021 and 2022 school plan type assignments, as required by section 22-11-210(2.6)(a), C.R.S. The Department will treat the 2023 school plan type assignments as if they were consecutive to the 2019 school plan type assignments.
-If district or school has active directed action from SBE
-The district is expected to continue implementation of the State Board directed action for [district, school names], in accordance with section 22-11-209 and/or section 22-11-210, C.R.S.
-The specifics of the order(s) can be viewed here
-.
-The District and the District’s public schools will substantially comply with all statutory and regulatory requirements applicable to the District and District’s public schools and all Department policies and procedures applicable to the District and District’s public schools, including, but not limited to, the following:
-Provisions of article 44 of title 22 concerning budget and financial policies and procedures;
-Provisions of article 45 of title 22 concerning accounting and financial reporting;
-Provisions of section 22-32-109.1, C.R.S., concerning school safety and the Gun-Free Schools Act, 20 U.S.C. 7961;
-Provisions of section 22-7-1013(8), C.R.S., concerning statewide assessments, including that:
-The District and District’s public schools will not impose negative consequences—including prohibiting school attendance, imposing an unexcused absence, or prohibiting participation in extracurricular activities—on a student or parent if the parent excuses his or her student from participating in a statewide assessment. If a parent excuses his or her student from participating in a statewide assessment, the District and the District’s public schools will not prohibit the student from participating in an activity, or receiving any other form of reward the District or District’s public schools provide to students for participating in the statewide assessment; and
-The District and District’s public schools will not impose an unreasonable burden or requirement on a student that would discourage the student from taking a statewide assessment or encourage the student’s parent to excuse the student from taking the statewide assessment.
-If the Department has reason to believe that the District is not in substantial compliance with one or more of the statutory or regulatory requirements applicable to the District, the Department shall notify the District that it has ninety (90) days after the date of notice to come into compliance. If, at the end of the ninety-day period, the Department finds the District is not substantially in compliance with the applicable statutory or regulatory requirements, meaning that the District has not yet taken the necessary measures to ensure that it meets the applicable legal requirements as soon as practicable, the District may be subject to the interventions specified in sections 22-11-207 through 22-11-210, C.R.S. If the District has failed to comply with the provisions of article 44 of title 22 or article 45 of title 22, the District does not remedy the noncompliance within ninety (90) days and loss of accreditation is required to protect the interests of the students and parents of students enrolled in the District public schools, the Department may recommend to the State Board that the State Board remove the District’s accreditation.
-If the Department determines that the District has substantially failed to meet requirements specified in this accreditation contract and that immediate action is required to protect the interests of the students and parents of students enrolled in the District’s public schools, the Department may lower the District’s accreditation category.
-For purposes of monitoring the District’s compliance with this contract, the Department may require the District to provide information or may conduct site visits as needed.
-Local School Board President
-: Signature and Date Signed
-District Superintendent
-- Signature and Date Signed
-Commissioner of the Colorado Department of Education
-- Signature and Date Signed
-Colorado State Board of Education Chairman
-- Signature and Date Signed
-Return to:
-District Accreditation Contract page
-Performance Frameworks site
-
-Source: https://ed.cde.state.co.us/accountability/accreditationcontractplaintext/
-
 ### Latest official district performance framework PDF
 
 - Document URL: https://cedar2.cde.state.co.us/documents/DPF2025/Official/0470-1-Year-Official.pdf
@@ -22994,7 +22932,7 @@ Source: https://cedar2.cde.state.co.us/documents/DPF2025/Official/0470-1-Year-Of
 - Board year index pages: 2
 - Board meeting entries: 81
 - Financial transparency pages: 8
-- CDE pages: 3
+- CDE pages: 2
 - Referenced documents: 25
 
 ### Referenced documents

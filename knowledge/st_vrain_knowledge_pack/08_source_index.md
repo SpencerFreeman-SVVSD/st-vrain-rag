@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-11-29T09:54:23.259313-07:00
+generated_at: 2026-12-01T22:42:18.925991-07:00
 coverage_window_days: 90
 section_title: Source Index
 ---
@@ -26,7 +26,7 @@ section_title: Source Index
 - Board year index pages: 2
 - Board meeting entries: 81
 - Financial transparency pages: 8
-- CDE pages: 3
+- CDE pages: 2
 - Referenced documents: 25
 
 ### Referenced documents

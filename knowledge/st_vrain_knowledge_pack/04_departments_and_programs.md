@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-11-29T09:54:23.259313-07:00
+generated_at: 2026-12-01T22:42:18.925991-07:00
 coverage_window_days: 90
 section_title: Departments and programs
 ---
@@ -1241,7 +1241,7 @@ Source: https://www.svvsd.org/departments/assessment-curriculum-instruction/curr
 ### Spring 2027 eCredit Recovery
 
 - Canonical URL: https://www.svvsd.org/departments/assessment-curriculum-instruction/curriculum/elearning/ecredit-recovery/spring-ecredit-recovery26/
-- Last modified: 2026-09-30T14:13:44-06:00
+- Last modified: 2026-11-30T13:23:27-07:00
 
 Overview
 Students who have failed specific core course have another opportunity for success through the SVVSD eCredit Recovery Program. St. Vrain Valley School District offers this hybrid credit recovery program that allows students to recover credit by retaking only the concepts in which they were previously unsuccessful through a blended learning model
@@ -1266,21 +1266,24 @@ Tuesday/Thursdays from 3:00 – 5:00pm
 for
 10 Weeks
 at the following locations:
-Frederick High School
--TBD
-Longmont High School
-– TBD
+Erie HS
+– English, Social Studies, Health, & PF
+Frederick HS
+– English, Social Studies, Math, Science, Health, & PFL
+Longmont HS
+– English, Social Studies, Health, & PF
 Lyons HS
-– TBD
-Lyons HS will be held on Wednesdays & Thursdays from 2:50-4:50.
-Mead High School
-– TBD
-Niwot High School
-– TBD
-Silver Creek High School
-– TBD
-Skyline High School
-– TBD
+– English, Social Studies, Math, Science, Health, & PFL
+Mead HS
+– English, Social Studies, Math, Science, Health, & PFL
+Mead HS will be held on Mondays & Thursdays from 3:00 – 5:00 PM
+.
+Niwot HS
+– English, Social Studies, Math, Health, & PFL
+Silver Creek HS
+– Math, Health, & PFL
+Skyline HS
+– English, Social Studies, Math, Health, & PFL
 If the location you would like attend is
 FULL
 please CLICK HERE to fill out the waitlist.
@@ -1294,7 +1297,7 @@ Communication from the eLearning office and/or the eCredit teacher will make stu
 please watch your email for notifications of these changes
 . Thanks in advance for your understanding!
 Required Parent/Guardian Orientation:
-ONLINE Parent Orientation will be REQUIRED for ALL PARENTS that have a student enrolled in the Spring 2026 eCredit Session. This orientation is a video and
+ONLINE Parent Orientation will be REQUIRED for ALL PARENTS that have a student enrolled in the Spring 2027 eCredit Session. This orientation is a video and
 can be found here for English
 and
 aqui para espanol
@@ -1306,16 +1309,15 @@ $150/course = 0.5 credits
 $75/course= 0.5 credits ONLY IF your student is approved for Education Benefits. Must be on file with your home high school.
 SENIORS ONLY Early bird registration
 – $75/course for seniors who register between
-Dec. 15 – Jan. 11
+Dec. 14 – Jan. 11
 for a course that student has received an F on their transcript.
 Please ONLY REGISTER your student for ONE COURSE at a attime.
-If a student finishes their 1st course ON or BEFORE Thursday, March 24th, 2026 they will be given a link to register for a 2nd course and receive a discounted rate. ($75/$40). If you do register for a
+If a student finishes their 1st course ON or BEFORE Thursday, March 11th, 2027 they will be given a link to register for a 2nd course and receive a discounted rate. ($75/$40). If you do register for a
 2nd course
 , we will
 automatically refund
 the fees and you will need to register again once the 1st course within our timeline.
-Spring 2027 Registration
-Our Next Session: Summer 2026 –
+Our Next Session: Summer 2027 –
 CLICK HERE
 for more information.
 
@@ -7424,7 +7426,7 @@ Source: https://www.svvsd.org/departments/early-childhood/preschool/2026-2027-pr
 ### 2027-2028 Preschool Registration
 
 - Canonical URL: https://www.svvsd.org/departments/early-childhood/preschool/2027-2028-preschool-registration/
-- Last modified: 2026-11-23T10:30:44-07:00
+- Last modified: 2026-12-01T08:41:10-07:00
 
 High-Quality Preschool Programs in St. Vrain
 St. Vrain Valley Schools offers high-quality preschool programs across the district that support children’s learning, growth, and connection to their school community. Families can choose from half-day morning and afternoon sessions, with full-day programs available at select schools.
@@ -7494,17 +7496,17 @@ Highlands Elementary
 Morning session (8:55-11:35 a.m.)
 Afternoon session (12:55-3:35 p.m.)
 Red Hawk Elementary
-Morning session (8:55-11:35 a.m.)
-Afternoon session (12:50-3:30 p.m.)
+Morning session (8:55-11:55 a.m.)
+Afternoon session (12:30-3:30 p.m.)
 Full-day session (8:55 a.m. – 3:30 p.m.)
 Soaring Heights PK-8
-Morning session (8:40-11:20 a.m.)
-Afternoon session (12:30-3:10 p.m.)
+Morning session (8:15-11:15 a.m.)
+Afternoon session (11:45-2:45 p.m.)
 Full-day session (8:40 a.m. – 3:10 p.m.)
 Frederick
 Grand View Elementary
-Morning session (9:00-11:40 a.m.)
-Afternoon session (1:00-3:40 p.m.)
+Morning session (8:55-11:55 a.m.)
+Afternoon session (12:35-3:35 p.m.)
 Full-day session (9:00 a.m. – 3:40 p.m.)
 Spark! Discovery Preschool
 Morning session (8:30-11:30 a.m.)
@@ -7522,8 +7524,8 @@ Burlington Elementary
 Morning session (8:25-11:25 a.m.)
 Afternoon session (12:10-3:10 p.m.)
 Central Elementary
-Morning session (8:35-11:15 a.m.)
-Afternoon session (12:20-3:00 p.m.)
+Morning session (8:30-11:30 a.m.)
+Afternoon session (12:00-3:00 p.m.)
 Columbine Elementary
 Full-day session (8:30 a.m. – 3:00 p.m.)
 Eagle Crest Elementary
@@ -7541,8 +7543,8 @@ Morning session (8:20-11:00 a.m.)
 Afternoon session (12:20-3:00 p.m.)
 Full-day session (8:20 a.m. – 3:00 p.m.)
 Mountain View Elementary
-Morning session (8:25-11:05 a.m.)
-Afternoon session (12:20-3:00 p.m.)
+Morning session (8:10-11:10 a.m.)
+Afternoon session (12:10-3:10 p.m.)
 Full-day session (8:25 a.m. – 3:00 p.m.)
 Northridge Elementary
 Morning session (8:15-11:15 a.m.)
@@ -7562,8 +7564,8 @@ Morning session (8:25-11:25 a.m.)
 Afternoon session (12:25-3:25 p.m.)
 Full-day session (8:25 a.m. – 3:25 p.m.)
 Mead Elementary
-Morning session (8:45-11:25 a.m.)
-Afternoon session (12:45-3:25 p.m.)
+Morning session (8:45-11:45 a.m.)
+Afternoon session (12:25-3:25 p.m.)
 Niwot
 Niwot Elementary
 Morning session (9:00-11:40 a.m.)
@@ -9094,7 +9096,7 @@ Source: https://www.svvsd.org/departments/human-resources/benefits/welcome-to-st
 ### Current Employees
 
 - Canonical URL: https://www.svvsd.org/departments/human-resources/current-employees/
-- Last modified: 2026-11-17T13:38:50-07:00
+- Last modified: 2026-12-01T10:41:53-07:00
 
 Current Staff Resources
 Current St. Vrain Valley Schools employees can access a variety of resources and information to support them throughout the school year. Find important calendars, salary schedules, benefits information, professional development resources, employee forms and more below.
@@ -9117,8 +9119,8 @@ Lateral Moves
 Guidelines
 How to Check Original Teacher Licensure
 How to View My OPD Transcript
+Lateral Moves Portal
 Lateral Moves User Guide
-Request Form
 FAQs
 Request a Sub
 Licensure Information
@@ -9766,7 +9768,7 @@ Source: https://www.svvsd.org/departments/human-resources/new-employee-informati
 ### Certified Employees
 
 - Canonical URL: https://www.svvsd.org/departments/human-resources/new-employee-information/certified-employees/
-- Last modified: 2026-11-17T13:35:44-07:00
+- Last modified: 2026-12-01T10:40:36-07:00
 
 New Employee Information
 Congratulations on your new position with St. Vrain Valley Schools!
@@ -9793,8 +9795,8 @@ Lateral Moves
 Guidelines
 How to Check Original Teacher Licensure
 How to View My OPD Transcript
+Lateral Moves Portal
 Lateral Moves User Guideline
-Request Form
 FAQs
 Professional Development
 St. Vrain Valley Schools provides ongoing educational support for certified, administrative and classified personnel, offering over 40 low cost continuing education classes each semester. For more information regarding Professional Development visit
@@ -16693,7 +16695,7 @@ Source: https://www.svvsd.org/departments/student-services/student-support-servi
 ### Supporting LGBTQ Students
 
 - Canonical URL: https://www.svvsd.org/departments/student-services/supporting-lgbtq-students/
-- Last modified: 2026-04-24T13:48:49-06:00
+- Last modified: 2026-11-30T15:42:22-07:00
 
 In St. Vrain Valley Schools, our unwavering commitment lies in prioritizing the safety and well-being of all students. Fostering the development of a child into a healthy and productive young adult is a very complex and multifaceted endeavor. To ensure that we are creating an environment that will best serve our students, we partner very closely with parents and families to understand and meet the needs of every child. Working collaboratively with students, parents, teachers, coaches, and child development experts, we serve our community by providing a positive, enriching environment that will help every student reach their highest academic potential.
 St. Vrain Anti-Discrimination Policies
@@ -16709,7 +16711,7 @@ Curriculum development and review
 Student support
 Parent and community education
 Local LGBTQIA+ Resources for Parents
-Out Boulder County
+Rocky Mountain Equality Center
 Human Rights Campaign
 Additional Community Resources
 
