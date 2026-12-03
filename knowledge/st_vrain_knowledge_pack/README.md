@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-01T22:42:18.925991-07:00
+generated_at: 2026-12-03T03:09:12.593381-07:00
 source_count: 8
 source_urls:
   - https://www.svvsd.org/wp-sitemap.xml

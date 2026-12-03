@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-01T22:42:18.925991-07:00
+generated_at: 2026-12-03T03:09:12.593381-07:00
 source_count: 8
 source_urls:
   - https://www.svvsd.org/wp-sitemap.xml
@@ -8063,6 +8063,7 @@ Skyline High School Academies (X)
 Skyline High School Athletics (X)
 Skyline High School Baseball (X)
 Skyline High School DECA (Instagram)
+Skyline High School Falcon Forte (Instagram)
 Skyline High School Sources of Strength (Instagram)
 Skyline High School Thespian Troupe 3074
 (Instagram)
@@ -8933,8 +8934,8 @@ Morning session (8:55-11:35 a.m.)
 Afternoon session (12:50-3:30 p.m.)
 Full-day session (8:55 a.m. – 3:30 p.m.)
 Highlands Elementary
-Morning session (8:55-11:35 a.m.)
-Afternoon session (12:55-3:35 p.m.)
+Morning session (8:40-11:40 a.m.)
+Afternoon session (12:25-3:25 p.m.)
 Red Hawk Elementary
 Morning session (8:55-11:55 a.m.)
 Afternoon session (12:30-3:30 p.m.)
@@ -8993,8 +8994,8 @@ Full-day session (8:25 a.m. – 3:05 p.m.)
 Rocky Mountain Elementary
 Full-day session (8:40 a.m. – 3:15 p.m.)
 Timberline PK-8
-Morning session (8:40-11:20 a.m.)
-Afternoon session (12:25-3:15 p.m.)
+Morning session (8:40-11:40 a.m.)
+Afternoon session (12:25-3:25 p.m.)
 Lyons
 Lyons Elementary School
 Full-day session (8:05 a.m. – 2:50 p.m.)
@@ -9008,8 +9009,8 @@ Morning session (8:45-11:45 a.m.)
 Afternoon session (12:25-3:25 p.m.)
 Niwot
 Niwot Elementary
-Morning session (9:00-11:40 a.m.)
-Afternoon session (12:55-3:35 p.m.)
+Morning session (9:00-12:00 a.m.)
+Afternoon session (12:30-3:30 p.m.)
 
 Source: https://www.svvsd.org/departments/early-childhood/preschool/2027-2028-preschool-registration/
 
@@ -18701,6 +18702,8 @@ Source: https://www.svvsd.org/departments/technology/ltp/faq/
 
 DTS Newsletter Archives
 2026-2027 School Year
+November 2026
+– AI Summit 2027, How to Check & Train Your Gmail Spam Filter, Schoology Parent Portal Password Update, Google Workspace Wonders Video Series, Help Desk Helpful Hints
 October 2026
 – Client Services Team Highlights, Upcoming Update to SVVSD Sign-In Screen, Strengthening Protection for Student District Accounts, Google Workspace Wonders Video Series, How to Submit a Request
 August 2026
