@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-03T03:09:12.593381-07:00
+generated_at: 2026-12-05T10:07:07.712300-07:00
 coverage_window_days: 90
 section_title: Board meetings and governance
 ---
@@ -1092,6 +1092,8 @@ Board of Education Study Session
 December 16, 2026
 Board of Education Regular Meeting
 December 9, 2026
+Board of Education Board Retreat
+December 4, 2026
 Board of Education Member Events for December
 December 1, 2026
 Board of Education Study Session
@@ -1281,6 +1283,15 @@ Source: https://www.svvsd.org/boardmeetings/board-of-education-study-session-123
 The linked detail page did not expose enough unique text to inline beyond the year index entry.
 
 Source: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-181/
+
+### Board of Education Board Retreat
+
+- Meeting date: December 4, 2026
+- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-board-retreat-2/
+
+The linked detail page did not expose enough unique text to inline beyond the year index entry.
+
+Source: https://www.svvsd.org/boardmeetings/board-of-education-board-retreat-2/
 
 ### Board of Education Member Events for December
 

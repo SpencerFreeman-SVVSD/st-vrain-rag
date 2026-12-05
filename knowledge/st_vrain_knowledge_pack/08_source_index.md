@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-03T03:09:12.593381-07:00
+generated_at: 2026-12-05T10:07:07.712300-07:00
 coverage_window_days: 90
 section_title: Source Index
 ---
@@ -24,7 +24,7 @@ section_title: Source Index
 - Department and program pages: 344
 - Governance pages: 18
 - Board year index pages: 2
-- Board meeting entries: 81
+- Board meeting entries: 82
 - Financial transparency pages: 8
 - CDE pages: 2
 - Referenced documents: 25

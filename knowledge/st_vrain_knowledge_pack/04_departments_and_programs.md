@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-03T03:09:12.593381-07:00
+generated_at: 2026-12-05T10:07:07.712300-07:00
 coverage_window_days: 90
 section_title: Departments and programs
 ---
@@ -464,7 +464,7 @@ Source: https://www.svvsd.org/departments/assessment-curriculum-instruction/asse
 ### Research in St. Vrain
 
 - Canonical URL: https://www.svvsd.org/departments/assessment-curriculum-instruction/assessment/research-in-st-vrain/
-- Last modified: 2026-11-13T10:18:40-07:00
+- Last modified: 2026-12-04T08:56:30-07:00
 
 Research in St. Vrain
 St. Vrain Valley Schools recognizes the value of educational research conducted by staff members as well as non-school personnel and/or agencies. However, because such projects invariably involve school personnel and interrupt class instructional time, it is necessary to carefully evaluate the merits of each project before permission is granted. All research studies carried out within the school system using district or school data of any kind or staff/students as subjects must be approved in advance.
@@ -6330,7 +6330,7 @@ Source: https://www.svvsd.org/departments/communications/social-media-guidelines
 ### Social Media Directory
 
 - Canonical URL: https://www.svvsd.org/departments/communications/social-media-guidelines/social-media-directory/
-- Last modified: 2026-11-05T09:11:05-07:00
+- Last modified: 2026-12-04T13:45:18-07:00
 
 District Accounts
 Assessment (X)
@@ -6545,6 +6545,7 @@ Mead High School Bands (Instagram)
 Mead High School Best Buddy Club (Instagram)
 Mead High School Boys Basketball (Facebook)
 Mead High School Boys Basketball (X)
+Mead High School Business Classes (Instagram)
 Mead High School Choir (Facebook)
 Mead High School Choir (Instagram)
 Mead High School Drama (Facebook)
@@ -7427,7 +7428,7 @@ Source: https://www.svvsd.org/departments/early-childhood/preschool/2026-2027-pr
 ### 2027-2028 Preschool Registration
 
 - Canonical URL: https://www.svvsd.org/departments/early-childhood/preschool/2027-2028-preschool-registration/
-- Last modified: 2026-12-01T08:41:10-07:00
+- Last modified: 2026-12-04T13:16:10-07:00
 
 High-Quality Preschool Programs in St. Vrain
 St. Vrain Valley Schools offers high-quality preschool programs across the district that support children’s learning, growth, and connection to their school community. Families can choose from half-day morning and afternoon sessions, with full-day programs available at select schools.
@@ -7471,6 +7472,11 @@ March 16, 2027:
 UPK begins the second round of matching.
 March 23, 2027:
 UPK notifies families of their second-round matches.
+Registration Process Support Sessions
+Open house events will be available to support families with the 2027–28 preschool registration process. Computers and one-on-one assistance will be available to help families complete the St. Vrain Valley Schools Preschool Application and, for children who will be 4 years old on or before Oct. 1, 2027, the Colorado Universal Preschool (UPK) application. Walk-ins are welcome!
+View the full list of support session dates and times here:
+Support Sessions
+.
 2027-2028 Preschool Rates
 Part-Time Preschool: $764.00/month
 Second Half of Full-Day Preschool (for families not qualifying for full-day through UPK): $811.00/month
@@ -7532,8 +7538,8 @@ Full-day session (8:30 a.m. – 3:00 p.m.)
 Eagle Crest Elementary
 Full-day session (8:25 a.m. – 3:05 p.m.)
 Fall River Elementary
-Morning session (8:40-11:20 a.m.)
-Afternoon session (12:35-3:15 p.m.)
+Morning session (8:35-11:35 a.m.)
+Afternoon session (12:15-3:15 p.m.)
 Hygiene Elementary
 Morning session (9:10-11:50 a.m.)
 Afternoon session (1:05-3:45 p.m.)
@@ -12994,57 +13000,57 @@ para obtener más información sobre las opciones de Internet más económicas e
 
 Source: https://www.svvsd.org/departments/priority-programs/homeless-education/
 
-### Project Launch Summer Learning
+### Summer Learning Opportunities
 
 - Canonical URL: https://www.svvsd.org/departments/priority-programs/project-launch-summer-literacy/
-- Last modified: 2026-05-27T10:54:04-06:00
+- Last modified: 2026-12-04T12:20:38-07:00
 
 Project Launch Elementary School
-Through Project Launch, elementary students can strengthen their reading and math skills over the summer in a fun, friendly camp-like environment. They will receive small classroom instruction from high-quality St. Vrain teachers, allowing them to get extra support for a great start on the upcoming school year.
+Through Project Launch, elementary students can strengthen their reading and math skills over the summer in a fun, friendly camp-like environment. They will receive small classroom instruction from high-quality St. Vrain teachers, allowing them to get extra support for a great start on the upcoming school year. This program is designed for students with a READ plan who need additional instruction to achieve grade-level reading goals.
 Program Features
 Exiting K – 4th graders are eligible
-Monday – Thursday, June 1-25, 2026
-Full day program: 8:30 a.m. – 3:30 p.m. *May vary at some schools.
+Monday – Thursday, June 7-30, 2027 (Note: There is no class on Thursday, July 1)
+Updated Program Hours for 2027
+8:30 a.m. – 2:30 p.m.
 Transportation provided
-Sack lunch provided (please pack a snack for your child)
-Students enrolled in a St. Vrain Valley neighborhood school are eligible to participate in this program at no cost to families.
-Program Site Locations for Summer 2026
-Alpine Elementary
-Burlington Elementary
-Centennial Elementary
-Columbine Elementary
-Eagle Crest Elementary
-Erie Elementary
-Legacy Elementary
-Longmont Estates Elementary
+Sack lunch option provided (please pack a snack for your child)
+Students enrolled in a St. Vrain Valley neighborhood school are eligible to participate.
+Program Costs
+Students with a READ Plan:
+$0 – Free Lunch
+$150 – Reduced Lunch
+$300 – No Free or Reduced Lunch Qualification
+Students without a READ Plan:
+$0 – Free Lunch
+$250 – Reduced Lunch
+$500 – No Free or Reduced Lunch Qualification
+Program Site Locations for Summer 2027
 Mead Elementary
-Mountain View Elementary
+Prairie Ridge Elementary
+Thunder Valley K-8
 Red Hawk Elementary
+Grand View Elementary
 Soaring Heights PK-8
+Burlington Elementary
+Eagle Crest Elementary
+Hygiene Elementary
+Mountain View Elementary
+Fall River Elementary
 Timberline PK-8
-Registration information will be shared via your school’s newsletter toward the end of February. For additional program information, please contact your child’s classroom teacher, literacy specialist, or principal. Registration closes when a school site and/or grade-level is full.
+Columbine Elementary
+Registration information will be shared in January. For additional program information, please contact your child’s classroom teacher, literacy specialist, or principal. Registration closes when a school site and/or grade-level is full.
 For additional questions, please contact:
 Cathy O’Donnell, Elementary Project Launch Director
 odonnell_cathy@svvsd.org
-Project Launch Middle School
-Project Launch Middle School is a four-week, 16-day summer focus program for incoming sixth, seventh, and eighth grade students. Through Project Launch Middle School students can strengthen their reading and math skills in a rigorous and engaging environment. Students will receive small classroom instruction from high-quality St. Vrain educators, allowing them to get extra support for the upcoming school year.
+Middle School Math Accelerator
+Middle School Math Accelerator is a four-week, 15-day summer focus program for incoming sixth and seventh grade students who would like to take advanced math classes for acceleration.
 Program Features
-Dates: June 1-25, 2026
-Time: 6 hour day. Schedule varies per school site.
+Monday – Thursday, June 7-30, 2027 (Note: There is no class on Thursday, July 1)
+Time: 3.5 hours day. Schedule varies per school site
 Transportation provided for students eligible for busing
-Sack lunch provided
-Students enrolled in a St. Vrain Valley neighborhood school are eligible to participate in this program at no cost to families.
-To register, please contact your student’s middle school.
-Project Launch Accelerated 6th Grade Math
-Through Project Launch Accelerated 6th Grade Math, rising 6th grade students have the opportunity to master key concepts in 6th grade math. This program will provide the opportunity for students to begin 7th or 8th grade math while in 6th grade.
-Program Features:
-6th grade math curriculum focus
-June 1-25, 2026 Monday – Thursday
-Six hour days
-Transportation provided for students eligible for busing
-Sack lunch provided
-Students enrolled in a St. Vrain Valley neighborhood school are eligible to participate in this program at no cost to families.
-Dates and times may vary by middle school site. For more information or to register, please contact your middle school.
+Please provide a daily snack for your child
+Students enrolled in a St. Vrain Valley neighborhood school are eligible to participate.
+Registration will being in Spring 2027.
 
 Source: https://www.svvsd.org/departments/priority-programs/project-launch-summer-literacy/
 
@@ -17258,7 +17264,7 @@ Source: https://www.svvsd.org/departments/technology/ltp/faq/
 ### Newsletter Archives
 
 - Canonical URL: https://www.svvsd.org/departments/technology/newsletter-archives/
-- Last modified: 2026-10-12T07:01:12-06:00
+- Last modified: 2026-12-02T06:57:08-07:00
 
 DTS Newsletter Archives
 2026-2027 School Year

@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-03T03:09:12.593381-07:00
+generated_at: 2026-12-05T10:07:07.712300-07:00
 coverage_window_days: 90
 section_title: Latest news and alerts
 ---
@@ -8,7 +8,7 @@ section_title: Latest news and alerts
 
 ### District news
 
-### A Domino Effect for Good: Cetennial Elementary Donates 500+ Boxes of Cereal
+### A Domino Effect for Good: Centennial Elementary Donates 500+ Boxes of Cereal
 
 - Published: 2026-12-01T11:06:21-07:00
 - Source URL: https://www.svvsd.org/2026/12/01/a-domino-effect-for-good-cetennial-elementary-donates-500-boxes-of-cereal/
