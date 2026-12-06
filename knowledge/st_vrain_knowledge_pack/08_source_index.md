@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-05T10:07:07.712300-07:00
+generated_at: 2026-12-06T10:01:30.782568-07:00
 coverage_window_days: 90
 section_title: Source Index
 ---
