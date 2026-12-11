@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-06T10:01:30.782568-07:00
+generated_at: 2026-12-10T18:28:25.898823-07:00
 coverage_window_days: 90
 section_title: Board meetings and governance
 ---
@@ -1098,9 +1098,9 @@ Board of Education Member Events for December
 December 1, 2026
 Board of Education Study Session
 November 18, 2026
-Board of Education Study Session
-November 11, 2026
 Board of Education Regular Meeting
+November 11, 2026
+Board of Education Study Session
 November 11, 2026
 Board of Education Member Events for November
 November 1, 2026
@@ -1311,15 +1311,6 @@ The linked detail page did not expose enough unique text to inline beyond the ye
 
 Source: https://www.svvsd.org/boardmeetings/board-of-education-study-session-121/
 
-### Board of Education Study Session
-
-- Meeting date: November 11, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-study-session-122/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-study-session-122/
-
 ### Board of Education Regular Meeting
 
 - Meeting date: November 11, 2026
@@ -1328,6 +1319,15 @@ Source: https://www.svvsd.org/boardmeetings/board-of-education-study-session-122
 The linked detail page did not expose enough unique text to inline beyond the year index entry.
 
 Source: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-180/
+
+### Board of Education Study Session
+
+- Meeting date: November 11, 2026
+- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-study-session-122/
+
+The linked detail page did not expose enough unique text to inline beyond the year index entry.
+
+Source: https://www.svvsd.org/boardmeetings/board-of-education-study-session-122/
 
 ### Board of Education Member Events for November
 

@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-06T10:01:30.782568-07:00
+generated_at: 2026-12-10T18:28:25.898823-07:00
 source_count: 8
 source_urls:
   - https://www.svvsd.org/wp-sitemap.xml
@@ -491,6 +491,21 @@ Source: https://www.svvsd.org/about/district-overview/awards-recognitions/
 
 ### District news
 
+### Danny Hernandez Named Educator of the Year by Congressman Joe Neguse
+
+- Published: 2026-12-07T14:15:40-07:00
+- Source URL: https://www.svvsd.org/2026/12/07/danny-hernandez-named-educator-of-the-year-by-congressman-joe-neguse/
+
+U.S. Rep. Joe Neguse presented Danny Hernandez, drone performance team coordinator at the Innovation Center of St. Vrain Valley Schools, with the Educator of the Year Congressional Service Award at a Dec. 4 ceremony in Boulder. The award recognizes an educator in Colorado’s 2nd Congressional District for outstanding commitment to students.
+U.S. Rep. Neguse presents Danny Hernandez with the Educator of the Year Award during a ceremony in Boulder on Friday, Dec. 4
+Hernandez was selected for his outstanding work with the Innovation Center’s Drone Performance Team, the world’s first high school student-led outdoor drone show team. Students lead every stage of production, from planning the show, designing aerial animations and composing original music to managing flight operations and filming the performance. Through this work, Hernandez has opened a pathway for St. Vrain students to gain professional experience and explore careers in aviation, engineering, and the arts while still in high school.
+Hernandez and his students have produced 80 drone shows across the country this year. In Colorado, the team has performed at St. Vrain school community events, for groups such as the local senior center and at municipal celebrations, including Longmont’s Fourth of July event, where their show preceded the fireworks. Recently,
+the team partnered with Make-A-Wish to support a drone show for a wish recipient in Holyoke
+. Each performance gives students an opportunity to use their technical and creative skills in service to others.
+“What makes Danny an exceptional educator is the trust he places in his students,” said Joe McBreen, assistant superintendent of innovation for St. Vrain Valley Schools. “He gives them the tools and the responsibility to take an idea from a sketch to the night sky. When students see a crowd look up at a show they created, they see what they’re capable of and what their work can mean to someone else.”
+
+Source: https://www.svvsd.org/2026/12/07/danny-hernandez-named-educator-of-the-year-by-congressman-joe-neguse/
+
 ### A Domino Effect for Good: Centennial Elementary Donates 500+ Boxes of Cereal
 
 - Published: 2026-12-01T11:06:21-07:00
@@ -743,21 +758,6 @@ Support Sessions
 Learn More About St. Vrain’s High-Quality Preschool Options
 
 Source: https://www.svvsd.org/2026/11/09/2027-28-preschool-registration-begins-december-8/
-
-### Longmont High Students Score in Top 10% on National Business Exams
-
-- Published: 2026-11-06T14:14:45-07:00
-- Source URL: https://www.svvsd.org/2026/11/06/longmont-high-students-score-in-top-10-on-national-business-exams/
-
-Forty-two students at Longmont High School scored in the top 10% nationwide on rigorous exams testing their business knowledge. The exams are part of the school’s High School of Business program, a national accelerated business administration program of
-MBA Research & Curriculum Center
-. More than 7,000 students across the country participated in the program during the 2025-26 school year.
-Students in Longmont High’s High School of Business program complete real, hands-on business projects through a series of six courses. The program also offers internships and opportunities to earn college credits.
-As members of Colorado’s largest Future Business Leaders of America chapter, students participate in academic competitions and leadership development opportunities. The Trojan Podcast Network and a sports marketing course provide additional ways to explore media production, corporate partnerships, social media marketing, and event management.
-These experiences prepare students for college business administration programs and careers in business while providing a foundation for those interested in starting a business of their own.
-Learn More about Longmont’s High School of Business Program
-
-Source: https://www.svvsd.org/2026/11/06/longmont-high-students-score-in-top-10-on-national-business-exams/
 
 ### District alerts
 
@@ -2605,11 +2605,11 @@ Source: https://www.svvsd.org/departments/assessment-curriculum-instruction/curr
 ### Fall 2027 eCredit Recovery
 
 - Canonical URL: https://www.svvsd.org/departments/assessment-curriculum-instruction/curriculum/elearning/ecredit-recovery/fall-ecredit-recovery/
-- Last modified: 2026-11-20T13:22:13-07:00
+- Last modified: 2026-12-10T07:34:16-07:00
 
 Overview
 Students who have failed specific core courses have another opportunity for success through the SVVSD eCredit Recovery Program. St. Vrain Valley School District offers this hybrid credit recovery program that allows students to recover credit by retaking only the concepts in which they were previously unsuccessful through a blended learning model.
-Spring 2027 Registration – CLOSED
+Fall 2026 Registration – CLOSED
 Missed the registration window? – WAITLIST CLOSED
 Registration Dates:
 Fall 2026 eCredit Registration:
@@ -2678,88 +2678,87 @@ for more information.
 
 Source: https://www.svvsd.org/departments/assessment-curriculum-instruction/curriculum/elearning/ecredit-recovery/fall-ecredit-recovery/
 
-### Spring 2027 eCredit Recovery
+### Spring 2027 eCreditRecovery
 
 - Canonical URL: https://www.svvsd.org/departments/assessment-curriculum-instruction/curriculum/elearning/ecredit-recovery/spring-ecredit-recovery26/
-- Last modified: 2026-11-30T13:23:27-07:00
+- Last modified: 2026-12-10T08:55:45-07:00
 
-Overview
-Students who have failed specific core course have another opportunity for success through the SVVSD eCredit Recovery Program. St. Vrain Valley School District offers this hybrid credit recovery program that allows students to recover credit by retaking only the concepts in which they were previously unsuccessful through a blended learning model
-Registration:
-SENIORS REGISTRATION
-Window receives discounted pricing as follows: $75/$40 F/R)
-Monday , December 14, 2026 – Sunday, January 11, 2027
-ALL GRADES
-January 12 – February 1, 2027
-Courses offered – Spring 2027 eCredit Recovery session
-English 9A/B, English 10A/B, English 11 A/B, English 12 A/B
-World Studies A/B, US History A/B, US Government A/B, Personal Financial Literacy
-Algebra 1A/B, Geometry A/B, Algebra 2A/B, Int Algebra A/B
-Health
+Registration Windows & Fees
+All courses are worth
+0.5 credits
+.
+Registration Group
+Dates
+Standard Fee
+Education Benefits / F&R Fee
+Seniors Early Bird
+(Must have an F on transcript)
+Dec. 14, 2026 – Jan. 11, 2027
+$75 / course
+$40 / course
+All Grades
+(9th–12th)
+Jan. 12 – Feb. 1, 2027
+$150 / course
+$75 / course
+*To qualify for the Education Benefits discount, approval must already be on file with your home high school.
+Click HERE to Register
+Courses Offered
+English:
+English 9 A/B, English 10 A/B, English 11 A/B, English 12 A/B
+Math:
+Algebra 1 A/B, Geometry A/B, Algebra 2 A/B, Int Algebra A/B
+Science:
 Biology A/B, Chemistry A/B, Physics A/B
-Locations and Schedules
-All Locations listed below will be following the same schedule:
-Spring eCredit begins on
-Tuesday, Feb. 10th and ends on Thursday, April 23rd
-Spring eCredit runs every
-Tuesday/Thursdays from 3:00 – 5:00pm
-for
-10 Weeks
-at the following locations:
+Social Studies:
+World Studies A/B, US History A/B, US Government A/B
+Electives / Required:
+Health, Personal Financial Literacy (PFL)
+Locations & Schedules
+Session Dates:
+Tuesday, February 9 – Thursday, April 22, 2027 (10 weeks)
+Standard Schedule:
+Tuesdays & Thursdays, 3:00 – 5:00 PM
+(Note: Mead HS meets Mondays & Thursdays)
+High School
+Schedule
+Subjects Offered
 Erie HS
-– English, Social Studies, Health, & PF
+Tue / Thu
+English, Social Studies, Health, PFL
 Frederick HS
-– English, Social Studies, Math, Science, Health, & PFL
+Tue / Thu
+English, Social Studies, Math, Science, Health, PFL
 Longmont HS
-– English, Social Studies, Health, & PF
+Tue / Thu
+English, Social Studies, Health, PFL
 Lyons HS
-– English, Social Studies, Math, Science, Health, & PFL
+Tue / Thu
+English, Social Studies, Math, Science, Health, PFL
 Mead HS
-– English, Social Studies, Math, Science, Health, & PFL
-Mead HS will be held on Mondays & Thursdays from 3:00 – 5:00 PM
-.
+Mon / Thu
+English, Social Studies, Math, Science, Health, PFL
 Niwot HS
-– English, Social Studies, Math, Health, & PFL
-Silver Creek HS
-– Math, Health, & PFL
+Tue / Thu
+English, Social Studies, Science, Health, PFL
 Skyline HS
-– English, Social Studies, Math, Health, & PFL
-If the location you would like attend is
-FULL
-please CLICK HERE to fill out the waitlist.
-Final note
-: Meeting days/times
-may be subject
-to change
-depending on teacher availability at certain locations.
-Communication from the eLearning office and/or the eCredit teacher will make students and families aware of any of these differences
-, so
-please watch your email for notifications of these changes
-. Thanks in advance for your understanding!
-Required Parent/Guardian Orientation:
-ONLINE Parent Orientation will be REQUIRED for ALL PARENTS that have a student enrolled in the Spring 2027 eCredit Session. This orientation is a video and
-can be found here for English
-and
-aqui para espanol
+Tue / Thu
+English, Social Studies, Math, Health, PFL
+If your preferred location is full, please fill out the waitlist here.
+Note: Meeting days and times are subject to change based on teacher availability. Please watch your email for updates from the eLearning office.
+Required Parent/Guardian Orientation
+All parents/guardians with a student enrolled in the Spring 2027 session
+must watch
+the online orientation video:
+Watch Parent Orientation (English)
+Ver Orientación para Padres (Español)
+Once registration closes, you will receive an email with full session details and an orientation reminder. For questions, call the eLearning office at
+303-702-7906
 .
-Once registration has ended, we will send out an email with all the information regarding this eCredit Session and a reminder about our Parent Orientation video.
-If you have any questions, please call our office at 303-702-7906.
-Fees and Registration
-$150/course = 0.5 credits
-$75/course= 0.5 credits ONLY IF your student is approved for Education Benefits. Must be on file with your home high school.
-SENIORS ONLY Early bird registration
-– $75/course for seniors who register between
-Dec. 14 – Jan. 11
-for a course that student has received an F on their transcript.
-Please ONLY REGISTER your student for ONE COURSE at a attime.
-If a student finishes their 1st course ON or BEFORE Thursday, March 11th, 2027 they will be given a link to register for a 2nd course and receive a discounted rate. ($75/$40). If you do register for a
-2nd course
-, we will
-automatically refund
-the fees and you will need to register again once the 1st course within our timeline.
-Our Next Session: Summer 2027 –
-CLICK HERE
-for more information.
+Looking Ahead
+Interested in our next session?
+Click here for Summer 2027 information
+.
 
 Source: https://www.svvsd.org/departments/assessment-curriculum-instruction/curriculum/elearning/ecredit-recovery/spring-ecredit-recovery26/
 
@@ -8732,9 +8731,10 @@ Source: https://www.svvsd.org/departments/early-childhood/about-us/
 ### Preschool
 
 - Canonical URL: https://www.svvsd.org/departments/early-childhood/preschool/
-- Last modified: 2026-08-26T14:18:45-06:00
+- Last modified: 2026-12-08T07:47:49-07:00
 
-Begin Your 2026-2027 Preschool Application
+2027–2028 Preschool Registration Is Now Open!
+Click here to begin your preschool application
 View the 2026-2027 Preschool Program Locations
 The St. Vrain PRE Advantage
 Give your child the strongest start possible with St. Vrain Valley Schools’ exceptional preschool programming. As part of a nationally recognized public school district, we offer resources and support that stand apart from typical preschool settings. Our comprehensive approach to early childhood education combines expert teaching, innovative curriculum, and a nurturing environment that prepares children for lifelong success.
@@ -8868,8 +8868,10 @@ Source: https://www.svvsd.org/departments/early-childhood/preschool/2026-2027-pr
 ### 2027-2028 Preschool Registration
 
 - Canonical URL: https://www.svvsd.org/departments/early-childhood/preschool/2027-2028-preschool-registration/
-- Last modified: 2026-12-04T13:16:10-07:00
+- Last modified: 2026-12-08T11:07:28-07:00
 
+2027–2028 Preschool Registration Is Now Open!
+Click here to begin your preschool application
 High-Quality Preschool Programs in St. Vrain
 St. Vrain Valley Schools offers high-quality preschool programs across the district that support children’s learning, growth, and connection to their school community. Families can choose from half-day morning and afternoon sessions, with full-day programs available at select schools.
 All families interested in St. Vrain’s preschool programs must complete the St. Vrain Valley Schools Preschool Application. Families of children who will be 4 years old on or before Oct. 1, 2027, must also complete the Colorado Universal Preschool (UPK) application, available within the district’s preschool application.
@@ -8929,15 +8931,15 @@ UPK Qualifying Factors
 2027-2028 Preschool Locations
 Erie
 Black Rock Elementary
-Morning session (8:55-11:35 a.m.)
-Afternoon session (12:55-3:35 p.m.)
+Morning session (8:50-11:50 a.m.)
+Afternoon session (12:30-3:30 a.m.)
 Colliers Hill Elementary
 Morning session (8:25-11:25 a.m.)
 Afternoon session (12:00-3:00 p.m.)
 Full-day session (8:25-3:00 p.m.)
 Erie Elementary
-Morning session (8:55-11:35 a.m.)
-Afternoon session (12:50-3:30 p.m.)
+Morning session (8:30-11:30 a.m.)
+Afternoon session (12:30-3:25 p.m.)
 Full-day session (8:55 a.m. – 3:30 p.m.)
 Highlands Elementary
 Morning session (8:40-11:40 a.m.)
@@ -8961,8 +8963,8 @@ Afternoon session (12:15-3:15 p.m.)
 Full-day session (8:30 a.m. – 3:05 p.m.)
 Longmont
 Alpine Elementary
-Morning session (8:55-11:35 a.m.)
-Afternoon session (12:50-3:30 p.m.)
+Morning session (8:55-11:30 a.m.)
+Afternoon session (12:50-3:25 p.m.)
 Full-day session (8:55 a.m. – 3:30 p.m.)
 Blue Mountain Elementary
 Morning session (8:45-11:45 a.m.)
@@ -9914,18 +9916,10 @@ Source: https://www.svvsd.org/departments/human-resources/benefits-previous/fmla
 ### Employee Health Benefits
 
 - Canonical URL: https://www.svvsd.org/departments/human-resources/benefits/
-- Last modified: 2026-11-06T09:07:49-07:00
+- Last modified: 2026-12-10T08:40:01-07:00
 
-Benefits Open Enrollment: Nov 2-13
-During Benefits Open Enrollment, you may log into
-iv.svvsd.org
-and make changes as needed to your district insurance plans for the period covering January 1, 2027 through June 30, 2027.
-2027 (January-June) Open Enrollment Guide
-This Open Enrollment is for a six-month coverage period, and Open Enrollment will be held again in the Spring of 2027 to make your elections for the new July – June plan year.
-Enrollment is not required this year if you are satisfied with your current elections. Except for the Flexible Spending Accounts, your current elections will automatically continue in 2027 if you do not make any changes during Open Enrollment.
-Premiums are published in the Open Enrollment Guide. There will be no changes to employee premiums on medical, dental, or vision for the January – June coverage period. However, life insurance and disability premiums may increase if your age has reached a higher cost tier.
-There are no new plans or changes to plans for the six-month coverage period.
 2027 Benefits Year Change
+2027 (January-June) Open Enrollment Guide
 3-minute Video: Benefits Year Change Explained
 In 2027, St. Vrain Valley Schools will permanently change its benefits plan year from a January-December cycle to a July-June cycle, aligning our benefits year with the academic calendar.
 As a result of this change to our plan year cycle, the elections you make this November will cover just
@@ -10142,7 +10136,7 @@ Source: https://www.svvsd.org/departments/human-resources/benefits/life-and-disa
 ### Medical & Pharmacy
 
 - Canonical URL: https://www.svvsd.org/departments/human-resources/benefits/medical/
-- Last modified: 2026-08-07T13:38:33-06:00
+- Last modified: 2026-12-07T11:33:00-07:00
 
 Choosing a Health Plan That’s Right For You
 As an employee, the health benefits available to you represent a significant component of your compensation package. They also provide important protection for you and your family in case of illness or injury.
@@ -11517,7 +11511,7 @@ Source: https://www.svvsd.org/departments/human-resources/prospective-employees/
 ### Recruiting Events
 
 - Canonical URL: https://www.svvsd.org/departments/human-resources/prospective-employees/recruiting-events-job-fairs/
-- Last modified: 2026-11-17T08:23:17-07:00
+- Last modified: 2026-12-10T08:52:47-07:00
 
 St. Vrain Valley Schools regularly attends recruiting events throughout the year. Upcoming events will be posted here as dates become available. For questions regarding St. Vrain’s event schedule please email: humanresources@svvsd.org
 Workforce Boulder County 55+ Job Fair
@@ -11526,14 +11520,22 @@ AAEE National Education Career Fair
 : October 19, 2026, at Kansas City Marriott Country Club Plaza, Kansas City, MO
 K-12 Educator Employment Fair Days
 : November 12, 2026, at the University of Northern Colorado, Greeley, CO
+13th Annual CO-ALAS Administrator Job Fair
+: January 16, 2027, at Regis University, Denver, CO
 UNK Education Opportunities
 : January 21, 2027, at the University of Nebraska Kearney, Kearney NE
 Futures and Frontiers
 : February 3, 2027, at Colorado School of Mines, Golden, CO
 Jobs in Education Fair
 : February 16, 2027, at The University of Arizona, Tucson, AZ
+Teacher Fair
+: March 4, 2027, at the University of Wyoming, Laramie, WY
 Colorado Education Recruitment Fair (CERF)
 : March 6, 2027, at Westminster High School, Westminster, CO
+Oregon Professional Education Fair (OPEF)
+: March 18, 2027, at the Salem Convention Center, Salem, OR
+K-12 Educator Employment Fair
+: March 25, 2027, at the University of Northern Colorado, Greeley, CO
 
 Source: https://www.svvsd.org/departments/human-resources/prospective-employees/recruiting-events-job-fairs/
 
@@ -13375,7 +13377,7 @@ Source: https://www.svvsd.org/departments/operations-maintenance/nutrition/free-
 ### Local Wellness Policy & District Health Advisory Council (DHAC)
 
 - Canonical URL: https://www.svvsd.org/departments/operations-maintenance/nutrition/local-wellness-policy/
-- Last modified: 2026-10-14T09:54:11-06:00
+- Last modified: 2026-12-10T09:06:59-07:00
 
 Local Wellness Policy (LWP)
 The Board of Education promotes healthy schools by supporting student wellness, good nutrition and regular physical activity as part of the total learning environment. Schools contribute to the basic health status of students by facilitating learning through the support and promotion of good nutrition and physical activity. Improved health optimizes student performance potential, as students who eat well-balanced meals are healthy are more likely to learn in the classroom.
@@ -13401,7 +13403,7 @@ Timberline PK-8 – Community Room
 Agenda
 Minutes
 January 26th, 2027
-2:45pm – 3:30pm
+1:30pm – 2:15pm
 Via Zoom
 April 6th, 2027
 2:45pm – 3:30pm
@@ -13707,7 +13709,7 @@ Source: https://www.svvsd.org/departments/operations-maintenance/nutrition/paren
 ### Parent Resources & Parent Advisory Committee (PAC)
 
 - Canonical URL: https://www.svvsd.org/departments/operations-maintenance/nutrition/parent-resources/
-- Last modified: 2026-10-08T13:17:36-06:00
+- Last modified: 2026-12-09T08:49:57-07:00
 
 Department Forms
 Refund or Transfer Request of Lunch Balance
@@ -13796,12 +13798,7 @@ October 6th, 2026
 Timberline PK-8 – Community Room
 Agenda
 Minutes
-January 26th, 2027
-1:30pm-2:30 pm
-Via Zoom
-April 6th, 2027
-1:30pm-2:30 pm
-Via Zoom
+Information on future meetings coming soon!
 2024-2025 PAC Meeting Schedule
 Date
 Time
@@ -14443,7 +14440,7 @@ Source: https://www.svvsd.org/departments/priority-programs/homeless-education/
 ### Summer Learning Opportunities
 
 - Canonical URL: https://www.svvsd.org/departments/priority-programs/project-launch-summer-literacy/
-- Last modified: 2026-12-04T12:20:38-07:00
+- Last modified: 2026-12-08T12:17:53-07:00
 
 Project Launch Elementary School
 Through Project Launch, elementary students can strengthen their reading and math skills over the summer in a fun, friendly camp-like environment. They will receive small classroom instruction from high-quality St. Vrain teachers, allowing them to get extra support for a great start on the upcoming school year. This program is designed for students with a READ plan who need additional instruction to achieve grade-level reading goals.
@@ -14483,14 +14480,25 @@ For additional questions, please contact:
 Cathy O’Donnell, Elementary Project Launch Director
 odonnell_cathy@svvsd.org
 Middle School Math Accelerator
-Middle School Math Accelerator is a four-week, 15-day summer focus program for incoming sixth and seventh grade students who would like to take advanced math classes for acceleration.
+Through Middle School Math Accelerator, rising 6th and 7th grade students have the opportunity to receive initial instruction and master key concepts in 6th or 7th grade mathematics. This program provides access to an accelerated pathway in middle school math, with the goal of preparing students to complete Algebra 1 or Geometry by 8th grade.
 Program Features
 Monday – Thursday, June 7-30, 2027 (Note: There is no class on Thursday, July 1)
-Time: 3.5 hours day. Schedule varies per school site
-Transportation provided for students eligible for busing
+Time: 3.5 hours day. Schedules vary per school site
+Transportation will be provided from predetermined stops for eligible students
 Please provide a daily snack for your child
 Students enrolled in a St. Vrain Valley neighborhood school are eligible to participate.
-Registration will being in Spring 2027.
+Registration will being in January 2027.
+Middle School Math Accelerator 2027 will be held at the following locations:
+Mead Elementary
+Soaring Heights PK-8
+Sunset Middle School
+Thunder Valley K-8
+Timberline PK-8
+Westview Middle School
+Registration information will be shared in January. Schools typically identify eligible students that might benefit most from this acceleration opportunity in math and notify families directly.
+For additional questions, please contact:
+Greg George
+george_gregory@svvsd.org
 
 Source: https://www.svvsd.org/departments/priority-programs/project-launch-summer-literacy/
 
@@ -18229,7 +18237,7 @@ Source: https://www.svvsd.org/departments/technology/ai-guidance-ethos/
 ### DTS Org Chart
 
 - Canonical URL: https://www.svvsd.org/departments/technology/dts-org-chart/
-- Last modified: 2026-11-06T08:28:58-07:00
+- Last modified: 2026-12-08T09:34:54-07:00
 
 Click on the Circular Chart below to open a traditional version.
 
@@ -18704,10 +18712,12 @@ Source: https://www.svvsd.org/departments/technology/ltp/faq/
 ### Newsletter Archives
 
 - Canonical URL: https://www.svvsd.org/departments/technology/newsletter-archives/
-- Last modified: 2026-12-02T06:57:08-07:00
+- Last modified: 2026-12-07T07:45:59-07:00
 
 DTS Newsletter Archives
 2026-2027 School Year
+December 2026
+– Before You Pack for Winter Break, 2027 Colorado Student Information Systems Conference, Stay Connected to District Wi-Fi, Explore the St. Vrain Employee Center
 November 2026
 – AI Summit 2027, How to Check & Train Your Gmail Spam Filter, Schoology Parent Portal Password Update, Google Workspace Wonders Video Series, Help Desk Helpful Hints
 October 2026
@@ -19691,7 +19701,7 @@ Source: https://www.svvsd.org/programs/p-tech/partner-with-p-tech/
 ### Summer Programs
 
 - Canonical URL: https://www.svvsd.org/programs/summer-programs/
-- Last modified: 2026-04-22T09:13:20-06:00
+- Last modified: 2026-12-08T12:27:56-07:00
 
 Summer School, Camps, and Enrichment
 St. Vrain Valley Schools offers robust summer programming and resource options to keep students engaged in their academic learning. Major summer programs are listed below. Many schools across the district offer various athletics, fine arts, and activities for students over the summer. Visit your school’s webpage or contact the main office for additional information.
@@ -19725,35 +19735,15 @@ Breakfast snack and lunch option
 Transportation provided for eligible students
 1.0 high school elective credit for successful completion
 Available at no cost to families
-JumpStart will run from Monday – Thursday, July 27-August 6, 2026 from 9:00 a.m. – 3:00 p.m. each day. For more information or to register, please contact your high school by May 15, 2026.
+JumpStart will run from Monday – Thursday, July 26-August 5, 2027 from 9:00 a.m. – 3:00 p.m. each day. For more information or to register, please contact your high school by May 21, 2027.
 Extended School Year (Special Education)
 St. Vrain will be providing in-person instruction for students who qualify for Extended School Year (ESY) through their Individualized Education Plan (IEP). If your child qualifies for ESY, you will be informed by the child’s IEP team. An opportunity to register will be sent out from the district office.
 Project Launch Elementary School
-Through Project Launch, elementary students can strengthen their reading and math skills over the summer in a fun, friendly camp-like environment. They will receive small classroom instruction from high-quality St. Vrain teachers, allowing them to get extra support for a great start on the upcoming school year. Students exiting kindergarten thru fourth grade are eligible to attend at no cost to families. Exiting fifth grade students have an opportunity to attend Middle School Project Launch at their home school.
+Through Project Launch, elementary students can strengthen their reading and math skills over the summer in a fun, friendly camp-like environment. They will receive small classroom instruction from high-quality St. Vrain teachers, allowing them to get extra support for a great start on the upcoming school year. Students exiting kindergarten thru fourth grade are eligible. This program is designed for students with a READ plan who need additional instruction to achieve grade-level reading goals. Click learn more for program details and pricing information.
 LEARN MORE
-Project Launch Middle School
-Project Launch Middle School is a four-week, 16-day summer focus program for incoming sixth, seventh, and eighth grade students. The program provides an opportunity for students to master grade-level content in math and language arts, and participate in STEM extension activities. Students attend at no cost to families.
+Middle School Math Accelerator
+Through Middle School Math Accelerator, rising 6th and 7th grade students have the opportunity to receive initial instruction and master key concepts in 6th or 7th grade mathematics. This program provides access to an accelerated pathway in middle school math, with the goal of preparing students to complete Algebra 1 or Geometry by 8th grade.
 Learn More
-STEM Accelerator Project Launch
-STEM Accelerator Project Launch is a four-week, 16-day summer focus program for incoming sixth, seventh, and eighth grade students. Through STEM Accelerator Project Launch, middle school students will strengthen their math skills and understandings allowing them to maintain grade level proficiencies and build readiness for the next grade. Students in STEM Accelerator Project Launch will also engage in project-based learning opportunities that apply math concepts through design thinking and STEM career connected contexts.
-Program Features
-Dates: June 1-25, 2026
-Time: 6 hour day. Schedule varies per school site.
-Transportation provided for students eligible for busing
-Breakfast and sack lunch provided
-Students enrolled in a St. Vrain Valley neighborhood school are eligible to participate in this program at no cost to families
-This program is offered to students at Longs Peak Middle School, Sunset Middle School, Thunder Valley K-8, and Timberline PK-8.
-To register, please contact your student’s middle school
-Project Launch Accelerated 6th Grade Math
-Through Project Launch Accelerated 6th Grade Math, rising 6th grade students have the opportunity to master key concepts in 6th grade math. This program will provide the opportunity for students to begin 7th or 8th grade math while in 6th grade.
-Program Features:
-6th grade math curriculum focus
-June 1-25, Monday – Thursday
-Six hour days
-Transportation provided for eligible students
-Breakfast and lunch provided
-Students are able to enroll in this free program at the middle school they are enrolled in for the 2026-2027 school year
-Dates and times may vary by middle school site. For more information or to register, please contact your middle school.
 
 Source: https://www.svvsd.org/programs/summer-programs/
 
@@ -20851,9 +20841,9 @@ Board of Education Member Events for December
 December 1, 2026
 Board of Education Study Session
 November 18, 2026
-Board of Education Study Session
-November 11, 2026
 Board of Education Regular Meeting
+November 11, 2026
+Board of Education Study Session
 November 11, 2026
 Board of Education Member Events for November
 November 1, 2026
@@ -21064,15 +21054,6 @@ The linked detail page did not expose enough unique text to inline beyond the ye
 
 Source: https://www.svvsd.org/boardmeetings/board-of-education-study-session-121/
 
-### Board of Education Study Session
-
-- Meeting date: November 11, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-study-session-122/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-study-session-122/
-
 ### Board of Education Regular Meeting
 
 - Meeting date: November 11, 2026
@@ -21081,6 +21062,15 @@ Source: https://www.svvsd.org/boardmeetings/board-of-education-study-session-122
 The linked detail page did not expose enough unique text to inline beyond the year index entry.
 
 Source: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-180/
+
+### Board of Education Study Session
+
+- Meeting date: November 11, 2026
+- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-study-session-122/
+
+The linked detail page did not expose enough unique text to inline beyond the year index entry.
+
+Source: https://www.svvsd.org/boardmeetings/board-of-education-study-session-122/
 
 ### Board of Education Member Events for November
 
@@ -21806,7 +21796,7 @@ Source: https://www.svvsd.org/departments/financial-services/required-financial-
 ### District Financial Audits
 
 - Canonical URL: https://www.svvsd.org/departments/financial-services/required-financial-transparency/district-financial-audits-2/
-- Last modified: 2026-11-12T14:34:14-07:00
+- Last modified: 2026-12-08T09:27:34-07:00
 
 District Financial Audits
 The District is audited annually on its financial performance. National independent auditing firm of CliftonLarsonAllen LLP provided financial services to the District since fiscal year 2019.
@@ -22354,12 +22344,11 @@ Source: https://www.svvsd.org/departments/financial-services/required-financial-
 District: St Vrain Valley RE1J (0470)
 Address: 395 SOUTH PRATT PARKWAY, LONGMONT, CO 80501
 Total Students Served: 32,279
-Schools in District: 53
+Schools in District: 54
 Superintendent: Jackie Kapushion
 District message: St. Vrain Valley Schools (SVVS) is the educational home of more than 33,000 students and is the seventh largest school district in Colorado. SVVS operates 60 schools and programs that are spread over 411 square miles. The makeup of the schools include: 25 Elementary, 8 Middle, 1 Middle/Senior, 7 High Schools, 1 K-8, 2 PK-8, 1 Spark! Discovery Preschool, 1 Alternative High, 1 Online High, 1 Online PK-12, 2 P-TECH Schools, 1 High-Quality Homeschool Enrichment School, 1 Main Street Special Educatio … n program, 1 Career Technology and Elevation Center program, 1 Innovation Center program and 6 Charter Schools. Our schools have received numerous John Irwin School of Excellence Awards, numerous Governors? Distinguished Improvement Awards and have graduated multiple Boettcher scholarship winners. We are the recipient of a Race to the Top Grant and won an I3 Grant for innovation. St. Vrain has a state of the art Innovation Center that provides students with experiential opportunities that are developing today's students into tomorrow's leaders, innovators, and change makers. We are nationally recognized for innovation, workforce pathways, and technology and are focused on providing current and future generations a strong competitive advantage so that all students can achieve success in a globalized world. Our four year graduation rate is 94.3% and our dropout rate is 0.4%. We require 24.5 credits for graduation, which is one of the highest requirements in the state. The student population consists of 14% multilingual learners (MLs), 36% Free/Reduced Lunch Eligible (FRL), and 13% Students with Disabilities. Of the core academic subjects, 98.4% of the teachers are considered ''highly qualified'' by national standards and more than half hold a Master?s Degree or higher. Academic Excellence by Design is a benchmark that we strive to meet each day for all students.
 Enrollment: 32,279 (School Year: 2025-2026)
 Student-Teacher Ratio: 16:1 (School Year: 2025-2026)
-Final 2025 Performance Rating: Preliminary 2026 performance framework results are available on our public website performance framework results page . Final 2026 performance frameworks will be posted in December.
 Attendance Rate: 92.8% (School Year: 2025-2026)
 4-Year Grad Rate: 96.8% (School Year: 2024-2025)
 Dropout Rate: <= 0.5% (School Year: 2024-2025)
@@ -22375,11 +22364,11 @@ Performance Frameworks - Official Performance Ratings
 District: St Vrain Valley RE1J (0470)
 Address: 395 SOUTH PRATT PARKWAY, LONGMONT, CO 80501
 County: BOULDER
-Number of Schools: 53
+Number of Schools: 54
 Resource: Unified Improvement Plan (UIP)
 Resource: Accreditation Contract PDF
 Resource: Accreditation Contract Plain Text
-Selected Report Year: 2025
+Selected Report Year: 2026
 Rating: Accredited
 Performance Watch Status: Not on Performance Watch
 Rating Source: Rating based on 1-Year Performance Report
@@ -22953,10 +22942,12 @@ Source: https://cedar2.cde.state.co.us/documents/DPF2025/Official/0470-1-Year-Of
 - Board meeting entries: 82
 - Financial transparency pages: 8
 - CDE pages: 2
-- Referenced documents: 25
+- Referenced documents: 27
 
 ### Referenced documents
 
+- https://cedar2.cde.state.co.us/documents/DPF2026/Official/0470-1-Year-Official.pdf
+- https://cedar2.cde.state.co.us/documents/DPF2026/Informational/0470-3-Year.pdf
 - https://cedar2.cde.state.co.us/documents/DPF2025/Official/0470-1-Year-Official.pdf
 - https://cedar2.cde.state.co.us/documents/DPF2025/Informational/0470-3-Year.pdf
 - https://cedar2.cde.state.co.us/documents/DPF2024/Official/0470-1-Year-Official.pdf

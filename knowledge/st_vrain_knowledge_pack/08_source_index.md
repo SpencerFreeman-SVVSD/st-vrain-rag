@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-06T10:01:30.782568-07:00
+generated_at: 2026-12-10T18:28:25.898823-07:00
 coverage_window_days: 90
 section_title: Source Index
 ---
@@ -27,10 +27,12 @@ section_title: Source Index
 - Board meeting entries: 82
 - Financial transparency pages: 8
 - CDE pages: 2
-- Referenced documents: 25
+- Referenced documents: 27
 
 ### Referenced documents
 
+- https://cedar2.cde.state.co.us/documents/DPF2026/Official/0470-1-Year-Official.pdf
+- https://cedar2.cde.state.co.us/documents/DPF2026/Informational/0470-3-Year.pdf
 - https://cedar2.cde.state.co.us/documents/DPF2025/Official/0470-1-Year-Official.pdf
 - https://cedar2.cde.state.co.us/documents/DPF2025/Informational/0470-3-Year.pdf
 - https://cedar2.cde.state.co.us/documents/DPF2024/Official/0470-1-Year-Official.pdf

@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-06T10:01:30.782568-07:00
+generated_at: 2026-12-10T18:28:25.898823-07:00
 coverage_window_days: 90
 section_title: Latest news and alerts
 ---
@@ -7,6 +7,21 @@ section_title: Latest news and alerts
 # Latest news and alerts
 
 ### District news
+
+### Danny Hernandez Named Educator of the Year by Congressman Joe Neguse
+
+- Published: 2026-12-07T14:15:40-07:00
+- Source URL: https://www.svvsd.org/2026/12/07/danny-hernandez-named-educator-of-the-year-by-congressman-joe-neguse/
+
+U.S. Rep. Joe Neguse presented Danny Hernandez, drone performance team coordinator at the Innovation Center of St. Vrain Valley Schools, with the Educator of the Year Congressional Service Award at a Dec. 4 ceremony in Boulder. The award recognizes an educator in Colorado’s 2nd Congressional District for outstanding commitment to students.
+U.S. Rep. Neguse presents Danny Hernandez with the Educator of the Year Award during a ceremony in Boulder on Friday, Dec. 4
+Hernandez was selected for his outstanding work with the Innovation Center’s Drone Performance Team, the world’s first high school student-led outdoor drone show team. Students lead every stage of production, from planning the show, designing aerial animations and composing original music to managing flight operations and filming the performance. Through this work, Hernandez has opened a pathway for St. Vrain students to gain professional experience and explore careers in aviation, engineering, and the arts while still in high school.
+Hernandez and his students have produced 80 drone shows across the country this year. In Colorado, the team has performed at St. Vrain school community events, for groups such as the local senior center and at municipal celebrations, including Longmont’s Fourth of July event, where their show preceded the fireworks. Recently,
+the team partnered with Make-A-Wish to support a drone show for a wish recipient in Holyoke
+. Each performance gives students an opportunity to use their technical and creative skills in service to others.
+“What makes Danny an exceptional educator is the trust he places in his students,” said Joe McBreen, assistant superintendent of innovation for St. Vrain Valley Schools. “He gives them the tools and the responsibility to take an idea from a sketch to the night sky. When students see a crowd look up at a show they created, they see what they’re capable of and what their work can mean to someone else.”
+
+Source: https://www.svvsd.org/2026/12/07/danny-hernandez-named-educator-of-the-year-by-congressman-joe-neguse/
 
 ### A Domino Effect for Good: Centennial Elementary Donates 500+ Boxes of Cereal
 
@@ -260,21 +275,6 @@ Support Sessions
 Learn More About St. Vrain’s High-Quality Preschool Options
 
 Source: https://www.svvsd.org/2026/11/09/2027-28-preschool-registration-begins-december-8/
-
-### Longmont High Students Score in Top 10% on National Business Exams
-
-- Published: 2026-11-06T14:14:45-07:00
-- Source URL: https://www.svvsd.org/2026/11/06/longmont-high-students-score-in-top-10-on-national-business-exams/
-
-Forty-two students at Longmont High School scored in the top 10% nationwide on rigorous exams testing their business knowledge. The exams are part of the school’s High School of Business program, a national accelerated business administration program of
-MBA Research & Curriculum Center
-. More than 7,000 students across the country participated in the program during the 2025-26 school year.
-Students in Longmont High’s High School of Business program complete real, hands-on business projects through a series of six courses. The program also offers internships and opportunities to earn college credits.
-As members of Colorado’s largest Future Business Leaders of America chapter, students participate in academic competitions and leadership development opportunities. The Trojan Podcast Network and a sports marketing course provide additional ways to explore media production, corporate partnerships, social media marketing, and event management.
-These experiences prepare students for college business administration programs and careers in business while providing a foundation for those interested in starting a business of their own.
-Learn More about Longmont’s High School of Business Program
-
-Source: https://www.svvsd.org/2026/11/06/longmont-high-students-score-in-top-10-on-national-business-exams/
 
 ### District alerts
 

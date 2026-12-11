@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-06T10:01:30.782568-07:00
+generated_at: 2026-12-10T18:28:25.898823-07:00
 coverage_window_days: 90
 section_title: Financial transparency
 ---
@@ -53,7 +53,7 @@ Source: https://www.svvsd.org/departments/financial-services/required-financial-
 ### District Financial Audits
 
 - Canonical URL: https://www.svvsd.org/departments/financial-services/required-financial-transparency/district-financial-audits-2/
-- Last modified: 2026-11-12T14:34:14-07:00
+- Last modified: 2026-12-08T09:27:34-07:00
 
 District Financial Audits
 The District is audited annually on its financial performance. National independent auditing firm of CliftonLarsonAllen LLP provided financial services to the District since fiscal year 2019.
