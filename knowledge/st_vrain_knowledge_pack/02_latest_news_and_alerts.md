@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-10T18:28:25.898823-07:00
+generated_at: 2026-12-11T18:26:36.905877-07:00
 coverage_window_days: 90
 section_title: Latest news and alerts
 ---
@@ -7,6 +7,23 @@ section_title: Latest news and alerts
 # Latest news and alerts
 
 ### District news
+
+### Silver Creek’s Justelle Grandsaert Named Colorado Civic Educator of the Year
+
+- Published: 2026-12-10T15:15:28-07:00
+- Source URL: https://www.svvsd.org/2026/12/10/silver-creeks-justelle-grandsaert-named-colorado-civic-educator-of-the-year/
+
+What would it take to build a skate park or start the school day later? In Justelle Grandsaert’s government class at Silver Creek High School, questions like these can lead to a conversation with someone who helps make those decisions. Students choose a local issue they care about, and Grandsaert helps them connect with community leaders to ask questions and make their case.
+On Dec. 10, Civics for Colorado surprised Grandsaert at a Silver Creek assembly with the
+2026 Colorado Civic Educator of the Year award
+. She has taught at Silver Creek since the school opened in 2001.
+That work extends beyond Silver Creek. Grandsaert helps lead St. Vrain’s annual
+Doing Democracy Day
+, where students from different high schools work together on local issues. They interview community leaders, weigh possible solutions and present their recommendations. It’s a chance to hear how others see the same problem and explain why they would approach it a certain way.
+Grandsaert also mentors student teachers. The advice she gives them reflects what she models in her own classroom: build relationships with students and give them room to think for themselves. For her government students, that can start with a question about their own school day and end with a conversation they might never have thought to start.
+Read the article from the Times-Call
+
+Source: https://www.svvsd.org/2026/12/10/silver-creeks-justelle-grandsaert-named-colorado-civic-educator-of-the-year/
 
 ### Danny Hernandez Named Educator of the Year by Congressman Joe Neguse
 
@@ -238,43 +255,6 @@ Looking back, he doesn’t focus much on the individual results. What stands out
 It’s an approach he...
 
 Source: https://www.svvsd.org/2026/11/10/a-new-era-for-skyline-athletics/
-
-### 2027-28 Preschool Registration Begins Dec. 8
-
-- Published: 2026-11-09T14:17:00-07:00
-- Source URL: https://www.svvsd.org/2026/11/09/2027-28-preschool-registration-begins-december-8/
-
-St. Vrain Valley Schools offers high-quality preschool programs across the district that support children’s learning, growth, and connection to their school community. Families can choose from half-day morning and afternoon sessions, with full-day programs available at select schools.
-St. Vrain Valley Schools Preschool Application:
-Dec. 8, 2026: The district preschool application opens Dec. 8, 2026 for all families, including those applying for tuition-based preschool for their 3-year-old.
-Colorado Universal Preschool (UPK) Application
-:
-Children must be
-4 years old on or before Oct. 1, 2027
-, to qualify for UPK. Families seeking UPK placement must complete both the district preschool application and the UPK application. The link to the UPK application is available within the district preschool application. Families are encouraged to apply early to increase the opportunity of placement at a family’s school of choice.
-Universal Preschool (UPK) Registration Timeline:
-Due to changes in the State of Colorado’s Universal Preschool (UPK) registration timeline and requirements,
-all preschool registration windows will now open Dec. 8, 2026
-, including registration for families who qualify for Continuity of Care pre-registration.
-UPK
-continuity of care
-pre-registration opens Dec. 8, 2026 for eligible families including returning preschoolers, children with a sibling attending the requested school, and children of St. Vrain employees. Families must identify their school of choice in their application.
-UPK general registration opens Dec. 8, 2026.
-Families who qualify for continuity of care will continue to receive priority placement
-, provided they submit their application during the priority application window, December 8 through February 1.
-2027-28 Preschool Registration Information and Locations
-Registration Process Support Sessions:
-Open house events will be available to support families with the
-2027
-–
-28 preschool registration process.
-Computers and one-on-one assistance will be available to help families complete the St. Vrain Valley Schools Preschool Application and, for children who will be 4 years old on or before Oct. 1, 2027, the Colorado Universal Preschool (UPK) application. Walk-ins are welcome!
-View the full list of support session dates and times here:
-Support Sessions
-.
-Learn More About St. Vrain’s High-Quality Preschool Options
-
-Source: https://www.svvsd.org/2026/11/09/2027-28-preschool-registration-begins-december-8/
 
 ### District alerts
 

@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-10T18:28:25.898823-07:00
+generated_at: 2026-12-11T18:26:36.905877-07:00
 source_count: 8
 source_urls:
   - https://www.svvsd.org/wp-sitemap.xml
@@ -491,6 +491,23 @@ Source: https://www.svvsd.org/about/district-overview/awards-recognitions/
 
 ### District news
 
+### Silver Creek’s Justelle Grandsaert Named Colorado Civic Educator of the Year
+
+- Published: 2026-12-10T15:15:28-07:00
+- Source URL: https://www.svvsd.org/2026/12/10/silver-creeks-justelle-grandsaert-named-colorado-civic-educator-of-the-year/
+
+What would it take to build a skate park or start the school day later? In Justelle Grandsaert’s government class at Silver Creek High School, questions like these can lead to a conversation with someone who helps make those decisions. Students choose a local issue they care about, and Grandsaert helps them connect with community leaders to ask questions and make their case.
+On Dec. 10, Civics for Colorado surprised Grandsaert at a Silver Creek assembly with the
+2026 Colorado Civic Educator of the Year award
+. She has taught at Silver Creek since the school opened in 2001.
+That work extends beyond Silver Creek. Grandsaert helps lead St. Vrain’s annual
+Doing Democracy Day
+, where students from different high schools work together on local issues. They interview community leaders, weigh possible solutions and present their recommendations. It’s a chance to hear how others see the same problem and explain why they would approach it a certain way.
+Grandsaert also mentors student teachers. The advice she gives them reflects what she models in her own classroom: build relationships with students and give them room to think for themselves. For her government students, that can start with a question about their own school day and end with a conversation they might never have thought to start.
+Read the article from the Times-Call
+
+Source: https://www.svvsd.org/2026/12/10/silver-creeks-justelle-grandsaert-named-colorado-civic-educator-of-the-year/
+
 ### Danny Hernandez Named Educator of the Year by Congressman Joe Neguse
 
 - Published: 2026-12-07T14:15:40-07:00
@@ -721,43 +738,6 @@ Looking back, he doesn’t focus much on the individual results. What stands out
 It’s an approach he...
 
 Source: https://www.svvsd.org/2026/11/10/a-new-era-for-skyline-athletics/
-
-### 2027-28 Preschool Registration Begins Dec. 8
-
-- Published: 2026-11-09T14:17:00-07:00
-- Source URL: https://www.svvsd.org/2026/11/09/2027-28-preschool-registration-begins-december-8/
-
-St. Vrain Valley Schools offers high-quality preschool programs across the district that support children’s learning, growth, and connection to their school community. Families can choose from half-day morning and afternoon sessions, with full-day programs available at select schools.
-St. Vrain Valley Schools Preschool Application:
-Dec. 8, 2026: The district preschool application opens Dec. 8, 2026 for all families, including those applying for tuition-based preschool for their 3-year-old.
-Colorado Universal Preschool (UPK) Application
-:
-Children must be
-4 years old on or before Oct. 1, 2027
-, to qualify for UPK. Families seeking UPK placement must complete both the district preschool application and the UPK application. The link to the UPK application is available within the district preschool application. Families are encouraged to apply early to increase the opportunity of placement at a family’s school of choice.
-Universal Preschool (UPK) Registration Timeline:
-Due to changes in the State of Colorado’s Universal Preschool (UPK) registration timeline and requirements,
-all preschool registration windows will now open Dec. 8, 2026
-, including registration for families who qualify for Continuity of Care pre-registration.
-UPK
-continuity of care
-pre-registration opens Dec. 8, 2026 for eligible families including returning preschoolers, children with a sibling attending the requested school, and children of St. Vrain employees. Families must identify their school of choice in their application.
-UPK general registration opens Dec. 8, 2026.
-Families who qualify for continuity of care will continue to receive priority placement
-, provided they submit their application during the priority application window, December 8 through February 1.
-2027-28 Preschool Registration Information and Locations
-Registration Process Support Sessions:
-Open house events will be available to support families with the
-2027
-–
-28 preschool registration process.
-Computers and one-on-one assistance will be available to help families complete the St. Vrain Valley Schools Preschool Application and, for children who will be 4 years old on or before Oct. 1, 2027, the Colorado Universal Preschool (UPK) application. Walk-ins are welcome!
-View the full list of support session dates and times here:
-Support Sessions
-.
-Learn More About St. Vrain’s High-Quality Preschool Options
-
-Source: https://www.svvsd.org/2026/11/09/2027-28-preschool-registration-begins-december-8/
 
 ### District alerts
 
@@ -2473,24 +2453,35 @@ Source: https://www.svvsd.org/departments/assessment-curriculum-instruction/curr
 ### eCredit Recovery 2026-27
 
 - Canonical URL: https://www.svvsd.org/departments/assessment-curriculum-instruction/curriculum/elearning/ecredit-recovery/
-- Last modified: 2026-09-30T14:46:26-06:00
+- Last modified: 2026-12-11T11:50:36-07:00
 
 Overview
-Students who have failed specific core courses have another opportunity for success through the SVVSD eCredit Recovery Program. St. Vrain Valley School District offers this hybrid credit recovery program that allows students to recover credit by retaking only the concepts in which they were previously unsuccessful through a blended learning model. The eCredit program uses the award-winning K-12 software-based curriculum from Edmentum which is aligned with both the state content standards and the St. Vrain Valley School District Scope and Sequence.
+SVVS offers a blended model utilizing a highly qualified content teacher for in-person support while using a digital curriculum. eCredit supports regular classroom instruction and emphasizes the rigor and excellence that is expected of all St. Vrain graduates. The eCredit program uses the K-12 software-based curriculum from Edmentum which is aligned with both the state content standards and the St. Vrain Valley School District scope and sequence.
+The purpose of eCredit is to give high school students the opportunity to recover credit for core courses they have not yet passed. The program focuses on two primary goals:
+Enabling students to earn the credits needed to graduate on time
+Helping students stay on track with their academic progression
+How eCredit Works
 We currently offer high school credit recovery courses in
 Math, Social Studies, English, Science and Health, and Personal Financial Literacy
 .
-As a hybrid option for recovering credit, the eCredit program offers students the
-opportunity to meet face-to-face with licensed teachers after-school
-, as well as the flexibility of completing their coursework online from anywhere and at any time.
-In order to receive final credit in the SVVSD eCredit recovery program, students in the program must successfully complete required coursework, quizzes and tests within the
-ten-week session
+Through a hybrid learning model, students complete coursework
+in class alongside a qualified teacher
+while retaining the flexibility to work on select items independently outside of the classroom environment. To
+maintain academic integrity,
+all assessments must be completed in class
+in the presence of the teacher
 .
-Students participating in the eCredit Recovery Program receive academic support from a licensed teacher.
-Teachers closely monitor student progress and communicate frequently with students, guardians and counselors.
-Students in the during-the-day program are mentored daily by a certified teacher.
-Students earn letter grades towards graduation for successful completion of each course.
-Typically, each school year we will run two ten-week sessions (fall session starts in September and spring session in February). In June we offer a summer session, which runs three-weeks (M-F).
+Students earn letter grades toward graduation by mastering all coursework requirements at
+70% or above
+. eCredit course grades
+do not
+replace the previous “F” on the transcript, but are averaged into the student’s overall GPA.
+Most SVVS high schools offer eCredit within a student’s regular daytime schedule. Reach out to your student’s counselor for availability.
+Each school year, SVVS offers
+two 10-week After School sessions
+(beginning in September and February) and an intensive
+three-week Summer Session
+(Monday–Friday) in June.
 eCredit Sessions Available –
 Fall
 (10 Week Session)
@@ -2501,14 +2492,19 @@ Summer
 Register:
 Aug. 24 – Sept. 14
 Seniors ONLY
-Dec. 15, 2026 – Jan. 11, 2027
+Dec. 14 – Jan. 11
 All Grades
-Jan. 12 – Feb. 1, 2027
+Jan. 12 – Feb. 1
 April. 22 – May 26
 Session Runs:
 Sept. 22 – Dec. 3
-Feb. 9 – April 22, 2027
-June 7 – June 25, 2027
+Tues. & Thurs.
+3:00 – 5:00 pm
+Feb. 9 – April 22 Tues. & Thurs.
+3:00 – 5:00 pm
+June 7 – June 25
+Mon. – Fri.
+9:00 am – 12:00 pm
 
 Source: https://www.svvsd.org/departments/assessment-curriculum-instruction/curriculum/elearning/ecredit-recovery/
 
@@ -2605,83 +2601,95 @@ Source: https://www.svvsd.org/departments/assessment-curriculum-instruction/curr
 ### Fall 2027 eCredit Recovery
 
 - Canonical URL: https://www.svvsd.org/departments/assessment-curriculum-instruction/curriculum/elearning/ecredit-recovery/fall-ecredit-recovery/
-- Last modified: 2026-12-10T07:34:16-07:00
+- Last modified: 2026-12-11T13:26:30-07:00
 
-Overview
-Students who have failed specific core courses have another opportunity for success through the SVVSD eCredit Recovery Program. St. Vrain Valley School District offers this hybrid credit recovery program that allows students to recover credit by retaking only the concepts in which they were previously unsuccessful through a blended learning model.
-Fall 2026 Registration – CLOSED
-Missed the registration window? – WAITLIST CLOSED
-Registration Dates:
-Fall 2026 eCredit Registration:
-OPENS TO ALL GRADES (10th-12th) – Registration has closed
-If you are not sure what course to register for, we recommend reaching out to your counselor ASAP about what options you have.
-Courses offered – Fall 2026 eCredit Recovery session:
-English 9A/B, English 10A/B, English 11 A/B, English 12 A/B
-World Studies A/B, US History A/B, US Government A/B, Personal Financial Literacy
-Algebra 1A/B, Geometry A/B, Algebra 2A/B, Int Algebra A/B
-Biology A/B, Chemistry A/B, Physics A/B and Health
-PLEASE NOTE:
-Not all sites will offer every course listed above. Availability of teachers for that content area determine what courses will be offered.
-Locations and Schedules
-Fall eCredit begins on
-Tuesday, Sept. 22nd and ends on Thursday, Dec. 3rd
+Registration Windows & Fees
+All courses are worth
+0.5 credits
 .
-Fall eCredit runs Tuesday/Thursdays from 3:00 – 5:00 pm at the following locations
+Registration Group
+Dates
+Standard Fee
+Education Benefits / F&R Fee
+Grades
+(10th–12th)
+TBD
+$150 / course
+$75 / course
+*To qualify for the Education Benefits discount, approval must already be on file with your home high school.
+Courses Offered
+English:
+English 9 A/B, English 10 A/B, English 11 A/B, English 12 A/B
+Math:
+Algebra 1 A/B, Geometry A/B, Algebra 2 A/B, Int Algebra A/B
+Science:
+Biology A/B, Chemistry A/B, Physics A/B
+Social Studies:
+World Studies A/B, US History A/B, US Government A/B
+Electives / Required:
+Health, Personal Financial Literacy (PFL)
+Locations & Schedules
+Session Dates:
+TBD (10 weeks)
+Standard Schedule:
+Tuesdays & Thursdays, 3:00 – 5:00 PM
+High School
+Schedule
+Subjects Offered
 Erie HS
-– English, Social Studies, Health, & PFL
+Tue / Thu
+TBD
 Frederick HS
-– English, Social Studies, Math (FULL), Science, Health, & PFL
+Tue / Thu
+TBD
 Longmont HS
-– English, Social Studies, Health, & PFL
-Mead High
-– English, Social Studies, Math, Science, Health, & PFL
-Niwot High
-– English, Social Studies, Science, Health, & PFL
-Silver Creek High
-– Math, Health, & PFL
-Skyline High
-– English, Social Studies, Math, Health, & PFL
-Final note
-: Meeting days may be subject to change depending on teacher availability at certain locations. Communication from the eLearning office and/or the eCredit teacher will make students and families aware of any last-minute changes. Thanks in advance for your understanding!
+Tue / Thu
+TBD
+Lyons HS
+Tue / Thu
+TBD
+Mead HS
+Mon / Thu
+TBD
+Niwot HS
+Tue / Thu
+TBD
+Skyline HS
+Tue / Thu
+TBD
+If your preferred location is full, please fill out the waitlist here.
+Note: Meeting days and times are subject to change based on teacher availability. Please watch your email for updates from the eLearning office.
 Required Parent/Guardian Orientation
-ONLINE Parent Orientation will be REQUIRED for ALL PARENTS/GUARDIANS that have a student enrolled in the Fall 2026 eCredit Session.
-This orientation is a 12-minute video
-that will need to be completed before the eCredit start date.
-ENGLISH
-– Parent/Guardian Orientation
-SPANISH
-– Orientación para padre o tutores
-Once Registration has ended on Thursday, September 14th, we will send out an email by September,18th with all the information regarding this eCredit Session and a reminder that guardians must view the Parent/Guardian Orientation.
-If you have any questions, please email
-elearning-department-group@svvsd.org
-or call our office at 303-702-7906.
-Fees and Registration
-$150/0.5 Credit
-Please only Register your student for ONE COURSE AT A TIME
-. If a student finishes the first course ON or BEFORE October 24th, 2025 they will given a link to register for a 2nd course and receive a discount ($75).
-STUDENTS APPROVED for Education Benefits
-$75/0.5 Credit
-Please only register your student for ONE course at a time
+All parents/guardians with a student enrolled in the Fall 2027 session
+must watch
+the online orientation video:
+Watch Parent Orientation (English)
+Ver Orientación para Padres (Español)
+Once registration closes, you will receive an email with full session details and an orientation reminder. For questions, call the eLearning office at
+303-702-7906
 .
-If a student finishes the first course ON or BEFORE October 25th, 2024 they will given a link to register for a 2nd course and receive a discount ($40).
-If your site is full (we will update the above list of locations and/or an error message will generate in RevTrak), please use this form to
-join our waitlist
-. If any spots are available elsewhere, eLearning staff will reach out to the waitlist
-by Sept. 18th
-. If you fill out the waitlist and do NOT hear from the eLearning Dept about a spot opening, please reach out to your counselor about other options.
-If your school location is filled, please
-CLICK HERE
-to be put on our waitlist.
-Our Next Session: Spring 2027 –
-CLICK HERE
-for more information.
+Please read before you register:
+To remain enrolled and earn credit, students must meet two strict benchmarks:
+Attendance Policy:
+Only
+3 absences
+are permitted during the session, regardless of the reason. Students with more than 3 absences risk being dropped from the program.
+Weekly Pacing:
+Students are required to make at least
+10% progress every week
+in order to complete one course over the 10-week session.
+CLICK HERE to Register
+Looking Ahead
+Interested in our next session?
+Click here for Spring 2028 information
+.
 
 Source: https://www.svvsd.org/departments/assessment-curriculum-instruction/curriculum/elearning/ecredit-recovery/fall-ecredit-recovery/
 
 ### Spring 2027 eCreditRecovery
 
 - Canonical URL: https://www.svvsd.org/departments/assessment-curriculum-instruction/curriculum/elearning/ecredit-recovery/spring-ecredit-recovery26/
-- Last modified: 2026-12-10T08:55:45-07:00
+- Last modified: 2026-12-11T13:19:41-07:00
 
 Registration Windows & Fees
 All courses are worth
@@ -2702,7 +2710,6 @@ Jan. 12 – Feb. 1, 2027
 $150 / course
 $75 / course
 *To qualify for the Education Benefits discount, approval must already be on file with your home high school.
-Click HERE to Register
 Courses Offered
 English:
 English 9 A/B, English 10 A/B, English 11 A/B, English 12 A/B
@@ -2755,6 +2762,17 @@ Ver Orientación para Padres (Español)
 Once registration closes, you will receive an email with full session details and an orientation reminder. For questions, call the eLearning office at
 303-702-7906
 .
+Please read before you register:
+To remain enrolled and earn credit, students must meet two strict benchmarks:
+Attendance Policy:
+Only
+3 absences
+are permitted during the session, regardless of the reason. Students with more than 3 absences risk being dropped from the program.
+Weekly Pacing:
+Students are required to make at least
+10% progress every week
+in order to complete one course over the 10-week session.
+CLICK HERE to Register
 Looking Ahead
 Interested in our next session?
 Click here for Summer 2027 information
@@ -9916,18 +9934,18 @@ Source: https://www.svvsd.org/departments/human-resources/benefits-previous/fmla
 ### Employee Health Benefits
 
 - Canonical URL: https://www.svvsd.org/departments/human-resources/benefits/
-- Last modified: 2026-12-10T08:40:01-07:00
+- Last modified: 2026-12-11T13:15:59-07:00
 
+review the 2027 (January-June) Benefits Enrollment Guide
 2027 Benefits Year Change
-2027 (January-June) Open Enrollment Guide
-3-minute Video: Benefits Year Change Explained
 In 2027, St. Vrain Valley Schools will permanently change its benefits plan year from a January-December cycle to a July-June cycle, aligning our benefits year with the academic calendar.
-As a result of this change to our plan year cycle, the elections you make this November will cover just
+As a result of this change to our plan year cycle, the elections you made during Open Enrollment this past November will cover just
 the first
 six months of 2027
 — January 1 through June 30. The same benefit plans will be available with no increases to premiums for the six-month period. We will then hold Open Enrollment again in the spring so you can make your elections for the new July-June plan year.
 Open Enrollment will be held in the spring of each year going forward, and will no longer be offered in the fall.
-The 3-minute video above explains the plan year change and how deductibles, dental, vision, and other benefits will work during the six-month plan year.
+The 3-minute video below explains the plan year change and how deductibles, dental, vision, and other benefits will work during the six-month plan year.
+3-minute Video: Benefits Year Change Explained
 Health Plan Documents
 2027 (January – June) Plan Documents
 St. Vrain Valley Schools Summary Plan Description (SPD)
@@ -9953,14 +9971,7 @@ The Hartford Short Term Disability Policy Document
 The Hartford Basic Life Policy Document – Certified/Classified
 The Hartford Basic Life Policy Document – Administrative/Professional/Technical
 The Hartford Voluntary Life Policy Document
-Benefits Enrollment Help
-If you would like to make benefits changes and need in-person assistance, or have questions about the plan year change, schedule an appointment at one of our Open Enrollment Labs at the ESC Boardroom at 395 S. Pratt Pkwy, Longmont, CO 80501 on one of the following dates.
-Monday, November 2: 2:30pm – 6:00pm
-Wednesday, November 4: 7:00am – 11:00am
-Tuesday, November 10: 3:30pm – 6:00pm
-All Open Enrollment Lab appointments are currently full, but you may still make an appointment by phone or in-person:
-Schedule Open Enrollment assistance with Lori Holt
-Schedule Open Enrollment assistance with Leticia Tapia
+Benefits Questions & Assistance
 Lori Holt
 Benefits Technician
 Benefits Eligibility & Enrollment – Employees with the last name A-L
@@ -11511,7 +11522,7 @@ Source: https://www.svvsd.org/departments/human-resources/prospective-employees/
 ### Recruiting Events
 
 - Canonical URL: https://www.svvsd.org/departments/human-resources/prospective-employees/recruiting-events-job-fairs/
-- Last modified: 2026-12-10T08:52:47-07:00
+- Last modified: 2026-12-10T10:24:33-07:00
 
 St. Vrain Valley Schools regularly attends recruiting events throughout the year. Upcoming events will be posted here as dates become available. For questions regarding St. Vrain’s event schedule please email: humanresources@svvsd.org
 Workforce Boulder County 55+ Job Fair
@@ -14440,7 +14451,7 @@ Source: https://www.svvsd.org/departments/priority-programs/homeless-education/
 ### Summer Learning Opportunities
 
 - Canonical URL: https://www.svvsd.org/departments/priority-programs/project-launch-summer-literacy/
-- Last modified: 2026-12-08T12:17:53-07:00
+- Last modified: 2026-12-10T11:29:32-07:00
 
 Project Launch Elementary School
 Through Project Launch, elementary students can strengthen their reading and math skills over the summer in a fun, friendly camp-like environment. They will receive small classroom instruction from high-quality St. Vrain teachers, allowing them to get extra support for a great start on the upcoming school year. This program is designed for students with a READ plan who need additional instruction to achieve grade-level reading goals.
