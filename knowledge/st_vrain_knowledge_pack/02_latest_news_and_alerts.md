@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-11T18:26:36.905877-07:00
+generated_at: 2026-12-14T21:58:52.743209-07:00
 coverage_window_days: 90
 section_title: Latest news and alerts
 ---
@@ -7,6 +7,27 @@ section_title: Latest news and alerts
 # Latest news and alerts
 
 ### District news
+
+### Silver Creek High School and Trail Ridge Middle School Earn National Recognition for Inclusion
+
+- Published: 2026-12-14T11:17:06-07:00
+- Source URL: https://www.svvsd.org/2026/12/14/silver-creek-high-school-and-trail-ridge-middle-school-earn-national-recognition-for-inclusion/
+
+Silver Creek High School and Trail Ridge Middle School are among just 16 schools in Colorado named 2026 National Banner Unified Champion Schools by Special Olympics, recognizing their commitment to creating school communities where students of all abilities have opportunities to participate, lead, and build meaningful friendships.
+The national recognition is awarded to schools that meet 10 standards of excellence across three areas of focus: Unified Sports, inclusive youth leadership, and whole-school engagement. Schools must also demonstrate a commitment to sustaining these opportunities for future generations of students.
+At Silver Creek High School, students with and without disabilities compete alongside one another through Unified Basketball and Unified Bowling. This fall, Silver Creek also welcomed students from across St. Vrain for the district’s Unified Flag Football Expo.
+For Ericka Pilon, mathematics teacher and Unified Bowling coach at Silver Creek, some of the most meaningful outcomes of the program are the friendships students develop and the perspectives they gain from one another.
+“Our mentors don’t just support their peers; they grow into better people themselves by learning how the world looks through someone else’s eyes,” shared Pilon.
+At Trail Ridge Middle School, a longstanding commitment to Unified programming has extended into the performing arts. In 2024, Trail Ridge became the first middle school in St. Vrain to introduce
+Unified Theater
+, bringing students together through acting, technical production, costume design, and mentorship. That same year, Special Olympics Colorado recognized Trail Ridge with its Chaka Sutton Unified Champion School of the Year award.
+“Since our program was first recognized in 2021, Unified has truly been a game changer—transforming the culture here at Trail Ridge and opening doors for so many of our students,” shared Eddie Cloke, Principal of Trail Ridge Middle School. “Being named a National Banner Unified Champion School is such a proud moment for our staff and kids, and a testament to the meaningful opportunities this program continues to create.”
+Across St. Vrain Valley Schools, Unified programming continues to expand opportunities for students of all abilities. From school-based athletic teams and theater productions to districtwide traditions such as the Unified Day of Champions, students are finding new ways to share their talents, develop leadership skills, and connect with one another.
+For Pilon, the national designation represents the collective efforts of the students, educators, coaches, and families who make these experiences possible throughout the school year.
+“This award is a visible reminder of the work we all do day in and day out.”
+Learn more about the Special Olympics National Banner Recognition Program and view the full list of 2026 honorees.
+
+Source: https://www.svvsd.org/2026/12/14/silver-creek-high-school-and-trail-ridge-middle-school-earn-national-recognition-for-inclusion/
 
 ### Silver Creek’s Justelle Grandsaert Named Colorado Civic Educator of the Year
 
@@ -224,37 +245,6 @@ Learning Through Service and Community Connection
 Across St. Vrain Valley Schools...
 
 Source: https://www.svvsd.org/2026/11/11/st-vrain-valley-schools-honor-veterans-through-learning-remembrance-and-community-traditions/
-
-### A New Era for Skyline Athletics
-
-- Published: 2026-11-10T15:40:18-07:00
-- Source URL: https://www.svvsd.org/2026/11/10/a-new-era-for-skyline-athletics/
-
-Four league championships, new facilities, and a renewed approach to athletics have given Skyline High School plenty to celebrate this fall.
-Skyline High School has a few new championship banners to hang.
-The Falcons finished the fall season with four Colorado League titles, including a boys golf championship that had been 25 years in the making, a pair of cross country titles, and a girls volleyball championship that ended a 16-year drought.
-For Assistant Principal and Athletic Director Alan Culpepper, who joined Skyline this year, the results have been exciting. But what’s been even more encouraging is watching students and coaches begin to recognize what their programs are capable of accomplishing.
-“It’s not just one thing to be competitive, but to actually win games and win matches and win races. It takes a different mindset,” Culpepper said.
-That shift has come during a year of significant change for Skyline athletics. A move to the Colorado League for most sports, a new stadium, a renovated gymnasium, and new leadership have brought fresh opportunities for students and coaches alike.
-A Fall Worth Celebrating
-The boys golf team started things off with Skyline’s first league championship in 25 years. The Falcons dominated the league tournament, sweeping the top five individual positions. Zack Lacrosse also qualified for the state tournament, continuing his success among Colorado’s top high school golfers.
-Cross country followed with two more championships, although those titles came down to much closer finishes.
-Both the boys and girls teams won their respective league championships by narrow margins. On the girls side, runners who had competed at the junior varsity level during parts of the season stepped into varsity roles for the championship meet, helping secure the team title.
-The races were so close that every position mattered.
-For Culpepper, the experience was particularly rewarding. The school doesn’t even have an existing cross country championship banner to update. They’ll need to order a new one.
-Girls volleyball added another highlight to the season, winning its first league championship in approximately 16 years and earning a trip to regionals.
-The team was young, with as many as three freshmen starting at times, but continued to improve throughout the season. Head coach Kevin Ratzlaff was named the league’s Co-Coach of the Year, and freshman Naomi Victor earned Player of the Year honors.
-At regionals, Skyline faced some of the state’s strongest competition, including top-ranked Lewis-Palmer. The Falcons battled through difficult matches and showed they could compete against high-level programs.
-Boys soccer also made significant strides. The Falcons finished just one spot outside the state playoff field, ranking 33rd when 32 teams qualified. Although the team narrowly missed the postseason, several players earned All-League recognition after a season filled with competitive matches.
-Football also showed growth this fall while competing in a challenging league. Under the leadership of head coach Justin Vogt and his staff, the Falcons continued to build their program, increasing student participation and emphasizing hard work, accountability, and teamwork. Culpepper praised the coaching staff for keeping students engaged and focused on improvement throughout the season, reinforcing that success isn’t measured by wins and losses alone.
-More Than Winning
-Culpepper knows a thing or two about competition.
-Before moving into education and athletic leadership, he represented the United States in two Olympic Games, competed on four World Championships teams, won the U.S. Olympic Marathon Trials, and finished fourth in the Boston Marathon.
-Looking back, he doesn’t focus much on the individual results. What stands out is the work it took to get there.
-“It really boiled down to that pursuit of excellence more than anything else,” Culpepper said. “I was always pushing to get the most out of myself.”
-It’s an approach he...
-
-Source: https://www.svvsd.org/2026/11/10/a-new-era-for-skyline-athletics/
 
 ### District alerts
 
