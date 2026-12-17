@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-14T21:58:52.743209-07:00
+generated_at: 2026-12-17T08:01:05.222198-07:00
 coverage_window_days: 90
 section_title: CDE accountability and profile
 ---

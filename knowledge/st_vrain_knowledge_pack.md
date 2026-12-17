@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-14T21:58:52.743209-07:00
+generated_at: 2026-12-17T08:01:05.222198-07:00
 source_count: 8
 source_urls:
   - https://www.svvsd.org/wp-sitemap.xml
@@ -491,6 +491,70 @@ Source: https://www.svvsd.org/about/district-overview/awards-recognitions/
 
 ### District news
 
+### St. Vrain Valley Schools to Launch Student Opportunity Tax Credit Fund in 2027
+
+- Published: 2026-12-16T14:35:52-07:00
+- Source URL: https://www.svvsd.org/2026/12/16/st-vrain-valley-schools-to-launch-student-opportunity-tax-credit-fund-in-2027/
+
+St. Vrain Valley Schools is preparing to launch the St. Vrain Student Opportunity Tax Credit Fund, an independent Scholarship Granting Organization (SGO) that will expand access to educational opportunities for students across the district.
+Beginning Jan. 1, 2027, a new federal tax credit will allow eligible taxpayers to receive a dollar-for-dollar credit of up to $1,700 for qualifying contributions to eligible Scholarship Granting Organizations.
+Through the St. Vrain Student Opportunity Tax Credit Fund, contributions will support scholarships for eligible students in areas such as summer programming, outdoor education experiences, special education services, and other educational opportunities.
+Additional information will be shared in the coming weeks as the fund launches. To learn more about the fund and how the federal tax credit works, visit
+svvsdtaxcreditfund.org
+.
+
+Source: https://www.svvsd.org/2026/12/16/st-vrain-valley-schools-to-launch-student-opportunity-tax-credit-fund-in-2027/
+
+### Nutrition Services Earns State Recognition for Farm to School Campaign
+
+- Published: 2026-12-16T13:55:52-07:00
+- Source URL: https://www.svvsd.org/2026/12/16/nutrition-services-earns-state-recognition-for-farm-to-school-campaign/
+
+St. Vrain’s Nutrition Services earned the Top Promotional Campaign award in the Urban Division of the 2026 Farm to School Showcase Awards, presented by the Colorado Department of Agriculture and Nourish Colorado.
+The district was recognized for its efforts to promote locally sourced foods through bilingual newsletters, digital displays, and its first-ever student design contest, reaching families across more than 50 schools.
+Judges also highlighted St. Vrain’s Nacho Supreme, a school lunch entrée featuring pork raised by the district’s agricultural science students.
+St. Vrain’s Nutrition Services team will be formally recognized by Gov. Jared Polis on Jan. 6 at Metropolitan State University of Denver.
+
+Source: https://www.svvsd.org/2026/12/16/nutrition-services-earns-state-recognition-for-farm-to-school-campaign/
+
+### St. Vrain Volleyball Teams Close Out Seasons at State Championships
+
+- Published: 2026-12-16T08:11:52-07:00
+- Source URL: https://www.svvsd.org/2026/12/16/st-vrain-volleyball-teams-close-out-seasons-at-state-championships/
+
+On Thursday, Nov. 12, three St. Vrain volleyball teams competed in the opening round of the state tournament at the Denver Coliseum after winning their respective regional brackets. Congratulations to Niwot and Mead (Class 4A) and Lyons (Class 2A) on outstanding seasons and a successful year of competition!
+View the full photo album here
+
+Source: https://www.svvsd.org/2026/12/16/st-vrain-volleyball-teams-close-out-seasons-at-state-championships/
+
+### Skyline Senior Helps Bring “Memories of Mom” Book to Life
+
+- Published: 2026-12-16T07:58:20-07:00
+- Source URL: https://www.svvsd.org/2026/12/16/skyline-senior-helps-bring-memories-of-mom-book-to-life/
+
+When educator and author Lulu Buck began developing her latest children’s book, “Memories of Mom,” she knew the illustrations would need to capture the warmth of family memories and the cultural traditions woven throughout the story. To bring that vision to life, she connected with Skyline High School senior Chloe Zamora through St. Vrain Valley Schools’ student internship program. Jamie Carius, Internship Facilitator at the Innovation Center, helped organize the internship and coordinate the process, bringing together the students, family and educators involved. Her support helped establish a strong foundation for the partnership and connect the experience to meaningful work-based learning opportunities for Zamora. With guidance from Robert Work, a Design Instructor at the Innovation Center, Zamora began illustrating the book, establishing a creative partnership that would help bring Buck’s sixth manuscript to publication.
+Skyline High School senior Chloe Zamora and District Coordinator of Student Services Lulu Buck pose with “Memories of Mom,” written by Buck and illustrated by Zamora.
+The collaboration began in the spring, with much of the work taking place over the summer. Over approximately six months, Zamora created the illustrations for the 38-page book while balancing her coursework, athletics, and college applications. She began with storyboards and rough sketches before drawing the final artwork by hand using markers and colored pencils. By the time the school year began, almost all of the illustrations were complete, leaving the pair to refine details and incorporate elements that more fully reflected the story’s Latino cultural influences. Seeing the completed illustrations come together was especially rewarding for Zamora, who said the project was the largest and most public creative undertaking she had completed to date.
+Chloe Zamora signs copies of the book “Memories of Mom.”
+For Buck, the inspiration behind “Memories of Mom” came from her own family’s experience with grief. After her sons lost their father in 2019, creating a Día de los Muertos altar helped them remember him through the things he loved and the stories they shared. She wanted to bring that same positive approach to helping children process loss, incorporating meaningful objects and memories shared by people throughout the St. Vrain community. Bringing that message to life through illustrations required close collaboration and an understanding of the culture, with Zamora drawing inspiration from both the manuscript and her own family’s homes and experiences to develop the book’s characters and settings. She also offered creative input that helped reshape the ending, giving it a more hopeful and uplifting tone. Buck said she was impressed by Zamora’s ability to bring the characters to life and complete professional-quality illustrations in just six months, particularly while managing the demands of high school. The project also built on the guidance and encouragement Zamora received from Work, Skyline High School Art Teacher Jennifer McLees and Visual and Performing Arts Coordinator Sara Fadenrecht, who have all influenced her development as an artist.
+Chloe Zamora signs copies of the book “Memories of Mom.”
+With the book now published, this experience has created new opportunities for both. Buck, who has worked as an author for many years, plans to transition fully into writing as she retires from education, continuing to create stories and resources for families. Meanwhile, Zamora is considering future illustration opportunities as she prepares to graduate and pursue studies in interior design and architecture. She has already heard from other authors interested in collaborating on upcoming books, and hopes to continue to build her skills. Reflecting on the experience, Zamora described the internship as an opportunity to explore a career path she had not previously considered. The project gave her the chance to work with a published author an...
+
+Source: https://www.svvsd.org/2026/12/16/skyline-senior-helps-bring-memories-of-mom-book-to-life/
+
+### Shelly Henderson Named 2026 Manager of the Year by Rocky Mountain Governmental Purchasing Association
+
+- Published: 2026-12-15T16:22:10-07:00
+- Source URL: https://www.svvsd.org/2026/12/15/shelly-henderson-named-2026-manager-of-the-year-by-rocky-mountain-governmental-purchasing-association/
+
+Shelly Henderson, procurement manager for St. Vrain Valley Schools, has been named the 2026 Manager of the Year by the Rocky Mountain Governmental Purchasing Association (RMGPA) in recognition of her outstanding leadership and contributions to the field of public procurement.
+The association, a regional chapter of the Institute for Public Procurement (NIGP), represents public procurement professionals across Colorado and Wyoming.
+In her role with St. Vrain, Henderson works closely with schools, departments, and industry partners to secure the goods and services that support student learning and district operations. Her leadership has been instrumental in strengthening purchasing practices across the district, improving efficiency, and maximizing the impact of community investments in public education.
+Among her recent accomplishments, Henderson helped secure approval for $2.68 million in federal E-Rate reimbursements to support technology investments across the district. She has also played an integral role in supporting several major capital projects funded through St. Vrain’s 2024 bond initiative.
+Henderson was also recognized for her dedication to mentoring colleagues, advancing best practices in public procurement, and upholding high standards of transparency and fiscal accountability. She received the award at the RMGPA Winter Conference luncheon on Dec. 9 in Northglenn.
+
+Source: https://www.svvsd.org/2026/12/15/shelly-henderson-named-2026-manager-of-the-year-by-rocky-mountain-governmental-purchasing-association/
+
 ### Silver Creek High School and Trail Ridge Middle School Earn National Recognition for Inclusion
 
 - Published: 2026-12-14T11:17:06-07:00
@@ -589,145 +653,6 @@ He brought the book to the board meeting, too. In one scene, a friend named Jack
 When I asked Miles what he hoped his classmates would learn from his story, he talked about understanding cerebral palsy and what it means to include someone. Then he put it in terms any kid at recess would understand. He wanted them to know that “playing with all kinds of p...
 
 Source: https://www.svvsd.org/2026/11/20/miles-has-a-story/
-
-### Central and Niwot Elementary Earn National i-Ready Awards for Exceptional Growth
-
-- Published: 2026-11-18T09:36:43-07:00
-- Source URL: https://www.svvsd.org/2026/11/18/central-and-niwot-elementary-earn-national-i-ready-awards-for-exceptional-growth/
-
-Central Elementary and Niwot Elementary have earned 2026 national i-Ready Super Stretch Schools Awards for exceptional student growth in reading. The two St. Vrain Valley schools are among just 74 schools nationwide and five in Colorado recognized in reading this year.
-The awards, presented by Curriculum Associates, recognize schools where at least 55% of students meet their Stretch Growth goals, with a minimum of 200 students participating in both beginning- and end-of-year assessments.
-i-Ready supports personalized learning in reading and mathematics. Its Growth Model includes two measures: Typical Growth, which reflects expected annual progress, and Stretch Growth, which sets an ambitious, individualized goal to help students reach or maintain grade-level proficiency.
-St. Vrain is also recognizing Lyons Elementary and Columbine Elementary for exceptional student growth. Both schools met the same benchmark of at least 55% of students reaching their Stretch Growth goals, but their assessment participation counts fell slightly below the 200-student minimum required for the national award.
-This year’s recognitions include:
-National i-Ready Super Stretch Schools Awards
-Central Elementary – Reading
-Niwot Elementary – Reading
-District Recognition for Exceptional Growth
-Lyons Elementary – Reading and Mathematics
-Columbine Elementary – Mathematics
-These recognitions highlight the work of St. Vrain’s students and educators to advance academic achievement through personalized instruction and ambitious learning goals.
-###
-
-Source: https://www.svvsd.org/2026/11/18/central-and-niwot-elementary-earn-national-i-ready-awards-for-exceptional-growth/
-
-### Innovation Center’s Jayme Sneider Named Colorado BioScience Association Educator of the Year
-
-- Published: 2026-11-18T09:24:03-07:00
-- Source URL: https://www.svvsd.org/2026/11/18/innovation-centers-jayme-sneider-named-colorado-bioscience-association-educator-of-the-year/
-
-Jayme Sneider, biosciences teacher at St. Vrain Valley Schools’ Innovation Center, has been named the Colorado BioScience Association’s 2026 Educator of the Year.
-Sneider was recognized for connecting classroom instruction with applied industry experience. Her curriculum emphasizes rigorous laboratory skills and prepares students to earn the industry-recognized BACE credential.
-The selection committee highlighted meaningful hands-on student projects that range from neural data analysis in 3D virtual reality with syGlass and the University of South Florida to clinical prototypes for UCHealth staff. Students also conduct biometric research through NASA HUNCH and use environmental DNA in conservation projects with Colorado Parks and Wildlife and the University of Colorado Boulder.
-The association also recognized Sneider’s commitment to making these opportunities accessible to diverse learners. Her approach helps more students see a future for themselves in bioscience and gain experience that supports their next steps after high school.
-Sneider was selected for recognition as part of the association’s
-23rd Annual Awards Celebration
-on Nov. 12 at the Denver Center for the Performing Arts’ Seawell Ballroom.
-For more information about bioscience opportunities at St. Vrain’s Innovation Center, visit
-innovation.svvsd.org
-.
-
-Source: https://www.svvsd.org/2026/11/18/innovation-centers-jayme-sneider-named-colorado-bioscience-association-educator-of-the-year/
-
-### Elevate Your High School Experience: Join the Career Elevation & Technology Center and Innovation Center Open Houses, Dec. 2
-
-- Published: 2026-11-18T08:37:26-07:00
-- Source URL: https://www.svvsd.org/2026/11/18/elevate-your-high-school-experience-join-the-career-elevation-technology-center-and-innovation-center-open-houses-dec-2/
-
-St. Vrain Valley Schools offers numerous opportunities for students to engage more deeply in their career interests and extended learning through industry certifications, career and technical education training, advanced technology courses, and more.
-We invite you to attend the open houses for the Career Elevation & Technology Center and Innovation Center to learn more about courses and other programs that are available to high school students across the district. Our two district career and technical education centers have partnered to present families with a dual event, allowing them to visit both centers and explore St. Vrain’s comprehensive CTE offerings in one evening. Spanish interpretation will be available. As a reminder, transportation is provided from students’ home high schools during the school year to both centers. The course request window for next school year is Dec. 2, 2026 to Feb. 2, 2027. Please visit our
-Guide to High School Options
-to learn more about our outstanding portfolio of high school options and the courses and other programs that are available to students across St. Vrain Valley Schools.
-​————————————–
-Career Elevation and Technology Center | cetc.svvsd.org
-Open House: Dec. 2 from 3:30 – 7:00 p.m.
-The Career Elevation and Technology Center (CETC) offers eight dynamic career and technical education programs. These programs immerse students in real-world, hands-on learning experiences across high-wage, high-growth, and high-demand career pathways, with robust post-secondary options that include opportunities to earn college credits. In addition to coursework, students in grades 9-12 gain access to a wide range of work-based learning opportunities, such as internships and apprenticeships. Students can choose from a variety of focus areas, including:
-Advanced Manufacturing, including Engineering & Machining
-Agriscience
-Automotive and Diesel Technologies
-Health Sciences
-Interactive Media
-Pre-Law
-Prostart and Culinary Arts
-Welding & Fabrication
-Visit our
-Guide to High School Options
-or
-Course Requests
-to learn more.
-​————————————–
-Innovation Center | innovation.svvsd.org
-Open House: Dec. 2 from 3:30 – 7:00 p.m.
-The Innovation Center (IC) offers diverse, hands-on opportunities to explore a variety of careers and to develop your skills and knowledge. The IC provides access to industry-standard equipment as well as the chance to earn industry certifications and college credits. Additionally, through after-school project teams, students can earn pay as well as apply their classroom learning to authentic, client-based work. Students in grades 9-12 are welcome; no prior experience is needed for any of the following IC pathway options.
-Aeronautics
-Artificial Intelligence
-Bioscience
-Cybersecurity
-Design
-Entrepreneurship
-Game Development
-Music Innovation
-Industry-Recognized Certifications
-PTEACH (Pathways to Teaching)
-Robotics
-Video Arts
-Visit our
-Guide to High School Options
-or
-Course Requests
-to learn more.
-
-Source: https://www.svvsd.org/2026/11/18/elevate-your-high-school-experience-join-the-career-elevation-technology-center-and-innovation-center-open-houses-dec-2/
-
-### Northridge and Columbine Students Meet the Authors Behind the Books
-
-- Published: 2026-11-16T13:53:26-07:00
-- Source URL: https://www.svvsd.org/2026/11/16/northridge-and-columbine-students-meet-the-authors-behind-the-books/
-
-Patty Cisneros Prevo’s two Paralympic gold medals made their way from student to student at Northridge Elementary. Then the students headed outside to the basketball court, where they took turns trying out the sports wheelchairs she had brought. They were all smiles as they discovered how much skill it takes to play wheelchair basketball.
-Cisneros Prevo visited Northridge the same day author Jolene Gutiérrez visited Columbine Elementary. Both visits grew out of St. Vrain Valley Schools’ partnership with the University of Colorado Boulder’s Children’s Book Festival.
-At Northridge, Cisneros Prevo held students’ attention as she talked about daily life as a wheelchair user and challenged assumptions about what people who use wheelchairs can do. She shared two of her books. In
-All of Apolonia
-, a girl brings her cousins and teammates together for a game of wheelchair basketball on her birthday.
-Tenacious
-introduces readers to 15 athletes with disabilities and shares the joys and challenges they experience in their sports and daily lives.
-On the court, students had fun finding out for themselves how challenging the game could be. The gold medals they’d just passed around took on new meaning once they’d had a turn in the chairs.
-At Columbine, the room buzzed when Gutiérrez surprised students with their own copies of
-Unbreakable: A Japanese American Family in an American Incarceration Camp
-, a book she co-wrote with Minoru Tonai. She signed each copy to the student receiving it, and students were eager to open their books and look through them with friends.
-Gutiérrez spoke with the whole group about the writing process and how writers keep learning and improving. She told students she spent 12 years writing before publishing her first book, sharing what it took to stick with a dream that was years in the making. Afterward, she stayed for lunch with a small group of fifth graders.
-Spending time with the people behind the books gave students something to carry into the next story they read. They might pause a little longer over a character’s choices or ask a friend what they noticed on the same page. That same curiosity can shape how they listen when someone tells a story of their own.
-See the photos from Columbine
-See the photos from Northridge
-
-Source: https://www.svvsd.org/2026/11/16/northridge-and-columbine-students-meet-the-authors-behind-the-books/
-
-### St. Vrain Valley Schools Honor Veterans Through Learning, Remembrance, and Community Traditions
-
-- Published: 2026-11-11T11:15:45-07:00
-- Source URL: https://www.svvsd.org/2026/11/11/st-vrain-valley-schools-honor-veterans-through-learning-remembrance-and-community-traditions/
-
-From classroom visits and school ceremonies to musical performances and community events, students across St. Vrain Valley Schools recognize the service and sacrifices of military veterans.
-Under a clear November sky, students and staff at Longs Peak Middle School gathered around the school’s flagpole Wednesday morning for a Veterans Day tradition that has connected generations of students with local military veterans.
-With the entire school assembled outside, community veterans joined students for a flag-raising ceremony recognizing the service, dedication, and sacrifices of those who have served in the United States Armed Forces.
-The ceremony was one of many Veterans Day observances taking place across St. Vrain Valley Schools, where students participated in activities designed to deepen their understanding of military service, American history, civic responsibility, and the importance of honoring veterans.
-Throughout the district, schools marked the occasion through special breakfasts, classroom visits from veterans, student performances, and commemorative ceremonies. Students also extended their appreciation beyond school walls, with high school marching bands participating in Longmont’s annual Veterans Day Parade.
-At Longs Peak Middle School, the day’s events reflected a particularly meaningful tradition of remembrance and community connection.
-Principal Karin Blough joined longtime community veteran Ralph Bozella in leading the morning ceremony. Bozella, a U.S. Army veteran who served in Vietnam and has dedicated decades to supporting fellow veterans, has helped organize Veterans Day observances at Longs Peak since 1995.
-As students gathered around the flagpole, the school’s choir performed the national anthem. Students then assisted visiting veterans in raising the American flag, participating directly in a ceremony that connected the school’s daily traditions with the significance of Veterans Day.
-Veteran Steve Butner also addressed the students, speaking about the meaning of the American flag and the importance of Veterans Day as an opportunity to honor those who have served in the United States Armed Forces. His remarks encouraged students to reflect on the service and sacrifices of military members and their families.
-The ceremony concluded with the entire school reciting the Pledge of Allegiance, a familiar part of the school day given additional significance by the presence of the veterans being honored.
-Following the outdoor ceremony, veterans gathered in the school library for a special breakfast hosted in their honor. Students continued the morning’s tribute with a medley of patriotic songs performed by the school choir, creating an opportunity for veterans, educators, and members of the school community to connect.
-A Lasting Legacy of Service
-Among the guests were Rick and Debbie Anderson, whose annual participation carries particular significance for the Longs Peak Middle School community.
-Their son, Christopher “Doc” Anderson, was a former Longs Peak student who went on to serve as a U.S. Navy hospital corpsman assigned to the Marine Corps. Anderson was killed in action in Iraq on December 4, 2006, at the age of 24.
-His service and sacrifice remain part of the school’s history through a dedicated tribute within its longstanding veterans memorial mural. The display serves as a lasting reminder of the personal stories behind military service and the connections between the school, its alumni, and the broader community.
-The Anderson family’s continued presence at the annual ceremony helps carry that legacy forward, allowing new generations of students to recognize that the history they learn is also connected to people and families in their own community.
-For students, these personal connections offer an opportunity to develop empathy, gratitude, and an understanding of the sacrifices made by service members and their families.
-Learning Through Service and Community Connection
-Across St. Vrain Valley Schools...
-
-Source: https://www.svvsd.org/2026/11/11/st-vrain-valley-schools-honor-veterans-through-learning-remembrance-and-community-traditions/
 
 ### District alerts
 
@@ -7777,7 +7702,7 @@ Source: https://www.svvsd.org/departments/communications/social-media-guidelines
 ### Social Media Directory
 
 - Canonical URL: https://www.svvsd.org/departments/communications/social-media-guidelines/social-media-directory/
-- Last modified: 2026-12-04T13:45:18-07:00
+- Last modified: 2026-12-15T13:57:27-07:00
 
 District Accounts
 Assessment (X)
@@ -8876,7 +8801,7 @@ Source: https://www.svvsd.org/departments/early-childhood/preschool/2026-2027-pr
 ### 2027-2028 Preschool Registration
 
 - Canonical URL: https://www.svvsd.org/departments/early-childhood/preschool/2027-2028-preschool-registration/
-- Last modified: 2026-12-08T11:07:28-07:00
+- Last modified: 2026-12-15T15:08:43-07:00
 
 2027–2028 Preschool Registration Is Now Open!
 Click here to begin your preschool application
@@ -8991,7 +8916,7 @@ Fall River Elementary
 Morning session (8:35-11:35 a.m.)
 Afternoon session (12:15-3:15 p.m.)
 Hygiene Elementary
-Morning session (9:10-11:50 a.m.)
+Morning session (9:10-11:45 a.m.)
 Afternoon session (1:05-3:45 p.m.)
 Indian Peaks Elementary
 Full-day session (9:10 a.m. – 3:50 p.m.)
@@ -9207,7 +9132,7 @@ Source: https://www.svvsd.org/departments/financial-services/
 ### Apply Now: Senior Volunteer Program
 
 - Canonical URL: https://www.svvsd.org/departments/financial-services/apply-now-senior-volunteer-program/
-- Last modified: 2026-02-18T09:54:25-07:00
+- Last modified: 2026-12-16T09:31:56-07:00
 
 Senior Volunteer Program
 The St. Vrain Valley Schools Board of Education has approved a program that allows senior citizens or individuals with a disability certified by their doctor to work off a portion of their property taxes by volunteering with the district. Participants will be selected on a first-come, first-serve basis.
@@ -9219,7 +9144,7 @@ Only one person per household may apply.
 Applicants cannot be a current St. Vrain Valley School District employee.
 Participants will be selected on a first-come, first-serve basis. Qualified individuals interested in participating should
 download and submit
-an application or call Kristie Jonason at 303-682-7205 to register. Participants will be paid for up to 40 hours worked at $15.16 per hour, not to exceed $606.40.
+an application or call Kristie Jonason at 303-682-7205 to register. Participants will be paid for up to 40 hours worked at $15.71 per hour, not to exceed $628.40.
 
 Source: https://www.svvsd.org/departments/financial-services/apply-now-senior-volunteer-program/
 
@@ -14441,7 +14366,7 @@ Source: https://www.svvsd.org/departments/priority-programs/homeless-education/
 ### Summer Learning Opportunities
 
 - Canonical URL: https://www.svvsd.org/departments/priority-programs/project-launch-summer-literacy/
-- Last modified: 2026-12-10T11:29:32-07:00
+- Last modified: 2026-12-16T12:56:58-07:00
 
 Project Launch Elementary School
 Through Project Launch, elementary students can strengthen their reading and math skills over the summer in a fun, friendly camp-like environment. They will receive small classroom instruction from high-quality St. Vrain teachers, allowing them to get extra support for a great start on the upcoming school year. This program is designed for students with a READ plan who need additional instruction to achieve grade-level reading goals.
@@ -14455,13 +14380,13 @@ Sack lunch option provided (please pack a snack for your child)
 Students enrolled in a St. Vrain Valley neighborhood school are eligible to participate.
 Program Costs
 Students with a READ Plan:
-$0 – Free Lunch
-$150 – Reduced Lunch
-$300 – No Free or Reduced Lunch Qualification
+$0 – Students who currently qualify for Free eligibility benefits
+$150 – Student who currently qualify for Reduced eligibility benefits
+$300 – Students who do not currently qualify for Free or Reduced eligibility benefits
 Students without a READ Plan:
-$0 – Free Lunch
-$250 – Reduced Lunch
-$500 – No Free or Reduced Lunch Qualification
+$0 – Students who currently qualify for Free eligibility benefits
+$250 – Student who currently qualify for Reduced eligibility benefits
+$500 – Students who do not currently qualify for Free or Reduced eligibility benefits
 Program Site Locations for Summer 2027
 Mead Elementary
 Prairie Ridge Elementary

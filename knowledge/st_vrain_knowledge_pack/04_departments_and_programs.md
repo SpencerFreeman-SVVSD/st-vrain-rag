@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-14T21:58:52.743209-07:00
+generated_at: 2026-12-17T08:01:05.222198-07:00
 coverage_window_days: 90
 section_title: Departments and programs
 ---
@@ -6367,7 +6367,7 @@ Source: https://www.svvsd.org/departments/communications/social-media-guidelines
 ### Social Media Directory
 
 - Canonical URL: https://www.svvsd.org/departments/communications/social-media-guidelines/social-media-directory/
-- Last modified: 2026-12-04T13:45:18-07:00
+- Last modified: 2026-12-15T13:57:27-07:00
 
 District Accounts
 Assessment (X)
@@ -7466,7 +7466,7 @@ Source: https://www.svvsd.org/departments/early-childhood/preschool/2026-2027-pr
 ### 2027-2028 Preschool Registration
 
 - Canonical URL: https://www.svvsd.org/departments/early-childhood/preschool/2027-2028-preschool-registration/
-- Last modified: 2026-12-08T11:07:28-07:00
+- Last modified: 2026-12-15T15:08:43-07:00
 
 2027–2028 Preschool Registration Is Now Open!
 Click here to begin your preschool application
@@ -7581,7 +7581,7 @@ Fall River Elementary
 Morning session (8:35-11:35 a.m.)
 Afternoon session (12:15-3:15 p.m.)
 Hygiene Elementary
-Morning session (9:10-11:50 a.m.)
+Morning session (9:10-11:45 a.m.)
 Afternoon session (1:05-3:45 p.m.)
 Indian Peaks Elementary
 Full-day session (9:10 a.m. – 3:50 p.m.)
@@ -7797,7 +7797,7 @@ Source: https://www.svvsd.org/departments/financial-services/
 ### Apply Now: Senior Volunteer Program
 
 - Canonical URL: https://www.svvsd.org/departments/financial-services/apply-now-senior-volunteer-program/
-- Last modified: 2026-02-18T09:54:25-07:00
+- Last modified: 2026-12-16T09:31:56-07:00
 
 Senior Volunteer Program
 The St. Vrain Valley Schools Board of Education has approved a program that allows senior citizens or individuals with a disability certified by their doctor to work off a portion of their property taxes by volunteering with the district. Participants will be selected on a first-come, first-serve basis.
@@ -7809,7 +7809,7 @@ Only one person per household may apply.
 Applicants cannot be a current St. Vrain Valley School District employee.
 Participants will be selected on a first-come, first-serve basis. Qualified individuals interested in participating should
 download and submit
-an application or call Kristie Jonason at 303-682-7205 to register. Participants will be paid for up to 40 hours worked at $15.16 per hour, not to exceed $606.40.
+an application or call Kristie Jonason at 303-682-7205 to register. Participants will be paid for up to 40 hours worked at $15.71 per hour, not to exceed $628.40.
 
 Source: https://www.svvsd.org/departments/financial-services/apply-now-senior-volunteer-program/
 
@@ -13031,7 +13031,7 @@ Source: https://www.svvsd.org/departments/priority-programs/homeless-education/
 ### Summer Learning Opportunities
 
 - Canonical URL: https://www.svvsd.org/departments/priority-programs/project-launch-summer-literacy/
-- Last modified: 2026-12-10T11:29:32-07:00
+- Last modified: 2026-12-16T12:56:58-07:00
 
 Project Launch Elementary School
 Through Project Launch, elementary students can strengthen their reading and math skills over the summer in a fun, friendly camp-like environment. They will receive small classroom instruction from high-quality St. Vrain teachers, allowing them to get extra support for a great start on the upcoming school year. This program is designed for students with a READ plan who need additional instruction to achieve grade-level reading goals.
@@ -13045,13 +13045,13 @@ Sack lunch option provided (please pack a snack for your child)
 Students enrolled in a St. Vrain Valley neighborhood school are eligible to participate.
 Program Costs
 Students with a READ Plan:
-$0 – Free Lunch
-$150 – Reduced Lunch
-$300 – No Free or Reduced Lunch Qualification
+$0 – Students who currently qualify for Free eligibility benefits
+$150 – Student who currently qualify for Reduced eligibility benefits
+$300 – Students who do not currently qualify for Free or Reduced eligibility benefits
 Students without a READ Plan:
-$0 – Free Lunch
-$250 – Reduced Lunch
-$500 – No Free or Reduced Lunch Qualification
+$0 – Students who currently qualify for Free eligibility benefits
+$250 – Student who currently qualify for Reduced eligibility benefits
+$500 – Students who do not currently qualify for Free or Reduced eligibility benefits
 Program Site Locations for Summer 2027
 Mead Elementary
 Prairie Ridge Elementary
