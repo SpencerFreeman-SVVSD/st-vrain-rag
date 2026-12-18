@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-17T08:01:05.222198-07:00
+generated_at: 2026-12-18T07:57:22.126015-07:00
 source_count: 8
 source_urls:
   - https://www.svvsd.org/wp-sitemap.xml
@@ -1452,7 +1452,7 @@ Source: https://www.svvsd.org/departments/assessment-curriculum-instruction/asse
 ### Student Assessments in St. Vrain
 
 - Canonical URL: https://www.svvsd.org/departments/assessment-curriculum-instruction/assessment/2023-2024-state-testing-assessment-schedule/
-- Last modified: 2026-11-18T11:09:38-07:00
+- Last modified: 2026-12-17T08:45:02-07:00
 
 Assessment in St. Vrain Valley Schools
 St. Vrain Valley Schools utilizes assessment data and additional data resources to identify ways to improve student achievement. The goal is to provide rich learning opportunities that engage students and prepare them for success in the 21st century.
@@ -1637,6 +1637,7 @@ Assessment Window:
 First day of school through mid-October
 How Results are Used:
 Teachers track and monitor a student’s kindergarten readiness and developmental progress
+TS Gold
 Elementary School Assessment Schedule 2026-2027
 WIDA ACCESS (K-12 English Learners)
 : SVVS Window: January 19 – 22, 2027
@@ -7780,6 +7781,9 @@ Coal Ridge Middle School
 Coal Ridge Middle School (X)
 Coal Ridge Middle School (Instagram)
 Coal Ridge Middle School Bands (Facebook)
+Colliers Hill Elementary School
+Colliers Hill Elementary School (Facebook)
+Colliers Hill Elementary School (Instagram)
 Columbine Elementary School
 Columbine Elementary (Facebook)
 Columbine Elementary (X)
@@ -7789,9 +7793,6 @@ Instagram)
 Eagle Crest Elementary School
 Eagle Crest Elementary (Facebook)
 Eagle Crest Elementary (X)
-New Elementary 29 in Erie
-Elementary 29 (Facebook)
-Elementary 29 (Instagram)
 Erie Elementary School
 Erie Elementary School (X)
 Erie Elementary Library (Facebook)
@@ -17401,7 +17402,6 @@ Source: https://www.svvsd.org/departments/student-services/digital-learning-acad
 - Last modified: 2026-10-22T17:12:59-06:00
 
 The referral period for Gifted and Talented Services is now closed. Please contact the Site Leader or GT Teacher at your school if you have further questions.
-Gifted and Talented Referral Form
 Gifted and Talented Services Vision and Mission
 We envision
 schools where giftedness and high potential are recognized, valued, and nurtured in children from all backgrounds, and where these individuals develop their potential to become creative, well-adjusted, productive citizens.
@@ -17479,7 +17479,7 @@ Perform at advanced and distinguished levels in their strength areas
 Acquire autonomous learning skills in order to become independent, lifelong learners.
 Develop creative problem solving, questioning and presentation skills which can be applied to solving authentic problems in any field.
 If you have questions or concerns about your child’s programming, please contact your child’s teacher or school GT representative. District coordinators are available if you need additional assistance or support.
-Family/Parent Guide to Gifted Services
+Parent Guide to Gifted Services
 To request Gifted and Talented records for an SVVSD student click
 here
 To submit Gifted and Talented records for an incoming student click
@@ -17488,26 +17488,21 @@ You can also contact Connie Moreno moreno_consuelo@svvsd.org regarding GT record
 
 Source: https://www.svvsd.org/departments/student-services/gifted-and-talented/
 
-### Parent Resources/Recursos para Padres
+### Parent Resources
 
 - Canonical URL: https://www.svvsd.org/departments/student-services/gifted-and-talented/resources/
 - Last modified: 2025-10-22T11:43:13-06:00
 
 Resources for Parents of Gifted Students
 Board of Education Gifted Statement
-Declaración de la Junta de Educación sobre la Educación para Dotados
-Parent Guide to Gifted Services
-Servicios para Dotados Guia para Padres
+Family Guide to Gifted Services
 Colorado Department of Education
-Departamento de Educación de Colorado
 Colorado Association for Gifted and Talented (CAGT
 )
-Asociación de Estudiantes Dotados de Colorado (CAGT)
 Hoagies Gifted
 National Association for Gifted Children
 (NAGC)
 Supporting Emotional Needs of the Gifted (SENG)
-Apoyando las Necesidades Emocionales de los Dotados (SENG)
 
 Source: https://www.svvsd.org/departments/student-services/gifted-and-talented/resources/
 
@@ -17664,9 +17659,9 @@ Name
 Email Address
 Twin Peaks Charter K-12
 Max Kleber K-5
-Travis Timperman 6-12
+Rachel Cook 6-12
 kleber_maxwell@svvsd.org
-timperman_travis@svvsd.org
+cook_rachel@svvsd.org
 St. Vrain Community Montessori
 Jessica Chervenak
 jchervenak@svcmontessori.org
@@ -22868,12 +22863,10 @@ Source: https://cedar2.cde.state.co.us/documents/DPF2025/Official/0470-1-Year-Of
 - Board meeting entries: 82
 - Financial transparency pages: 8
 - CDE pages: 2
-- Referenced documents: 27
+- Referenced documents: 25
 
 ### Referenced documents
 
-- https://cedar2.cde.state.co.us/documents/DPF2026/Official/0470-1-Year-Official.pdf
-- https://cedar2.cde.state.co.us/documents/DPF2026/Informational/0470-3-Year.pdf
 - https://cedar2.cde.state.co.us/documents/DPF2025/Official/0470-1-Year-Official.pdf
 - https://cedar2.cde.state.co.us/documents/DPF2025/Informational/0470-3-Year.pdf
 - https://cedar2.cde.state.co.us/documents/DPF2024/Official/0470-1-Year-Official.pdf

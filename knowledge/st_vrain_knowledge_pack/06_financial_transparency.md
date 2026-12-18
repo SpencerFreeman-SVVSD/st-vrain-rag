@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-17T08:01:05.222198-07:00
+generated_at: 2026-12-18T07:57:22.126015-07:00
 coverage_window_days: 90
 section_title: Financial transparency
 ---
