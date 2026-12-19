@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-18T07:57:22.126015-07:00
+generated_at: 2026-12-19T07:03:40.450462-07:00
 source_count: 8
 source_urls:
   - https://www.svvsd.org/wp-sitemap.xml
@@ -491,12 +491,42 @@ Source: https://www.svvsd.org/about/district-overview/awards-recognitions/
 
 ### District news
 
+### Superintendent’s Update: A Season of Gratitude and Celebration
+
+- Published: 2026-12-18T08:00:00-07:00
+- Source URL: https://www.svvsd.org/2026/12/18/superintendents-update-a-season-of-gratitude-and-celebration/
+
+In partnership with Make-A-Wish Colorado, the Innovation Center’s student drone performance team traveled to Holyoke to create a special show for Nathaniel, lovingly known as Bubba, and the community that has supported his family.
+Superintendent’s Update
+Dear St. Vrain Valley Community,
+As we close out an outstanding first semester, I want to extend my heartfelt gratitude to our students, teachers, staff, families, and community partners. One of the greatest joys of serving as your superintendent is visiting our schools and seeing firsthand what our students are accomplishing with your support. As we head into winter break, I am proud to share a few of the many reasons we have to celebrate.
+Our Class of 2026 achieved a record-breaking on-time graduation rate of 97.5%, with our Hispanic graduation rate rising to 96.3%. These results reflect the dedication of our teachers and staff at every level, from preschool through high school, and the strength of our partnerships with families and our broader community.
+Across St. Vrain, our teachers continue to receive significant state and national recognition for their outstanding work with students. Justelle Grandsaert, social studies teacher at Silver Creek High School, was recently named the 2026 Colorado Civic Educator of the Year by Civics for Colorado. Annie Gorenstein-Falkenberg, English teacher and journalism adviser at Longmont High School, received the National Scholastic Press Association’s 2026 Pioneer Award, the organization’s highest honor. At the Innovation Center, Danny Hernandez, drone performance team coordinator, was named Educator of the Year by Congressman Joe Neguse, and Jayme Sneider, biosciences teacher, was named the Colorado BioScience Association’s 2026 Educator of the Year. Please join me in congratulating these four exceptional educators, whose accomplishments reflect the caliber of teaching and learning across our district.
+As we look ahead to 2027, I am pleased to share that we are partnering to launch the St. Vrain Student Opportunity Tax Credit Fund, an independent Scholarship Granting Organization (SGO). Beginning Jan. 1, 2027, eligible taxpayers may receive a dollar-for-dollar federal income tax credit of up to $1,700 for qualifying contributions. These contributions will support scholarships for summer programming, outdoor education experiences, special education services, and other educational opportunities for eligible students. To learn more about the fund and how the federal tax credit works, please visit
+svvsdtaxcreditfund.org
+.
+Thank you for the trust you place in our schools and for your continued commitment to public education. I am incredibly proud of all that we have accomplished together and look forward to the opportunities that await our students in 2027.
+I hope each of you takes time over winter break to rest, recharge, and enjoy the company of family and friends. We look forward to welcoming our students back on Tuesday, January 5. Until then, I wish you and your loved ones a wonderful holiday season and a very happy new year.
+With gratitude,
+Jackie Kapushion, Ed.D.
+Superintendent, St. Vrain Valley Schools
+Featured Stories
+Silver Creek High School and Trail Ridge Middle School Earn National Recognition for Inclusion
+Silver Creek High School and Trail Ridge Middle School are among just 16 schools in Colorado named 2026 National Banner Unified Champion Schools by Special Olympics in recognition of their leadership in advancing inclusion across their school communities.
+Read more.
+From Classroom to Career: Celebrating 10 Years of P-TECH
+Since launching at Skyline High School in 2016, St. Vrain’s P-TECH program has expanded to four high schools and celebrated more than 300 graduates. As the program marks its 10th anniversary, alumni reflect on how the opportunity to earn college credit, gain hands-on industry experience, and build professional connections has shaped their futures.
+Read more in St. Vrainnovation Magazine.
+Behind the Curta...
+
+Source: https://www.svvsd.org/2026/12/18/superintendents-update-a-season-of-gratitude-and-celebration/
+
 ### St. Vrain Valley Schools to Launch Student Opportunity Tax Credit Fund in 2027
 
 - Published: 2026-12-16T14:35:52-07:00
 - Source URL: https://www.svvsd.org/2026/12/16/st-vrain-valley-schools-to-launch-student-opportunity-tax-credit-fund-in-2027/
 
-St. Vrain Valley Schools is preparing to launch the St. Vrain Student Opportunity Tax Credit Fund, an independent Scholarship Granting Organization (SGO) that will expand access to educational opportunities for students across the district.
+St. Vrain Valley Schools is partnering to launch the St. Vrain Student Opportunity Tax Credit Fund, an independent Scholarship Granting Organization (SGO) that will expand access to educational opportunities for students across the district.
 Beginning Jan. 1, 2027, a new federal tax credit will allow eligible taxpayers to receive a dollar-for-dollar credit of up to $1,700 for qualifying contributions to eligible Scholarship Granting Organizations.
 Through the St. Vrain Student Opportunity Tax Credit Fund, contributions will support scholarships for eligible students in areas such as summer programming, outdoor education experiences, special education services, and other educational opportunities.
 Additional information will be shared in the coming weeks as the fund launches. To learn more about the fund and how the federal tax credit works, visit
@@ -622,37 +652,6 @@ Watch a video of the domino run
 .
 
 Source: https://www.svvsd.org/2026/12/01/a-domino-effect-for-good-cetennial-elementary-donates-500-boxes-of-cereal/
-
-### Miles Has a Story
-
-- Published: 2026-11-20T11:54:42-07:00
-- Source URL: https://www.svvsd.org/2026/11/20/miles-has-a-story/
-
-When I asked Miles Bowling to introduce himself, the Mead Elementary fourth grader got right to it.
-“My name is Miles, and I built an adaptive playground and I have a story.”
-He could tell me exactly how long the playground took to build: five years, one month and 19 days. He remembered how nervous he was at the start, when there was so much money to raise and he had no idea whether they could do it. And when he talked about getting it done, he talked about the people who said yes.
-That’s what stayed with me about Miles. He had a clear sense of what he wanted to change, and he had spent years bringing other people into the work. You could hear how proud he was of what they had built together. You could also hear how much he was already thinking about what else they could do.
-Miles has cerebral palsy and uses a wheelchair. For years, the closest adaptive playground his family knew of was 45 minutes away. They wanted a place close to home where Miles could swing and play alongside his brothers and friends. They started with a lemonade stand to raise money for an accessible swing at their neighborhood park. That first fundraiser brought in $11,000.
-“We can go bigger than this,” Miles recalled thinking.
-His family partnered with Star Playgrounds, held two lemonade stands each summer and spoke to groups about why a playground designed for children of different abilities mattered. The effort raised $1.6 million in cash. With donated goods and services, his mom, Lauren Bowling, estimates the total value of the project at $3 million.
-“I’m just a mom who asked a question, and 1,001 people said, ‘Yes, how can we help?’” Lauren said.
-Miles’s teacher, Anne Hobson, remembers him describing the designs, the colors and how the equipment would work. She tried to picture it as he talked. When
-S’Miles Playground
-opened in Berthoud on Sept. 5, she was there to see what he’d been telling her about.
-At the
-Nov. 11 Board of Education meeting
-, a board member asked Miles which piece of equipment he was proudest of. He chose the yellow wheelchair swing. He explained how he could roll onto the platform, pull the ropes and get it moving himself.
-Lauren remembered watching him use it. Miles was nine, and it was the first time he could get onto a swing and make it go on his own. At the grand opening, she watched a 35-year-old visitor have that same experience.
-Miles remembers seeing teachers and friends from Mead at the opening. He also remembers spending so much of the day doing interviews that he barely got to play with his friends. After five years of telling people why it mattered for kids to be able to play together, he was ready to go play.
-In Hobson’s classroom, Miles talks openly about cerebral palsy and how he does things. When he uses his standing wheelchair, classmates know to bring over his standing desk. Hobson says his willingness to share has helped students become more understanding of one another. She also knows him as the kid who sticks with a hard writing assignment and has a few good jokes ready.
-“He’s pretty hilarious, too,” she said.
-Miles and Lauren started working on a book after looking for one he could share with his class on Cerebral Palsy Awareness Day. They read several together, and Miles wanted one that felt like his own life. So they wrote
-Miles’ Mighty Adventures
-. Miles and his brothers shared early copies with their classes. In third grade, he read it to the whole school, which he remembers as “a little nerve-wracking.”
-He brought the book to the board meeting, too. In one scene, a friend named Jack suggests changing the rules of tag so Miles can join. Some kids run, some walk and Miles moves in his wheelchair. They all get to play the same game.
-When I asked Miles what he hoped his classmates would learn from his story, he talked about understanding cerebral palsy and what it means to include someone. Then he put it in terms any kid at recess would understand. He wanted them to know that “playing with all kinds of p...
-
-Source: https://www.svvsd.org/2026/11/20/miles-has-a-story/
 
 ### District alerts
 
@@ -7703,7 +7702,7 @@ Source: https://www.svvsd.org/departments/communications/social-media-guidelines
 ### Social Media Directory
 
 - Canonical URL: https://www.svvsd.org/departments/communications/social-media-guidelines/social-media-directory/
-- Last modified: 2026-12-15T13:57:27-07:00
+- Last modified: 2026-12-17T13:36:00-07:00
 
 District Accounts
 Assessment (X)
@@ -14367,7 +14366,7 @@ Source: https://www.svvsd.org/departments/priority-programs/homeless-education/
 ### Summer Learning Opportunities
 
 - Canonical URL: https://www.svvsd.org/departments/priority-programs/project-launch-summer-literacy/
-- Last modified: 2026-12-16T12:56:58-07:00
+- Last modified: 2026-12-18T14:02:48-07:00
 
 Project Launch Elementary School
 Through Project Launch, elementary students can strengthen their reading and math skills over the summer in a fun, friendly camp-like environment. They will receive small classroom instruction from high-quality St. Vrain teachers, allowing them to get extra support for a great start on the upcoming school year. This program is designed for students with a READ plan who need additional instruction to achieve grade-level reading goals.
@@ -14410,11 +14409,11 @@ Middle School Math Accelerator
 Through Middle School Math Accelerator, rising 6th and 7th grade students have the opportunity to receive initial instruction and master key concepts in 6th or 7th grade mathematics. This program provides access to an accelerated pathway in middle school math, with the goal of preparing students to complete Algebra 1 or Geometry by 8th grade.
 Program Features
 Monday – Thursday, June 7-30, 2027 (Note: There is no class on Thursday, July 1)
-Time: 3.5 hours day. Schedules vary per school site
+8:30 a.m. – 12:00 noon (times may vary by school)
 Transportation will be provided from predetermined stops for eligible students
-Please provide a daily snack for your child
+Please provide a snack for your child; lunches are not provided for students
 Students enrolled in a St. Vrain Valley neighborhood school are eligible to participate.
-Registration will being in January 2027.
+Registration will begin in January 2027.
 Middle School Math Accelerator 2027 will be held at the following locations:
 Mead Elementary
 Soaring Heights PK-8
@@ -17399,7 +17398,7 @@ Source: https://www.svvsd.org/departments/student-services/digital-learning-acad
 ### Gifted and Talented
 
 - Canonical URL: https://www.svvsd.org/departments/student-services/gifted-and-talented/
-- Last modified: 2026-10-22T17:12:59-06:00
+- Last modified: 2026-12-17T16:44:12-07:00
 
 The referral period for Gifted and Talented Services is now closed. Please contact the Site Leader or GT Teacher at your school if you have further questions.
 Gifted and Talented Services Vision and Mission
@@ -17491,7 +17490,7 @@ Source: https://www.svvsd.org/departments/student-services/gifted-and-talented/
 ### Parent Resources
 
 - Canonical URL: https://www.svvsd.org/departments/student-services/gifted-and-talented/resources/
-- Last modified: 2025-10-22T11:43:13-06:00
+- Last modified: 2026-12-17T16:34:54-07:00
 
 Resources for Parents of Gifted Students
 Board of Education Gifted Statement
@@ -17509,7 +17508,7 @@ Source: https://www.svvsd.org/departments/student-services/gifted-and-talented/r
 ### School Contacts
 
 - Canonical URL: https://www.svvsd.org/departments/student-services/gifted-and-talented/school-contacts/
-- Last modified: 2026-10-20T12:33:13-06:00
+- Last modified: 2026-12-17T15:49:43-07:00
 
 School Contacts
 Programming is a site based decision. Click on the school name in order to view their programming options. Contact the school directly with any questions regarding programming or services.

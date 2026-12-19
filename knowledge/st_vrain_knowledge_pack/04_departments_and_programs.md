@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-18T07:57:22.126015-07:00
+generated_at: 2026-12-19T07:03:40.450462-07:00
 coverage_window_days: 90
 section_title: Departments and programs
 ---
@@ -6368,7 +6368,7 @@ Source: https://www.svvsd.org/departments/communications/social-media-guidelines
 ### Social Media Directory
 
 - Canonical URL: https://www.svvsd.org/departments/communications/social-media-guidelines/social-media-directory/
-- Last modified: 2026-12-15T13:57:27-07:00
+- Last modified: 2026-12-17T13:36:00-07:00
 
 District Accounts
 Assessment (X)
@@ -13032,7 +13032,7 @@ Source: https://www.svvsd.org/departments/priority-programs/homeless-education/
 ### Summer Learning Opportunities
 
 - Canonical URL: https://www.svvsd.org/departments/priority-programs/project-launch-summer-literacy/
-- Last modified: 2026-12-16T12:56:58-07:00
+- Last modified: 2026-12-18T14:02:48-07:00
 
 Project Launch Elementary School
 Through Project Launch, elementary students can strengthen their reading and math skills over the summer in a fun, friendly camp-like environment. They will receive small classroom instruction from high-quality St. Vrain teachers, allowing them to get extra support for a great start on the upcoming school year. This program is designed for students with a READ plan who need additional instruction to achieve grade-level reading goals.
@@ -13075,11 +13075,11 @@ Middle School Math Accelerator
 Through Middle School Math Accelerator, rising 6th and 7th grade students have the opportunity to receive initial instruction and master key concepts in 6th or 7th grade mathematics. This program provides access to an accelerated pathway in middle school math, with the goal of preparing students to complete Algebra 1 or Geometry by 8th grade.
 Program Features
 Monday – Thursday, June 7-30, 2027 (Note: There is no class on Thursday, July 1)
-Time: 3.5 hours day. Schedules vary per school site
+8:30 a.m. – 12:00 noon (times may vary by school)
 Transportation will be provided from predetermined stops for eligible students
-Please provide a daily snack for your child
+Please provide a snack for your child; lunches are not provided for students
 Students enrolled in a St. Vrain Valley neighborhood school are eligible to participate.
-Registration will being in January 2027.
+Registration will begin in January 2027.
 Middle School Math Accelerator 2027 will be held at the following locations:
 Mead Elementary
 Soaring Heights PK-8
@@ -16064,7 +16064,7 @@ Source: https://www.svvsd.org/departments/student-services/digital-learning-acad
 ### Gifted and Talented
 
 - Canonical URL: https://www.svvsd.org/departments/student-services/gifted-and-talented/
-- Last modified: 2026-10-22T17:12:59-06:00
+- Last modified: 2026-12-17T16:44:12-07:00
 
 The referral period for Gifted and Talented Services is now closed. Please contact the Site Leader or GT Teacher at your school if you have further questions.
 Gifted and Talented Services Vision and Mission
@@ -16156,7 +16156,7 @@ Source: https://www.svvsd.org/departments/student-services/gifted-and-talented/
 ### Parent Resources
 
 - Canonical URL: https://www.svvsd.org/departments/student-services/gifted-and-talented/resources/
-- Last modified: 2025-10-22T11:43:13-06:00
+- Last modified: 2026-12-17T16:34:54-07:00
 
 Resources for Parents of Gifted Students
 Board of Education Gifted Statement
@@ -16174,7 +16174,7 @@ Source: https://www.svvsd.org/departments/student-services/gifted-and-talented/r
 ### School Contacts
 
 - Canonical URL: https://www.svvsd.org/departments/student-services/gifted-and-talented/school-contacts/
-- Last modified: 2026-10-20T12:33:13-06:00
+- Last modified: 2026-12-17T15:49:43-07:00
 
 School Contacts
 Programming is a site based decision. Click on the school name in order to view their programming options. Contact the school directly with any questions regarding programming or services.
