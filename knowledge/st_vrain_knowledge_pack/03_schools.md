@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-19T07:03:40.450462-07:00
+generated_at: 2026-12-20T07:26:32.774769-07:00
 coverage_window_days: 90
 section_title: Schools
 ---
