@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-21T10:51:39.194428-07:00
+generated_at: 2026-12-22T08:49:11.420446-07:00
 source_count: 8
 source_urls:
   - https://www.svvsd.org/wp-sitemap.xml
@@ -6423,212 +6423,220 @@ Source: https://www.svvsd.org/departments/athletics-activites-fine-arts/fine-art
 
 Event Details
 The Middle School Honor Choir Festival brings together the best middle school singers in SVVSD for intensive music making, including the opportunity to rehearse with renowned guest conductors and artists and culminating in an evening public concert.
-2025-2026 Information
+2026-2027 Information
 Date & Time
-: Tuesday, January 20, 2026 at 7:00 pm
+: Tuesday, January 19, 2027 at 7:00 pm
 Location
 : Niwot High School Auditorium:
 8989 Niwot Road., Niwot, CO 80503
 Buy your Concert Tickets
 :
-https://gofan.co/event/5224105?schoolId=CO99685
+https://gofan.co/event/5224105?schoolId=O99685
 Congratulations to all of our students for being selected to this year’s honor choirs!
-25-26 Event Program
+26-27 Event Program
 To view the song repertoire and a list of all selected students participating in this event, click on the choir name listed below.
 Baritone Choir
 Order of pieces are subject to change:
-Her Voice – Laura Farnell
-Tell My Father (From The Civil War: An American Musical) – Arranged by Andrea Ramsey
-Newsies Choral Highlights – Arranged by Mac Huff
+Kyrie Eleison – Dan Davidson
+Will the Rain Fall Down (
+Panhandle
+, 1939) – Braeden Ayres
+The Pirate King from “The Pirates of Penzance” – Gilbert & Sullivan, Arr. Audrey Snyder
 Members are listed below in alphabetical order
+Miles Amaya, EMS
 Reese Bandel, EMS
 Xavier Barger, CRMS
 Talon Bloemker, WMS
-Walter Bohall, CRMS
 Whitman Bolster, LyMS
-Braam Boutiette, EMS
-Eddie Brunn, CRMS
-Joseph Burgoyne, LyMS
-Nathan Burgoyne, LyMS
-Rain Cain, CRMS
-John Cecil, EMS
+Cai Catalfano, WMS
+John Paul Cecil, EMS
+Ethan Chan, WMS
+Graham Chapel, EMS
+Linden Chenault, AMS
 Johnathan Cherry, CRMS
+Colten Cole, CRMS
 Lincoln Couture, CRMS
-Owyn Donelan, WMS
-Brevin Fifield, CRMS
-Austin Frank, EMS
-Nick Furr, CRMS
-Matthew Fushia, WMS
-Anthony Garcia, LPMS
-Sophia Green Nix, CRMS
-Keegan Hazel, WMS
+Noble Curtis, EMS
+Jeffery Dicus, LPMS
+John Eargle, EMS
+Ty Etherton, LyMS
+Brevin Fifeild, CRMS
+Jax Haagensen, EMS
 Lochlin Hazel, WMS
-Max Ingebretson, EMS
-Aaron Johnson, EMS
-Kyle Johnson, CRMS
-Connor Joiner, WMS
-Nathan Kacksteatter, CRMS
+Cutter Johnston, WMS
 Ryker Katalinich, EMS
-Charles King, TPCA
-Zach Kinnett, WMS
-Grayson Knighten, EMS
+David Keesling, TRMS
+Ben King, WMS
+Abe Kruger, ARP
 Talus Lanista, CRMS
-Dylan Lew, EMS
-AJ McGowan, MMS
-Parker McMorran, EMS
-Evan Occhiuto, LPMS
-Yoli Olvera, LyMS
-Valentino Orecchio, WMS
-Kratos Padilla-Hanan, WMS
-Waylon Parmenter, EMS
-Evan Petty, AMS
-Sanjay Prince, EMS
+Tyler Levey, EMS
+Cooper Mack, WMS
+Samuel McBride, EMS
+Colin Moore, EMS
+Lucas Morales, EMS
+Joseph Munch, TRMS
+Angel Murillo, TPK8
+Yolilizatl Olvera, LyMS
+Tino Orecchio, WMS
+Colin Pickett, EMS
+Estevan Quiroz, LPMS
+Emmanuel Ramirez-Lee, EMS
+Elijah Ramos, LPMS
 Bjorn Rindal, EMS
-Tyler Simonson, EMS
+Peyton Robertson, CRMS
+Miguel Santiago, TRMS
 Luke Slater, EMS
-Beckett Smith, EMS
-Tyler Stackpole, EMS
-Jacob Subbert, CRMS
-Jacob Theune, EMS
-Stunner Walls, TVK8
-Solomon Woodworth, EMS
-Moses Wotruba, EMS
+Aaron Small, EMS
+Owen Smith, EMS
+Avi Tailor, ARP
+Oliver Uzarowski, EMS
+Zachary Valencia, TPCA
+Ryker Winters, WMS
 Arnold Zorgdrager, EMS
+Greyson Zwisler, CRMS
 Treble Choir
 Order of pieces are subject to change:
-Vichten – Arthur Arsenault Arranged by Hart Rogue
-Murasame (The Mists of Evening) – Victor C. Johnson
-Does the World Say? – Kyle Pederson
+Sesere Eeye – Arranged by Mark O’Leary
+Anang (A Star) – Andrew Balfour
+Finding a Breeze – Matt Carlson
+Let My Voice Be Heard – Emily Drum
 Members are listed below in alphabetical order.
-Ariel Adams, AMS
-Valeria Aguilar, LPMS
-Zoey Alsbrooks, LPMS
-Violette Aufdermaur, SHPK8
-Jenna Bader, LyMS
+Julia Abernathy, TPCA
+Arianna Albert, CRMS
 Carys Ballagh, LyMS
-Eileanor Baltrush, LyMS
-Maddie Baur, AMS
-Ruby Begin, LyMS
-Sophia Berg, WMS
+Audrey Berger, CRMS
+Addison Bielz, MMS
+Persephanie Blake, TRMS
 Ella Blomquist, AMS
 Jane Bolls, AMS
 Kinsley Boyer, EMS
+Charlotte Bradeen, CRMS
 Jovie Bullard, EMS
 Taytum Bushlack, WMS
-Luciana Cabrera, EMS
-Ellison Callander, EMS
-Yarely Castaneda, TRMS
-Lacey Champ, LyMS
-Elise Chen, EMS
-Corinne Chenault, WMS
-Linden Chenault, WMS
-Violet Ching, WMS
+Naomi Byrne, WMS
+Jordan Carnes, EMS
+Cora Chan, SMS
+Avery Chapman, MMS
 Elody Chow, TRMS
-Phoenix Coburn, MMS
 Emily Cook, AMS
-Eva Cornman, AMS
-Emma Coronado, MMS
-Kayla Craft, EMS
-Natalie Crane, MMS
-Eve Curtis, EMS
-Kaitlin Damek, WMS
-Natalee Deepe, CRMS
-Elyse Eberhardt, SHPK8
+Mayla Cook, CRMS
+Kaitin Damek, SMS
+Violet Daniels, AMS
+Penelope D’Aprile, MMS
+Natalie Deepe, CRMS
+Kora Dennis, CRMS
+Faith Eddie, CRMS
 Emery Ellerd, CRMS
+Ivy Engraff, EMS
 Breanna Evans, CRMS
-Maren Evenson, EMS
+Lucy Forsyth, EMS
+Izzy French, TVK8
 Elliana Gaide, EMS
-Hattie Gambou, EMS
-Perla Garcia Lopez, SMS
+Aubrey Gallegos, TVK8
+Reagan Gann, EMS
 Flora Garfein, LyMS
 Abigail Geheren, EMS
-Avery Gibson, LyMS
-Loren Gongon-Rodriguez, SHPK8
-Abigail Gossett Reed, MMS
+Norah George, EMS
+Evelyn Gerthe, TPCA
+Kestrel Glick, AMS
 Emma Griffith, SHPK8
-Madison Hattersley, WMS
-April Hindman, SMS
-Elizabeth Holbrook, FCA
+Macy Gripka, TPCA
+Grace Hanson, EMS
+Ara Harris, ARP
+Evie Hendricks, MMS
+Haley Hepp, CRMS
+Abby Hinckley, MMS
+Jara Hirachan, AMS
+Elise Hirsch, MMS
 Kalen Hughes, AMS
-Evelyn Ibañez, AMS
+Ava Husmer, MMS
+Emmaline Illman, LyMS
+Hannah Ivy, SHPK8
 Piper Jackson, MMS
-Lucelia Johnson, MMS
-Olivia Johnson, MMS
-Annalie Jones, EMS
+Allison Jeffreys, AMS
+Mia Jones, SHPK8
+Violette Jourdin, TPCA
 Clara Jozovich-Queen, LyMS
-Sofia Kaufman, SHPK8
 Adalie Kent, SHPK8
+Hannah Ketterer, CRMS
 Elise Knapp, AMS
 Varvara Kolb, EMS
-Marguerite Kruger, ARPS
+Lucy Korbel, AMS
+Blakely Korenek, AMS
+Kacey Kramer, TPCA
+Makayla Linton, TPCA
+Lennon Logan, LyMS
 Vivienne Lueck, MMS
-Maible Matranga, SMS
-Devyn McCulley, LyMS
+Gracie Mahnken, CRMS
+Jasmin Malik, EMS
+Elena Martinez, CRMS
+Rayna Maute, CRMS
+Hannah McCluskey, WMS
+Claire McGehearty, AMS
 Soriya McLoughlin, SHPK8
-Celia Meeker, SHPK8
-Lucy Menza, TPCA
-Ava Miller, MMS
-Katrina Montoya Taylor, SMS
+Eva Molander, ARP
+Ava Moller, ARP
+Mila Monn, SHPK8
+Layla Mussett, MMS
 Hannah Muth, LyMS
 Victoria Nahas, EMS
-Michelle Ning, AMS
 Ella Noffsinger, WMS
-Lucy Noyes, CRMS
+Kaylee Nunjar Evanish, EMS
+Stella O’Keefe, WMS
 Violet Olson, AMS
-Alice Oredson, EMS
-Norah Pace, SHPK8
-Maddie Palermo, MMS
-Sofia Peralta, SHPK8
-Olivia Perna, EMS
-Ariella Ramirez, SMS
-Fiona Rockwood, TVK8
-Mariah Ross, AMS
-Jane Rowberry, ARPS
-Gwen Schofield, EMS
-Avenley Schubert, EMS
+Emily Oransky, EMS
+Phoebe Oredson, EMS
+Lorelai Piper, LyMS
+Lumin Plaster, LyMS
+Amanda Prince, SHPK8
+Lucy Provow, TPCA
+Monet Raabe, AMS
+Nova Rees, SMS
+Dominik Rodriguez, CRMS
+Majo Rodriguez, CRMS
+Riley Rogers, EMS
+Siena Ruffalo, EMS
+Ava Rumley, MMS
+Kadence Saenz, MMS
 Molly Scotto, SMS
-Zoe Smith, EMS
-Lilah Somers, SHPK8
-Maia Spannring, AMS
-Margot Spencer, LyMS
+Veda Sidwell, WMS
+Gianna Siebenaller, CRMS
 Jocelyn Spotts, CRMS
-Olivia Steele, MMS
-Keira Stephens, AMS
-Addy Stoltz, LyMS
+Kora Starr, CRMS
 Olivia Svrjcek, AMS
-Elle Sylvan, AMS
+Kenzie Tani, AMS
+Maisy Taylor, EMS
 Molly Teel, WMS
-Cameron Waters, MMS
+Kara Treu, CRMS
+Josephine Verrips, EMS
+Charlotte Vock, AMS
 Corilee Waters, CRMS
 Raina Week, AMS
-Carly Weiss, ARPS
 Meredith Westbrook, SHPK8
-Cora Wing, SMS
-Harper Worden, EMS
-Pele Wroblewski, LyMS
+Malia Whetsel-Puentes, CRMS
+Destiny Wiley, TRMS
+Ayla Witbeck, LyMS
+Reegan Zigler, MMS
+Olivia Zuck, TPCA
 Combined Choir
 Order of pieces are subject to change:
-Lovely Day – Arranged by Robert T. Gibson
-Tshotsholoza (Go Forward) – Adapted by Jeffery Ames
-25-26 Special Guests
-Baritone Choir Conductor – William Ecker
-William Ecker is in his 18th year of teaching choir in Colorado, and is currently establishing a new choral program at Timnath Middle High School. Prior to his work at Timnath, Mr. Ecker served as the choral director at Fort Collins High School, where his ensembles consistently earned superior ratings at CHSAA festivals statewide. Under his leadership, students were regularly selected for the Colorado All-State Choir in record numbers.
-Mr. Ecker earned his Bachelor of Music Education with a vocal emphasis from the University of Northern Colorado in 2008, and later completed a Master’s degree in Choral Conducting and coursework for a Master’s in Music Education in 2016, studying under Dr. Galen Darrough, Dr. Jill Burgett, Dr. Russel Guyver and Dr. Mark Montemayor.
-Earlier in his career, Mr. Ecker taught at Weld Central Middle School, where he grew the choir program from 35 to 225 students over six years. In 2013, he became a founding board member of the Colorado Middle School All-State Choir. He has continued to serve the broader choral community in Colorado in several capacities, including as co-chair of the Colorado Middle School All-State Board and as Onsite Coordinator for both the High School and Middle School All-State Choirs.
-Mr. Ecker resides in Greeley, Colorado with his wife, Julie, and their five-year-old daughter, Molly and new baby, Elizabeth. Outside of teaching, he enjoys woodworking, home improvement projects, and playing hockey at the Greeley Ice Haus.
+Babethandaza – Arranged by Victor C. Johnson
+You Belong – Arranged by Robert T. Gibson
+26-27 Special Guests
+Baritone Choir Conductor – Adam Cave
+Biography coming soon…
 Baritone Choir Accompanist – Scott Hamlin
 Scott began taking piano lessons at a young age and continued through high school. He realized in the 7th grade, when he chose to continue practicing instead of “coming to dinner”, that he had a talent and love for music. His father was a choral conductor, and Scott began accompanying his choirs during his middle school years. Later, he obtained his undergraduate degree in church music and vocal music education, and his graduate degree in conducting.
 Scott has directed the music programs in several churches from Oregon to Southern California to the Bay Area, and then to Colorado. He also served as the Artistic Director of the Longmont Chorale from 2007 – 2023.
 Since 2003, Scott has also been an accompanist for the St. Vrain Valley School District, where he has been privileged to work with teachers and students from Sunset Middle School, Silver Creek High School, Niwot High School, Coal Ridge Middle School, Soaring Heights PK-8, Thunder Valley K-8, and Erie Middle School.
-Scott and his wife of 45 years are the proud grandparents of six granddaughters and two grandsons ranging from two to eighteen years old.
-Treble Choir Conductor – Karen Hannahoe
-Karen Hannahoe is the Choir Director at Nevin Platt Middle School in Boulder, Colorado. With more than twenty years of experience, she has honed her craft working specifically with middle school singers, creating programs that foster musical excellence, confidence, and a strong sense of community. Her ensembles have performed throughout Colorado and have been featured at the Colorado Music Educators Association (CMEA) Annual Conference.
-Originally from Philadelphia, Ms. Hannahoe earned her Bachelor of Music Education degree from James Madison University and her Master’s degree in Choral Education from the University of Colorado. She is a National Board Certified Teacher, reflecting her strong commitment to professional growth and student-centered teaching. Outside of the classroom, Ms. Hannahoe enjoys spending time with her husband and two children and finds inspiration in the outdoors through backpacking, skiing, and hiking. She believes strongly in the power of kindness and gratitude to create positive change—values that guide both her teaching and her life.
+Scott and his wife of 45 years are the proud grandparents of six granddaughters and two grandsons ranging from three to nineteen years old.
+Treble Choir Conductor – Victoria Bailey
+Biography coming soon…
 Treble Choir Accompanist – Kelly Meilstrup
 Kelly Meilstrup has been playing the piano since she was tall enough to toddle over to the piano and reach the keys. She earned a BA in music from Brigham Young University.
 After moving to Longmont in 1996, she has had opportunities to perform with the Longmont Symphony Orchestra playing the celeste for The Nutcracker, with Timberline Symphony Orchestra performing Carnival of the Animals, and with Longmont Theatre Company accompanying shows such as The Music Man, The Mikado, and A Kingdom Asleep.
-Kelly has accompanied the choirs at Longmont High School and has assisted with numerous middle school and elementary school choirs over the years. She is currently the choir accompanist at Westview Middle School. Kelly has accompanied District Honor Choir for over ten years.
-A collaboration made possible by the following 25-26 directors and principals:
+Kelly has accompanied the choirs at Longmont High School and has assisted with numerous middle school and elementary school choirs over the years. She is currently the choir accompanist at Westview Middle School. Kelly has accompanied for the District Honor Choir for over ten years.
+A collaboration made possible by the following 26-27 directors and principals:
 School
 Director and Principal
 Altona Middle School (AMS)
@@ -6638,23 +6646,21 @@ Katie McClave and Rachel Miller
 Coal Ridge Middle School (CRMS)
 Annalee Reavis and Natalee Swan
 Erie Middle School (EMS)
-Abigail Martinez and Dr. Andrea Smith
-Firestone Charter Academy (FCA)
-Anneke Veile and Jessica Cervantes
+Abigail Martinez, Allison Zema and Dr. Andrea Smith
 Longs Peak Middle School (LPMS)
 Kaylin Bailey and Karin Blough
-Lyons Middle School (LyMS)
-Allison Zema, Julisa Cross and Chris Frank
+Lyons Middle Senior High School (LyMS)
+Zachariah Smith and Chris Frank
 Mead Middle School (MMS)
 Megan Lawless and Chris Allen
 Soaring Heights PK8 (SHPK8)
-Beth Chaudhri and Cyrus Weinberger
+Beth Chaudhri and Kelby Benedict
 Sunset Middle School (SMS)
 Anna Hansil and Alicia Bono
 Thunder Valley K8 (TVK8)
 Libby Locker and Catrina Estrada
 Timberline PK8 (TPK8)
-Xareny Polanco and Audrey Seybold
+Jimmy Howe and Audrey Seybold
 Trail Ridge Middle School (TRMS)
 Mikaela Schindler and Eddie Cloke
 Twin Peaks Classical Academy (TPCA)
@@ -9851,7 +9857,7 @@ Source: https://www.svvsd.org/departments/human-resources/benefits-previous/fmla
 - Canonical URL: https://www.svvsd.org/departments/human-resources/benefits/
 - Last modified: 2026-12-11T13:15:59-07:00
 
-review the 2027 (January-June) Benefits Enrollment Guide
+View the 2027 Benefits Enrollment Guide
 2027 Benefits Year Change
 In 2027, St. Vrain Valley Schools will permanently change its benefits plan year from a January-December cycle to a July-June cycle, aligning our benefits year with the academic calendar.
 As a result of this change to our plan year cycle, the elections you made during Open Enrollment this past November will cover just
