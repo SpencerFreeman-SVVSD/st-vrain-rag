@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-22T08:49:11.420446-07:00
+generated_at: 2026-12-23T08:44:48.058590-07:00
 source_count: 8
 source_urls:
   - https://www.svvsd.org/wp-sitemap.xml
@@ -5625,275 +5625,45 @@ Source: https://www.svvsd.org/departments/athletics-activites-fine-arts/fine-art
 ### High School Honor Choir
 
 - Canonical URL: https://www.svvsd.org/departments/athletics-activites-fine-arts/fine-arts/performing-arts/district-wide-fine-arts-events/high-school-honor-choir/
-- Last modified: 2026-01-26T13:35:17-07:00
+- Last modified: 2026-12-22T16:37:05-07:00
 
 Event Details
 The High School Honor Choir Festival brings together the best high school singers in SVVSD for intensive music making, including the opportunity to rehearse with renowned guest conductors and artists and culminating in a public concert.
-2025-2026 Information
+2026-2027 Information
 Date & Time
-: Monday, January 26, 2026 at 7:00 pm
+: Monday, January 25, 2027 at 7:00 pm
 Location
-: Frederick High School Auditorium:
-5960 Tipple Pkwy, Frederick, CO 80504
+: Skyline High School Vance Brand Civic Auditorium: 600 E. Mountain View, Longmont, CO 80504
 Buy your Concert Tickets
 :
-https://gofan.co/event/5476137?schoolId=CO99685
-25-26 Event Program
+https://gofan.co/event/6861216?schoolId=CO99685
+26-27 Event Program
 Congratulations to all of our students for being selected to this year’s honor choirs! To view the song repertoire and a list of all selected students participating in the event, click on the choir name listed below.
 Mixed Choir
 Order of pieces are subject to change:
-Fa Una Canzona – Orazio Vecchi
-Joshua – arranged by Rollo Dilworth
-Blackbird – arranged by Stephen Ross
-Hope Lingers On – Andrea Ramsey
+Modimo – Michael Barrett
+The Times They are A-Changin’ – Bob Dylan, arr. Adam Podd
+Fire – Katerina Gimon
+Yonder Come Day –
+Georgia Sea Islands Spiritual
+, Arr. Adam Podd & Matt Podd
 Members are listed below in alphabetical order.
-Hannah Abbott, EHS
-Madeline Alvarado, EHS
-Tula Baker, NHS
-Brielle Barnes, EHS
-Dominic Beer, SCHS
-Alina Belser-Brinck, SCHS
-Ashley Berkowitz, SHS
-Dylan Blackwell, NHS
-Kassidy Brackett, NHS
-Quinn Brady, NHS
-Ethan Bronz, EHS
-Coral Buchalter, SCHS
-Ryan Campbell, EHS
-Mikey Carrigan, MHS
-Ayden Carter, NHS
-Emily Clabaugh, EHS
-Ellie Clark, EHS
-Brooke Colvin, SCHS
-Kenzie Cook, FHS
-Sage Crisman, LHS
-Eddie Crotser, SCHS
-Sam Dahlman, MHS
-Alex Davis, LHS
-Madeline Denney, LyHS
-Bekah Dennis, MHS
-Jack Douglas, MHS
-Byron Dow-Hygelund, NHS
-Prugh Dunfee, NHS
-Emily Dunn, EHS
-Karissa Erickson, MHS
-Michael Fields, EHS
-Colin Foutz, NHS
-Clare Gaddis, SCHS
-Joseph Gambou, EHS
-Kiyora Garcia, SHS
-Jackson Gill, NHS
-Joaquin Gonzalez-Garcia, LHS
-Sam Haddon, SCHS
-Natalie Heinze, NHS
-Brian Henrie, MHS
-Kaelyn Holmes, EHS
-Lauren Hunter, LyHS
-Anna Johnson, EHS
-Chace Johnston, LHS
-Jordan Ker, MHS
-Heidi Kintzel, NHS
-Madison Kintzel, NHS
-Kylie Kirk, EHS
-Riley Kochevar, EHS
-Westin Koeppen, FHS
-Preston LaPointe, MHS
-Noah Levey, EHS
-Spade Lombardi, NHS
-Sylvia Madry, NHS
-Phoenix McDuffie, MHS
-Ben McLaren, LHS
-Jessica Meza Macias, MHS
-Abby Mier, EHS
-Alyssa Mosley, EHS
-Macy Neihart, MHS
-Ryann Nemeth, EHS
-Rachel Noyes, FHS
-Kieran O’Brien, NHS
-Chloe Olson, LyHS
-Penny Olson, SHS
-Nathan Ormsby, LHS
-Majkin Palmer, LHS
-Grady Palmiscno, EHS
-Daniel Park, SCHS
-Charlie Perna, EHS
-Jackie Pierce, SCHS
-Emma Pitts, MHS
-Ash Portillo, SHS
-Alayna Quinn, NHS
-Esper Ramsdal Maine, NHS
-Aiden Reyes, FHS
-Ethan Robertson, LHS
-Logan Sandau, LHS
-Haley Schaefer, EHS
-Lyla Schaefer, EHS
-Emma Schott, NHS
-Raine Schwartz, SHS
-Lily Seiler, NHS
-Calvin Shee, NHS
-Dalton Siclair, EHS
-Cooper Siders, FHS
-Cade Simonson, EHS
-Alex Sindler, SCHS
-Oliver Sitja Sichel, NHS
-Preston Slater, EHS
-Wilma Spencer, LyHS
-Brayden Spotts, FHS
-Lilah Stanis, MHS
-Heidi Starbuck, EHS
-Powder Thornton, NHS
-Elaina Thorpe, FHS
-Gunner Treblik, MHS
-Capri Villarreal, NHS
-Travis Weaver, SCHS
-Denny Webster, SHS
-Lucy Whetstone, EHS
-Owen Williams, NHS
-Sean Williams, NHS
-Maddox Wilson, NHS
-Adam Winn, SHS
-Whitney Zanini, MHS
-Keelan Zizz, EHS
-James Zumfelde, EHS
 Treble Choir
 Order of pieces are subject to change:
-Er ist gekommen – Clara Schumann, arranged by Brandon Williams
-Heart We Will Forget Him – James Mulholland
-Silver Rain – B.E. Boykin
-I’m On My Way – arranged by Anthony Trecek-King
-Members are listed below in alphabetical order
-Abigail Allison, TPCA
-Olivia Ames-Cooley, EHS
-Olivia Baker, SCHS
-Alicia Beck, EHS
-Victoria Bernardes, NHS
-Amrie Betz, TPCA
-Addison Blick, MHS
-Jayden Bowar, LHS
-Maya Cain, LHS
-Jaxie Callard, EHS
-Corrina Capps, NHS
-Giulietta Colton, EHS
-Aliyah Corne, MHS
-Kira Corne, MHS
-Aliana Cox, NHS
-Sienna Cox, EHS
-Athena DeLodovico, LHS
-Hailey Donahue, SCHS
-Rachel Dowlin, SCHS
-Haley Eaton, FHS
-Ashlyn Felz, MHS
-Taya Felz, MHS
-Bailey Findley, TPCA
-Elayna Fisher, FHS
-Willow Fletemeyer, NHS
-Lily Forsyth, EHS
-Greta Foutz, NHS
-Greta Gadbaw, LyHS
-Aralynn Gaide, EHS
-Annika Gallaher, LHS
-Kayla Garcia, MHS
-Brooke Gingerich, MHS
-Mercedes Giveans, TPCA
-Annalyse Gonzalez, MHS
-Lilliana Goodrich, MHS
-Molly Goodrich, MHS
-Eden Griebel, MHS
-Jacey Griffith, LHS
-Willow Gulizia, NHS
-Amilia Hanson, LHS
-Adelyne Hebert, SCHS
-Gabrielle Henrie, TPCA
-Aanijah Henry, NHS
-Abby Hernon, NHS
-Jaya Hicks, MHS
-Charlie Hoeft, EHS
-Hope Holden, NHS
-Elisa Hoopes, EHS
-Adrianne Hughes, MHS
-Magdalena Ingersoll, SCHS
-Ella Jackson, FHS
-Isla Jackson, MHS
-Alessa Jensen, TPCA
-Anna Johann, LyHS
-Chloe Johnson, SHS
-Erin Jones, EHS
-Sydney Jones, EHS
-Lilly Kaplan, MHS
-Chloe Kaple, NHS
-Olivia Kaufman, EHS
-Miriam Kitissou-Jones, TPCA
-MaKenna Klepper, FHS
-Grace Landis, EHS
-Jocelyn Lara Serrano, NHS
-Evelyn Lasko, TPCA
-Ava Latimer, EHS
-Julia Linder, LHS
-Keaira Madrid, MHS
-Michalina Marach, NHS
-Yasmine Masar, EHS
-Ava Maxfield, EHS
-Adelyn McElvany, SHS
-Maysa McKay, LHS
-Brissa Medez Olivas, MHS
-Emilia Menza, TPCA
-Kylie Mercier, EHS
-Eliza Merritt, MHS
-Ella Miller, EHS
-Erin Moore, EHS
-Lyla Morin, NHS
-Rose Murdock, LyHS
-Essly Nelson, EHS
-Macy Nguyen, LHS
-Avery Nixon, NHS
-Ella Parry, EHS
-Madelyn Perschon, EHS
-Moriah Petersen, EHS
-Elyse Prestopnik, NHS
-Aubrey Provow, TPCA
-Leonilla Ramirez, MHS
-Lilly Ransom, EHS
-Antonia Rauker, LyHS
-Torey Reyburn, MHS
-Delaney Richard, NHS
-Arri Rock, MHS
-Jessa Ross, TPCA
-Alyssa Rossiter, MHS
-Leah Rossiter, MHS
-Brooklyn Russel, EHS
-Maya Salch, EHS
-Ruby Schaefer, LHS
-Molly Shefchik, EHS
-Lily Shefferman, EHS
-Sophie Smock, LHS
-Lizzy Speaker, MHS
-Kami Torres Caballer, MHS
-Reagan Urynowicz, MHS
-Genevieve Van Winkle, TPCA
-Alegra Vigil, SCHS
-Marlee Wagner, NHS
-Monica Wall, NHS
-Rylee Westover, FHS
-Katherine Winters, EHS
-Sydney Wood, SCHS
-Haley Yanez Quiroz, MHS
-Noah Yedidovich, NHS
-25-26 Special Guests
-Mixed Choir Conductor – Stephen Ross
-Stephen Ross is a versatile musician and educator who holds a bachelor’s degree in music education from the University of Colorado Boulder. He currently directs the
-Coal Creek Community Chorus
-, an non-auditioned ensemble in Boulder County of 180 adult singers, as well as Balfour Sings!, an ensemble made up of residents of the Balfour Senior Living community in Louisville. He previously directed the choirs at Skyline High School in Longmont from 2003 through 2015.
-Stephen is a performer, arranger, and the music director of Face Vocal Band, an all-vocal rock band based in Boulder. In their 25th year, and with more than 1,750 performances, Face performs regularly throughout Colorado and has toured across the United States, Europe, England, Russia, Australia, and around the eastern Caribbean. Face has performed in many prestigious venues in Colorado, including the Ellie Caulkins Opera House, Boulder Theater, Paramount Theater, Boettcher Concert Hall (with the Colorado Symphony), Red Rocks Amphitheatre, as well as Carnegie Hall in New York City.
-In addition to his music education and performance pursuits, Stephen has adjudicated multiple choir festivals and directed numerous honor choirs, most recently the 2023 Colorado Middle All State Cambiato tenor/bass choir, the 2023 Douglas County School District Men’s Choir Festival, the 2023 Adams County Honor Choir, and the 2023 CHSAA Jazz and Show Choir Festival.
-Stephen is thrilled to return to his roots with the SVVSD High School Honor Choir, and is grateful to all the incredible SVVSD choir directors for the invitation.
+Fly, Singing Bird – Edward Elgar
+Desert Song – Säje
+JAM! (Jam-Ayuh-Mari) – Tracy Wong
+Never One Thing – May Erlewine, arr. Corie Brown
+Members are listed below in alphabetical order.
+26-27 Special Guests
+Mixed Choir Conductor – Jeff Talley
+Biography and picture coming soon…
 Mixed Choir Accompanist – Angela Reeder
-Angela Reeder, a native of Arkansas, has been an accompanist in the St. Vrain Valley School District since August 2013. A graduate of the University of Arkansas with Bachelor of Music and Master of Music degrees, she is celebrating her 50th year of playing the piano this year. She has been accompanying (collaborative work) since the 6th grade – 46 of those years.
+Angela Reeder, a native of Arkansas, a graduate of the University of Arkansas with Bachelor of Music and Master of Music degrees. Anglea is celebrating her 51st year of playing the piano this year. She has been accompanying (collaborative work) since the 6th grade – 46 of those years .
 Angela works with musicians of all skill levels and instruments, has performed in eight states and two foreign countries, has played for honor choirs locally and throughout the state, and enjoys the occasional musical theater pit having played in numerous shows throughout St. Vrain and the area.
 Outside of music, Angela is the mother of three amazing musicians, loves travel, puzzles, Candy Crush, and all things Disney.
-Treble Choir Conductor – Julia Dale
-Julia Dale is the Director of Vocal Music at Rock Canyon High School, where she conducts the Tenor/Bass Choir, Treble Choir, Echos, Formations, and Jag Choirs, teaches A.P. Music Theory, and vocal directs the school musical each year. She is also the advisor for the Rock Canyon chapter of the Tri-M Music Honors Society. In addition to her teaching load, Ms. Dale is the department chair and serves as President of Colorado ACDA. Under Ms. Dale’s direction, RCHS choirs have received the highest ratings at CHSAA competitions and been invited to perform at CMEA three times. Her students are frequently accepted to the Colorado All-State Choirs.
-Prior to joining the Rock Canyon faculty in 2009, Ms. Dale was the Director of Choirs at Palmyra-Macedon High School from 2004-2007. She then studied at Westminster Choir College where she served as the graduate assistant conductor to the Westminster Chapel and Symphonic Choirs, which performed frequently with the New York Philharmonic and other world renowned orchestras. Additionally, she was a member of the Westminster Choir, Westminster Kantorei, and Westminster Symphonic Choir where she performed under esteemed conductors such as Kurt Masur, Ton Koopman, Pierre Boulez, Neemi Jarvi, and David Robertson.
-Ms. Dale is a graduate of the Eastman School of Music, where she received a B.M. in Music Education with a vocal emphasis. She earned an M.M. in choral conducting from Westminster Choir College of Rider University. Ms. Dale has been an Apple Award nominee every year since she arrived at Rock Canyon and was honored to be Rock Canyon’s Apple Award recipient in 2011. She has previously served as the Colorado All State Jazz Choir Co-Chair, Treble Choir R&R Chair and President-Elect for Colorado ACDA, and on the CHSAA Music Advisory Committee. Ms. Dale resides in Highlands Ranch with her handsome and talented husband, Ben, and amazing children, Charlie and Ellie. When not teaching, Ms. Dale can be found cheering on her kids at their various sports, in a yoga studio, baking or on an elliptical machine.
+Treble Choir Conductor – Kate Klotz
+Biography and picture coming soon…
 Treble Choir Accompanist – Paul Falk
 Equally at home in Jazz, Music Theatre, Music Worship, Pop and Classical Music, Paul has been playing piano since the 1st Grade. Paul has previously served as Director of Choirs at Trinity Lutheran Fort Collins as well as long term subbing at many churches across the front range.
 A graduate of The University of Northern Colorado and Chicago College of the Performing Arts at Roosevelt University, he has been active as a choral/vocal jazz clinician as well as a pianist in Recital Performances, All State Choir/All State Jazz Choir Performances, Jazz Ensembles, Reading Sessions, Recording projects and Music theatre pits from Colorado to Illinois and New York. Some Music Director highlights include CO Premier productions of
@@ -5909,19 +5679,19 @@ Before teaching choir at Ponderosa High School, CU Boulder Vocal Jazz Ensemble, 
 GRAMMY Signature High School
 ) and Windsor High School, Paul served as Assistant Director of Purdue Musical Organizations and Vocal Percussionist for CO Acappella group Groove Society.
 Paul has had the opportunity to work with artists such as: Anton Armstrong, Mandy Harvey, Patricia Barber, Laurence Hobgood, Judy Kaye, Janine DiVita, Terrence Mann, Stephanie J. Block, Roger Treece, Kate McGarry, Judy Niemack and Ben Folds.
-A collaboration made possible by the following 25-26 directors and principals:
+A collaboration made possible by the following 26-27 directors and principals:
 School
 Director and Principal
 Erie High School (EHS)
 Thalia Burd and Josh Griffin
 Frederick High School (FHS)
-Kevin Brown and Dr. Russell Fox
+Kevin Brown, Nathan Park and Ashlie Swanson
 Longmont High School (LHS)
 Nicole Ceciliani and Jeffery McMurry
 Lyons Middle Senior High School (LyHS)
-Allison Zema, Julisa Cross and Chris Frank
+Zachariah Smith and Chris Frank
 Mead High School (MHS)
-Rikelle Berry and Dustin Cady
+Rikelle Berry and Lindsay LaPorte
 Niwot High School (NHS)
 Laura Walters and Eric Rauschkolb
 Silver Creek High School (SCHS)
@@ -6419,7 +6189,7 @@ Source: https://www.svvsd.org/departments/athletics-activites-fine-arts/fine-art
 ### Middle School Honor Choir
 
 - Canonical URL: https://www.svvsd.org/departments/athletics-activites-fine-arts/fine-arts/performing-arts/district-wide-fine-arts-events/middle-school-honor-choir/
-- Last modified: 2026-01-20T09:22:41-07:00
+- Last modified: 2026-12-21T15:03:21-07:00
 
 Event Details
 The Middle School Honor Choir Festival brings together the best middle school singers in SVVSD for intensive music making, including the opportunity to rehearse with renowned guest conductors and artists and culminating in an evening public concert.
@@ -8067,13 +7837,13 @@ Source: https://www.svvsd.org/departments/communityschools/
 ### About Us
 
 - Canonical URL: https://www.svvsd.org/departments/communityschools/about-us/
-- Last modified: 2026-08-10T13:54:02-06:00
+- Last modified: 2026-12-22T20:33:57-07:00
 
 Meet the Team
-Esperanza Ruiz
-Community Schools Technician
-303-702-7924
-ruiz_esperanzaj@svvsd.org
+Sofia Fernandez
+Community Schools Department Clerk
+303-702-7928
+fernandez_sofia@svvsd.org
 Susanne Herren
 Regulatory Compliance Clerk
 303-702-7936
@@ -8082,6 +7852,10 @@ Wendi Stewart, RN, BSN
 Community Schools Nurse
 303-702-7909
 stewart_wendi@svvsd.org
+Esperanza Ruiz
+Community Schools Assistant Coordinator
+303-702-7924
+ruiz_esperanzaj@svvsd.org
 Martha Clemensen
 Community Schools Assistant Coordinator
 303-702-7926
@@ -8193,14 +7967,14 @@ Source: https://www.svvsd.org/departments/communityschools/about-us/
 ### Community Schools and Child Care Locations
 
 - Canonical URL: https://www.svvsd.org/departments/communityschools/community-schools-and-child-care-locations/
-- Last modified: 2026-04-03T14:20:37-06:00
+- Last modified: 2026-12-22T20:29:01-07:00
 
 Community School Locations
 The offerings at each school may change from time to time. The most up to date information is available on individual school’s Community Schools page. Click the school below and it will take you directly to that information.
 Alpine Elementary
 – K-5 Care and Enrichment Classes
 Big Sky PK8
-– K-5 Care, Full Day Early Childcare, Wraparound Pre-K Care and Enrichment Classes – opening Fall 2026
+– K-5 Care, Full Day Early Childcare, Wraparound Pre-K Care and Enrichment Classes
 Black Rock Elementary
 – K-5 Care and Enrichment Classes
 Blue Mountain Elementary
@@ -8211,6 +7985,7 @@ Centennial Elementary
 – K-5 Care and Enrichment Classes
 Central Elementary
 – K-5 Care, Full Day Early Childcare, Wraparound Pre-K Care, and Enrichment Classes
+Colliers Hill Elementary – K-5 Care, Full Day Early Childcare, Wraparound Pre-K Care and Enrichment Classes – Opening Fall 2027
 Columbine Elementary
 – Enrichment Classes
 Eagle Crest Elementary
@@ -8246,7 +8021,7 @@ Prairie Ridge Elementary
 Red Hawk Elementary School
 – K-5 Care and Enrichment Classes
 Rocky Mountain Elementary
-– Enrichment Classes
+– K-5 Care Offered at Alpine Elementary, Enrichment Classes
 Sanborn Elementary
 – K-5 Care Offered at Mountain View and Enrichment Classes
 Soaring Heights PK-8
@@ -8256,7 +8031,7 @@ SPARK! Discovery Preschool
 Thunder Valley K-8
 – K-8 Care and Enrichment Classes
 Timberline K-8
-– K-5 Care offered at Alpine and Enrichment Classes
+– K-5 Care offered at Alpine Elementary
 
 Source: https://www.svvsd.org/departments/communityschools/community-schools-and-child-care-locations/
 
@@ -8559,22 +8334,22 @@ Source: https://www.svvsd.org/departments/communityschools/high-quality-childcar
 ### Summer and Non School Days
 
 - Canonical URL: https://www.svvsd.org/departments/communityschools/summer-and-non-school-days/
-- Last modified: 2026-01-22T12:59:04-07:00
+- Last modified: 2026-12-22T20:31:27-07:00
 
 Summer Camps and Non School Days Care
-Registration for Summer 2026 Begins February 11
+Registration for Summer 2027 Begins in February 2027
 Community Schools provides high-quality non-school day and summer camp care for St. Vrain Valley families. Our summer camps offer children opportunities to build new friendships, develop confidence and independence, and feel a sense of belonging in safe, engaging environments.
 Camps are designed to spark creativity with staff-led, energizing activities that blend learning and fun. While maintaining structure, summer camps offer a relaxed atmosphere with time for spontaneous play and incorporate onsite and offsite exploration.
 Age Groups:
 Wraparound Pre-K Camp: Open to children aged 3-5 years.
 School Age Camp: Open to children aged 5-12 years.
-Summer 2026 Details
+Summer 2027 Details Coming Soon
 Rates:
 To ensure we continue to provide high-quality, dedicated staff and robust programming, we are implementing new pricing for the first time in nearly a decade. Scholarships to support financial aid are available. Please contact the Community Schools office for additional information.
 Registration Fee: $50 per individual or $75 per family
 Daily Rate: $60 per day
 Dates:
-May 28 – August 4 (Closed July 3)
+TBD
 Hours of Operation:
 Wraparound Pre-K Camp:
 7:00 a.m. – 5:30 p.m.
@@ -8584,16 +8359,10 @@ Locations:
 Wraparound Pre-K Camp
 Open to children ages 3–5 and incoming kindergarteners
 :
-Mountain View Elementary, Longmont
-Spark! Discovery Preschool, Frederick
+Locations TBD
 School Age Camps:
 Open to children enrolled in St. Vrain Valley Schools, incoming kindergarteners (must be 5) through outgoing fourth grade students.
-Blue Mountain Elementary, Longmont
-Central Elementary, Longmont
-Fall River Elementary, Longmont
-Highlands Elementary, Erie
-Lyons Middle/Senior, Lyons
-Prairie Ridge Elementary, Longmont
+Locations TBD
 2026 Summer Camp Parent Handbook
 Registration Guide for Summer Camp
 How to Pick Days
@@ -9855,7 +9624,7 @@ Source: https://www.svvsd.org/departments/human-resources/benefits-previous/fmla
 ### Employee Health Benefits
 
 - Canonical URL: https://www.svvsd.org/departments/human-resources/benefits/
-- Last modified: 2026-12-11T13:15:59-07:00
+- Last modified: 2026-12-21T15:20:11-07:00
 
 View the 2027 Benefits Enrollment Guide
 2027 Benefits Year Change
