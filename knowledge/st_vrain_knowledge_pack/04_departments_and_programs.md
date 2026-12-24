@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-23T08:44:48.058590-07:00
+generated_at: 2026-12-24T08:39:02.855760-07:00
 coverage_window_days: 90
 section_title: Departments and programs
 ---
@@ -4299,7 +4299,7 @@ The High School Honor Choir Festival brings together the best high school singer
 Date & Time
 : Monday, January 25, 2027 at 7:00 pm
 Location
-: Skyline High School Vance Brand Civic Auditorium: 600 E. Mountain View, Longmont, CO 80504
+: Skyline High School, Vance Brand Civic Auditorium: 600 E. Mountain View, Longmont, CO 80504
 Buy your Concert Tickets
 :
 https://gofan.co/event/6861216?schoolId=CO99685
@@ -4312,8 +4312,155 @@ The Times They are A-Changin’ – Bob Dylan, arr. Adam Podd
 Fire – Katerina Gimon
 Yonder Come Day –
 Georgia Sea Islands Spiritual
-, Arr. Adam Podd & Matt Podd
+, arr. Adam Podd & Matt Podd
 Members are listed below in alphabetical order.
+Abigail Allison, TPCA
+Ignacio Amaya, LHS
+Ali Beck, EHS
+Dominic Beer, SCHS
+Victoria Bernardes, NHS
+Amrie Betz, TPCA
+Walter Bohall, FHS
+Jasper Bolster, LyHS
+Braam Boutiette, EHS
+Jayden Bowar, LHS
+Ethan Bronz, EHS
+Eddie Brunn, NHS
+Georgia Brydon, LHS
+Maya Cain, LHS
+Silas Cain, LHS
+Jaxie Callard, EHS
+Corrina Capps, NHS
+Ayden Carter, NHS
+Logan Case, SCHS
+Alina Cass, LyHS
+Charlotte Chudleigh, EHS
+Kyla Cohen, NHS
+George Coupounas, SCHS
+Sienna Cox, EHS
+Eddie Crotser, SCHS
+Scott Curtis, EHS
+Benjamin Davis, EHS
+Athena DeLodovico, LHS
+Owyn Donelan, LHS
+Byron Dow-Hygelund, NHS
+Russell Duster, SCHS
+Samuel Eargle, NHS
+Keller Eichorst, EHS
+Ashlyn Felz, MHS
+Taya Felz, MHS
+Willow Fletemeyer, NHS
+Lily Forsyth, EHS
+Colin Foutz, NHS
+Greta Foutz, NHS
+Annika Gallaher, LHS
+Kiyora Garcia, SHS
+Sophie Gebs, FHS
+Mercedes Giveans, TPCA
+Sage Glover, LyHS
+Annalyse Gonzalez, MHS
+Joaquin Gonzalez-Garcia, LHS
+Desmond Goodchild, LHS
+Molly Goodrich, MHS
+Liam Gordon, EHS
+Bryce Grayless, NHS
+Preston Greeley, LHS
+Eden Griebel, MHS
+Willow Gulizia, NHS
+Brady Gutierez, MHS
+Amilia Hanson, LHS
+Adelyne Hebert, SCHS
+Brian Henrie, MHS
+Gabrielle Henrie, TPCA
+Abigail Hernon, NHS
+Hope Holden, NHS
+Daniel Hollister, LHS
+Julian Holt, MHS
+Elisa Hoopes, EHS
+Carter Hornsby, TPCA
+Max Ingelbretson, EHS
+Magda Ingersoll, SCHS
+Trenton Ingraham, SHS
+Oliver Irons, EHS
+Alessa Jensen, TPCA
+Chloe Johnson, SHS
+Chloe Kaple, NHS
+Olivia Kaufman, EHS
+Jordan Ker, MHS
+Miriam Kitissou-Jones, TPCA
+MaKenna Klepper, FHS
+Grace Landis, EHS
+Preston LaPoint, MHS
+Noah Levey, EHS
+Julia Linder, LHS
+Rachel Littmann, NHS
+Jacob Lord, EHS
+Jesus Luna, NHS
+Sarai Machiniak, LHS
+Micaiah Magnuson, FHS
+Michalina Marach, NHS
+Yasmine Masar, EHS
+Ava Maxfield, EHS
+Greyson McCroskey, LyHS
+Phoneix McDuffie, MHS
+Adelyn McElvany, SHS
+Maysa McKay, LHS
+Benjamin McLaren, LHS
+Ian Mendez, LHS
+Emilia Menza, TPCA
+Daniel Molinaro, MHS
+Lyla Morin, NHS
+Essly Nelson, EHS
+Macy Nguyen, LHS
+Avery Nixon, NHS
+Bjorn O’Brien, NHS
+Kieran O’Brien, NHS
+Benjamin Olson, EHS
+Penelope Olson, SHS
+Daniel Park, SCHS
+Ella Parry, EHS
+Madelyn Perschon, EHS
+Evan Petty, NHS
+Elyse Prestopnik, NHS
+Sanjay Prince, EHS
+Aubrey Provow, TPCA
+Leonila Ramierz, MHS
+Torey Reyburn, MHS
+Julia Richardson, NHS
+Ethan Robertson, LHS
+Arri Rock, MHS
+Jessa Ross, TPCA
+Leah Rossiter, MHS
+Sophia Ruiz, NHS
+Maya Salch, EHS
+William Sample, TPCA
+Ezra Schlosser, NHS
+Calvin Shee, NHS
+Molly Shefchik, EHS
+Lily Shefferman, EHS
+Cooper Siders, FHS
+Dylan Simons, EHS
+Cade Simonson, EHS
+Sophie Smock, LHS
+Hyvailla Snow-Valin, LHS
+Wilma Spencer, LyHS
+Tavita Suani, EHS
+Max Thesenvitz, LHS
+Powder Thornton, NHS
+Xavier Torres, MHS
+Reagan Urynowicz, MHS
+Genevieve Van Winkle, TPCA
+Henry Verne, EHS
+Alegra Vigil, SCHS
+Kenley Walker, EHS
+Stone Walker, EHS
+Travis Weaver, SCHS
+Owen Williams, NHS
+Adam Winn, SHS
+Sydney Wood, SCHS
+Ryan Youngman, NHS
+Keelan Zizz, EHS
+James Zumfelde, EHS
 Treble Choir
 Order of pieces are subject to change:
 Fly, Singing Bird – Edward Elgar
@@ -4321,6 +4468,129 @@ Desert Song – Säje
 JAM! (Jam-Ayuh-Mari) – Tracy Wong
 Never One Thing – May Erlewine, arr. Corie Brown
 Members are listed below in alphabetical order.
+Hannah Abbott, EHS
+Barsha Abdihikari, MHS
+Amity Adamson, SHS
+Valeria Aguilar, LHS
+Zoey Alsbrooks, LHS
+Aniyah Baca, LHS
+Olivia Baker, SCHS
+Tula Baker, NHS
+Eileanor Baltrush, LyHS
+Ruth Bartel, TPCA
+Madalyn Baur, SCHS
+Alina Belser-Brinck, SCHS
+Izzy Bocci, EHS
+Kassidy Brackett, NHS
+Coral Buchalter, SCHS
+Asher Burkhardt, LHS
+Luci Cabrera, EHS
+Ellie Callander, EHS
+Ryan Campbell, EHS
+Corinne Chenault, LHS
+Emily Clabaugh, EHS
+Payton Clark, FHS
+Phoenix Coburn, MHS
+Kenzie Cook, FHS
+Emma Coronado, MHS
+Natalie Crane, MHS
+Sage Crisman, LHS
+Veda Cromer, LyHS
+Eve Curtis, EHS
+Samantha Dahlman, MHS
+Pippy Davis, NHS
+Addisyn Mae Denner, NHS
+Madeline Denney, LyHS
+Emily Dunn, EHS
+Haley Eaton, FHS
+Ava Ellis, FHS
+Maren Evenson, EHS
+Darby Farmer, EHS
+Cora Fields, EHS
+Katie Gotfredson, FHS
+Becca Hanson, LHS
+Jaya Hicks, MHS
+April Hindman, NHS
+Alana Hornsby, TPCA
+Adeline Jackson, TPCA
+Ella Jackson, FHS
+Rilee Jacobs, EHS
+Kate Jaimes, NHS
+Addyson James, EHS
+Ella James, SCHS
+Maya Jameson, EHS
+Anna Johnson, EHS
+Annalie Jones, EHS
+Melina Joy, FHS
+Heidi Kintzel, NHS
+Madison Kintzel, NHS
+Rose Knollenberg, SHS
+Marguerite Kruger, EHS
+Miranda La Cruz, SCHS
+Kyla Lamkin, NHS
+Evelyn Lasko, TPCA
+Grace Lauren, MHS
+Evangeline Linton, TPCA
+Samantha Lively, MHS
+Avery Makela, FHS
+Savannah Melocoo, MHS
+Lucy Menza, NHS
+Ava Miller, MHS
+Juliana Monreal, LHS
+Valentina Morera, LHS
+Alice Mounce, TPCA
+Rose Murdock, LyHS
+Macy Neihart, MHS
+Ryann Nemeth, EHS
+Lucy Noyes, FHS
+Genevieve Opal, SCHS
+Dahlia Oviatt, LyHS
+Charlotte Owens, EHS
+Norah Pace, EHS
+Majkin Palmer, LHS
+Scarlett Parker, LHS
+Alexandria Payton, SCHS
+Sofia Peralta, EHS
+Olivia Perna, EHS
+Kaitlyn Petty, NHS
+Ash Portillo, SHS
+Esper Ramsdal-Maine, NHS
+Avry Reese, MHS
+Laney Richard, NHS
+Ema Rizvi, TPCA
+Erica Rode, SCHS
+Mariah Ross, SCHS
+Jane Rowberry, EHS
+Katlyn Roylance, EHS
+Lyla Schaefer, EHS
+Marie Schoenberger, MHS
+Gwen Schofield, EHS
+Avenley Schubert, EHS
+Katherine Scott, NHS
+Zoey Smith, EHS
+Violet Sparks, NHS
+Sadie Sparling, NHS
+Lizzy Speaker, MHS
+Kinsley Spotts, FHS
+Lila Stanis, MHS
+Hope Statley, TPCA
+Keira Stephens, SCHS
+Katy Stewart, MHS
+Taylor Stretch, LHS
+Sophia Terry, NHS
+Grace Tirachulisoonthorn, NHS
+Kayla Uemura, LHS
+Eleanor Vanderschaaf, SCHS
+Capri Villarreal, NHS
+Cam Waters, MHS
+Denny Webster, SHS
+Carly Weiss, EHS
+Sarah Westbrook, EHS
+Lucy Whetstone, EHS
+Cora Wing, NHS
+Natalie Workman, LyHS
+Greta Yoder, EHS
+Whitney Zanini, MHS
 26-27 Special Guests
 Mixed Choir Conductor – Jeff Talley
 Biography and picture coming soon…
@@ -4572,261 +4842,261 @@ Source: https://www.svvsd.org/departments/athletics-activites-fine-arts/fine-art
 
 Event Details
 The Middle School and High School Honor Band Festival brings together talented musicians in SVVSD selected through an audition process. These students come together for intensive music making, including the opportunity to rehearse with renowned guest conductors and artists and culminating in a public concert.
-2025-2026 Information
+2026-2027 Information
 Date & Time
-: Wednesday, February 4, 2026 at 7:00 pm
+: Wednesday, February 3, 2027 at 7:00 pm
 Location
 : Longmont High School Auditorium: 1040 Sunset St., Longmont, CO 80501
 Buy your Concert Tickets
 :
-https://gofan.co/event/5192228?schoolId=CO99685
-2025-26 Event Program
+https://gofan.co/event/6861221?schoolId=CO99685
+2026-27 Event Program
 Congratulations to all of our students for being selected to this year’s honor bands! To view the song repertoire and a list of all selected students participating in the event, click on the band listed below.
 Middle School Band
 Order of pieces are subject to change:
-Gadget – Randall Standridge
-Loch Lomond – arr. JaRod Hall
-Luz Y Sombra – Jorge L. Vargas
-The Last Ride of the Pony Express – David Shaffer
-Crazy for Cartoons – Robert Sheldon
+Luna Y Fuego – Jorge Vargas
+La Vie Parisienne – Offfenbach, arr. Kenneth Singleton
+Under the Ice – Tyler S. Grant
+Softly Speaks the Night – Carol Britten Chambers
+Falcon Fanfare – Brian Balmages
 Members are listed below in alphabetical order by instrument.
 Flute
-Mackenzie Bueschen, WMS
-Brynn Firle, SMS
-Addison Hamilton, SMS
-Annalie Jones, EMS
-Katheryn Kimball, SHPK8
-Hadley Patterson, MMS
-Aleda Richardson, TPCA
-Jaquelin Sanchez, LPMS
-Beckett Schwirtz, AMS
-Sophie Scott, MMS
-Daniel Solis, TPK8
-Clarinet
-Rowan Anderson, EMS
-Jenna Bader, LyMS
-Eleanor Bond, SMS
-Eddie Calderon Cortez, TVK8
-Zeke Chavez, TPK8
-Corinne Chenault, WMS
-Jenette Chinnis, TPCA
-Ally Christensen, FCA
-Lieselotte Hsu, FSA
-Kaden Kapaun, TRMS
-Suzanna Moore, LyMS
-Bass Clarinet
-Sabrina Baker, SMS
-Avery Druckenmiller, AMS
-Alto Saxophone
-Anabella Arritola, TPK8
-Skyller Fields, EMS
-Ryan Hansen, TRMS
-Tristan Lesco, MMS
-Tessa Welch, WMS
-Tenor Saxophone
-Mason Long, CRMS
-Nicholas Swann, EMS
-Bari Saxophone
-Maxwell Hill, MMS
-Devon Giles, AMS
-Bassoon
-Jake Gallaher, AMS
+Ruby Cyr, SHPK8
+Nelani Fernando, EMS
+Melanie Grasso, SMS
+Akayli Nelson, EMS
+Elizabeth Newson, MMS
+Emiliano Pantoja, TPK8
+Aleah Titus, TPCA
+Chloe Winkler, LYMS
+Helena Yoder, SHPK8
+Hannah Zalzal, LYMS
 Oboe
-Sofia Johnson, SHPK8
-Margot Spencer, LyMS
+Audrey Berger, CRMS
+Mila Jensen, TPCA
+Courtney Jones, CRMS
+River Merges, WMS
+Bassoon
+Whitman Bolster, LYMS
+Clarinet
+Lily Alvarado, MMS
+Sarah Archer, LYMS
+Haylee Baker, TRMS
+Mabel Bucog, TVK8
+Cora Chan, SMS
+Zoe Chuenchit, WMS
+Emma Cook, AMS
+Mieszko Darshewski, SMS
+Barrett Fick, MMS
+Zea Hartman, CRMS
+Rylie Hooser, SHPK8
+Addie Kozlowski, WMS
+Jhan Leon Ramos, TPK8
+James Milanio, EMS
+Rylan Pinkal, MMS
+Caroline Richardson, TPCA
+Savannah Rodriguez, EMS
+Jay Yoon, AMS
+Bass Clarinet
+Finn Cronin, AMS
+Byron Martinez Zelaya, TPK8
+Alto Saxophone
+Margot Barbosa, WMS
+Ashlynn Curtis, CRMS
+Jake Detro, TRMS
+Emerson Jaynes, TPCA
+Daniela Vera, TVK8
+Solomon Woodworth, EMS
+Tenor Saxophone
+Solomon Friedman, WMS
+Rutledge Larson, MMS
+Aria Olin, TVK8
+Llly Reed, AMS
+Bari Saxophone
+Juan Crespo, TPK8
+Brandon Rowland, EMS
 Trumpet
-Evrim Birsoy, FSA
-Liam Clark, MMS
-Owen Dawson, SHPK8
-Eva Fuhr, WMS
-Miles Gately, AMS
-Stasio Grayson, TPCA
-Kyler Nelson, TVK8
-Andrew Pendleton, MMS
-Lillian Simon, WMS
-Autumn Sylvester, EMS
-Jack Williamson, SHPK8
-Jesus Zavala, TPK8
+Jackson Bingham, MMS
+Winter Bondeson, SHPK8
+Cole Dick, MMS
+Cooper Edwards, SMS
+Scout Fuller-Clark, FSA
+Nora Gosse, TRMS
+Colter O’Brien, WMS
+Aaditya Pandey, EMS
+Elena Priddy, WMS
+Sarah Railsback, WMS
+Ilan Rufenacht, AMS
+Romeo Villegas Moreno, TVK8
 Horn
-Logan Chandler, LyMS
-Connor Easton, SMS
-Nathaniel Fernandez, WMS
-Lucy Noyes, CRMS
-Levi Radden, EMS
-Nathaniel Sankey, FSA
+Linden Chenault, AMS
+Caleb Reichman, EMS
+Hailey Schneider, EMS
+Braiden Shea, CRMS
 Trombone
-Ryker Fruvellhoff, TRMS
-Emmett Irlbeck, EMS
-Axel Johnson, EMS
-Aaron Palacios, MMS
-Anthony Perez, TPK8
-Parker Rickett, AMS
-Emerson Riley, LyMS
-Lucas Vavrina, LyMS
+Blake Landry, EMS
+Owen McMullen, SMS
+Torrin Moore, CRMS
+Leonardo Rodriguez, TRMS
+Bea Thorin, LYMS
+Kody Wetzel, WMS
+Bentley Wright, TPCA
+Silas Zeller, MMS
 Baritone
-Maddie Baur, AMS
-Adam Cleaver, WMS
-Enden Malone, EMS
-Silas Moore, MMS
+Andres Brito-Brito, TPK8
+Ashton Crowe, LPMS
 Tuba
-Henry Brooks, WMS
-Joseph Carlisle, TVK8
-Adam Knez, MMS
-Drake Miloradovich, MMS
+Ian Champlain-Sutton, CRMS
+Alex Dukes, MMS
+David Gabrielson, TPCA
+Jodeep Shrestha, EMS
 Percussion
-Ryan Burkes, SHPK8
-Nicole Carney, LPMS
-Caden Everett, EMS
-Rowan Klehr, EMS
-Geyi Liao, AMS
-Kaia Maki, CRMS
-Kian Swanson-Peterson, TRMS
-Altynay Yessenalina, AMS
+Nat Allen, SHPK8
+Asher Baillie, ARPS
+Aiden Barros, ARPS
+Gianna Henderson, WMS
+Brayden Loche, TPCA
+Max Oldroyd, WMS
+Lucas Scott, MMS
+Kai Viswanath, AMS
 High School Band
 Order of pieces are subject to change:
-El Gato Montés – Manuel Panella, arr. Shelley Hanson
-Dum Spiro Spero – Chris Pilsner
-Tha Mi Sgith – arr. Brian Beck
-Arabesque – Samuel R. Hazo
+Celtic Carol – Robert W. Smith
+Undertow – John Mackey
+Amazing Grace – William Himes
+Journey Through Orion – Julie Giroux
+Liberty Bell – John Philip Sousa arr. Jay Bocook
 Members are listed below in alphabetical order by instrument.
+Piccolo
+Genesis Salgado, SHS
 Flute
-Lena Allison, TPCA
-Myla Boehnke, FHS
 Erin Dinneen, SCHS
 Lily Fable, SCHS
 Madison Gould, EHS
-Jiali Grier, EHS
+Ireland Gray, SCHS
+Rhyleigh Harrington, LHS
 Isaiah Hightower, EHS
-Rehanna Karki, LHS
+Grace Holmquist, LHS
+Annalie Jones, EHS
+Siyoon Jung, SCHS
 Lyra Klinger, LHS
-Bristal Minino, TPCA
 Aubrey Noble, EHS
 Genesis Salgado, SHS
-Dylan Simmons, EHS
-Charissa Vicente, MHS
-Annalise Von Hatten, LHS
+Dylan Simons, EHS
 Ivy Wise, NHS
 Oboe
-Mars Caraveo, NHS
-Ronja King, LHS
+Xander Laydon, NHS
+William Legg, SCHS
 Bassoon
-Dominick Jellico, SCHS
-Charlie Meier, FHS
-Casen Spencer, SCHS
+Jaxon Bullard, EHS
+Devon Mares, LHS
 Clarinet
-Joseph Andrews, NHS
-Camila Aragon Pazos, LHS
-Bodhi Collins, LHS
-Elijah Croster, SCHS
-Staszek Darschewski, SCHS
-Isabel Deppen, EHS
-Brianna Fehrn, MHS
-Opie Grzych, LHS
+Jaxie Callard, EHS
+Elodie Collins, LHS
+Eduardo Cortes, FHS
+Elijah Crotser, SCHS
+Staszek Darchewski, SCHS
+Brianna Ferhn, MHS
+Shaylin Fling, EHS
+Kalliope Grzych, LHS
+Christian Guitierrez, FHS
 Taylor Kasch, EHS
 Matthew Legg, SHS
-Oliver Sitja Sichel, NHS
-Nathan Strah, EHS
-Kaidyn Swanson-Petersen, LHS
+Lillie Meyer, EHS
+Kaidyn Swanson-Peterson, LHS
 Collin Toepfer, FHS
 Bass
 Clarinet
-Liliane Azevedo, EHS
-Nova Sanders, SCHS
 Amalie Winkler, LHS
 Charlotte Zimmerman, EHS
 Alto Sax
-Emily Gill, LHS
-Finn Hines, LHS
+Asa Brockman, LHS
+James Dublin, SCHS
+Julia Provow, TPCA
 Hazel Viswanath, NHS
-Emily Whiteley, EHS
 Tenor Sax
-Geo Roturier, LHS
-Austyn Villanueva-Morones, LHS
+Phoenix Johnson, SCHS
+Abby Wertz, EHS
 Bari Sax
 Dakota Valdez-Zimmerman, NHS
+Trumpet
+Kaylee Baker, EHS
+Alaina Bell, FHS
+Ayden Carter, NHS
+Lily Guthrie, MHS
+Elizabette Kuester, LHS
+Connor Lindsay, LHS
+Mercutio McCown, SHS
+Travis Pendelton, TPCA
+Travis Plaster, LHS
+Griffin Sims, SCHS
+Benjamin Spratt, MHS
+Gabe Thorson, LHS
 Horn
-Calvin Ahrens, NHS
 Kelvin Atteberry, LHS
 Addison Henson, MHS
 Elliot Johnson, EHS
 Joseph Lee, LHS
-Caleb Williams, NHS
-Trumpet
-Alaina Bell, FHS
-Eli Brast, LyHS
-Axton Fifield, FHS
-Lily Guthrie, MHS
-Betty Kuester, LHS
-Connor Lindsay, LHS
-Travis Plaster, LHS
-Claire Schultz, EHS
-Laine Starbuck, EHS
-Gabe Thorson, LHS
+Nate Sankey, SCHS
+Elijah Stone, SCHS
 Trombone
 Ryland Ariza, EHS
-Nora Murphy, LHS
-Rachel Noyes, FHS
+Emmett Irlbeck, EHS
+Gabriel Kubetzko, SCHS
+Maxwell McCain, LHS
+Aaron Palacios, MHS
 Tristan Perry, LHS
 Owen Simon, NHS
-Adam Walker, LyHS
-Heath Wintergerst, LHS
-Baritone
-Erik Davis, MHS
-Autumn Dunlap, SCHS
-Jameson Franks, MHS
-Brigid Groves, LHS
-Alex Parker, LyHS
+Vadin Soni, EHS
+Andrew Staples, EHS
+Euphonium
+Alessandra Gonzalez, SHS
+William Johnston, SCHS
 Tuba
 Ian Blackburn, SCHS
-Seferina Hopkins, FHS
-Karina Madinger, LHS
-Lila Marsolek, FHS
-Theodore Sandee, SCHS
+Henry Brooks, LHS
+Olive Kuester, LHS
+Anthony Romero, SCHS
 Percussion
-Elijah Ariza, EHS
-Isaac Brackin, SHS
-Owen Golliher, SCHS
-Romeo Moran, LHS
-Mason Morrow, LHS
+Ann Allred, FHS
+Katelyn Brown, SCHS
+Logan Burkhart, TCPA
 Ethan Shipp, LHS
+Cooper Siders, FHS
 Alex Vasquez, LyHS
 Elias Vigil, SCHS
-2025-26 Special Guests
-Middle School Conductor – Craig Westwood
-Mr. Craig Westwood is in his 21
-st
-year as Director of Bands at Cherry Creek West Middle School and serves as an Assistant Director with the Cherry Creek High School Marching Band. Prior to taking the position at West, Mr. Westwood was Director of Bands at Wheat Ridge High School for 9 years where his Marching Band was a state finalist each year. He holds an Undergraduate degree in Music Education from Colorado Christian University and a Master’s Degree in Conducting from The American Band College at Southern Oregon University.
-Mr. Westwood is an active clinician/adjudicator in Concert, Jazz and Marching Band in Colorado. From 2013-2017, Mr. Westwood served as a guest conductor at the Lebanese Band Association for the Promotion of Music (LeBAM) International Band Camp held near Beirut, Lebanon. He is a member of the Colorado Bandmasters Association, Colorado Music Educators Association and Phi Beta Mu and is an active performer in the Denver/Boulder area as a Percussionist, primarily playing drum set. Craig has performed with a variety of artists including Bo Diddley, “Pinetop” Perkins, Big Bill Morganfield, Don Lanphere, and The Boulder Philharmonic. A native of Colorado, Mr. Westwood grew up in Littleton and graduated from Columbine High School.
-High School Conductor – David Kish
-A native of Hershey, Pennsylvania, David Kish
-is Director of Bands and Professor of Music at Metropolitan State University of Denver where he conducts the Wind Ensemble, Symphonic Band, and teaches conducting and music education courses. Since 2015, David has also served as Conductor and Musical Director of the Colorado Wind Ensemble. David is a recipient of the Faculty Senate Teaching Excellence Award at MSU Denver and the Distinguished Alumni Award from the University of North Carolina at Greensboro. He has twice served as a Faculty Fellow in the Center for Innovation at MSU Denver, is a member of the editorial board for the Journal of Band Research, and curator of the J.L. Gerardi Band Research Center. In 2019, he was elected to membership in the American Bandmasters Association.
-David has taught instrumental music at all educational levels, including a position as Associate Director of Bands and Franklin Fellow at the University of Georgia. His writings on wind literature, conducting pedagogy, and music education have been published in The Instrumentalist Magazine, Journal of Band Research, Music Educators Journal, and six volumes of the popular resource texts, Teaching Music Through Performance in Band. He is the author of Brass Methods: an Essential Resource for Educators, Conductors and Students, four volumes of Guides to Band Masterworks, Practicing with Purpose which received the 2018 “Best Music Education Book” from School Band & Orchestra Magazine and Visualizing Music which was recently released by GIA Publications.
-Dr. Kish earned the Doctor of Musical Arts and Master of Music degrees in Instrumental Conducting and Music Education from the University of North Carolina at Greensboro, and Bachelor of Music in Music Education from Susquehanna University in Selinsgrove, Pennsylvania. He has presented sessions at the Midwest International Band and Orchestra Clinic, the National Association of Music Education Conference, and various state music education conferences. He was Conductor-in-Residence at Capital Normal University in Beijing, China, and maintains an active schedule as guest conductor, clinician, and lecturer throughout the United States.
-A collaboration made possible by the following 25-26 directors and principals:
+2026-27 Special Guests
+Middle School Conductor – Andrew Holcombe
+Mr. Andrew Holcombe is in his fifteenth year teaching, and first at West Middle School in Cherry Creek. In his previous positions his bands and jazz bands consistently earned superior ratings at festivals and earned the Colorado Bandmasters Association Exemplary Band award several times. He had a jazz band selected for CMEA performance in 2023.
+As a clinician Andrew has worked with honor bands and jazz bands across the state and has also served as an adjudicator for both concert and jazz festivals. Andrew is an active participant in the music education community and is a member of CMEA, CBA (serving the board as the Middle School Representative), ASBDA and PBM. He has presented at the CBA and CMEA conferences several times, received the “Outstanding Young Bandmaster” award from PBM in 2019, and earned his bachelors (2012) and masters (2016) degrees from UNC (Go Bears!).
+Outside of the classroom Andrew loves spending time with his wife and their three kids and two cats as well as connecting with family and friends, being outside cycling, hiking, or running, playing music, seeing live performances and playing games.
+High School Conductor – Mark Dorn
+Biography and picture coming soon…
+A collaboration made possible by the following 26-27 directors and principals:
 School
 Director(s) and Principal
 Altona Middle (AMS)
 Dana Clanin and Jeremy LaCrosse
+Aspen Ridge Preparatory (ARP)
+Andrew Dorsett and Rachel Miller
 Coal Ridge Middle (CRMS)
 Kyle Waggoner and Natalee Swan
 Erie High (EHS)
 Zac Fruits and Joshua Griffin
 Erie Middle (EMS)
 Travis Whaley and Dr. Andrea Smith
-Firestone Charter (FCA)
-Kristin Rousom and Jessica Cervantes
 Flagstaff Academy (FSA)
 Sean Kemp and Kate Salgado
 Frederick High (FHS)
-Christopher Thomas, Nathan Park and Dr. Russell Fox
+Christopher Thomas, Nathan Park and Ashlie Swanson
 Longmont High (LHS)
-David Merrill, Darryl Abrahamson and Jeff McMurry
+Jack Merrill, Darryl Abrahamson and Jeff McMurry
 Longs Peak Middle (LPMS)
 Connor Marsh and Karin Blough
 Lyons Middle Senior (LyMS/HS)
-Dr. Karen Gregg and Chris Frank
+Elise Ehlert and Chris Frank
 Mead High (MHS)
-Abigail Judy, Gideon Matchey and Dustin Cady
+Abigail Judy, Gideon Matchey and Lindsay LaPorte
 Mead Middle (MMS)
 Megan Rubin and Chris Allen
 Niwot High (NHS)
@@ -4836,7 +5106,7 @@ Bill Legg and Erick Finnestead
 Skyline High (SHS)
 Tucker Ewer and Anthony Barela
 Soaring Heights PK-8 (SHPK8)
-Justin Slaman and Cyrus Weinberger
+Justin Slaman and Kelby Benedict
 Sunset Middle (SMS)
 Madeleine Hartley and Alicia Bono
 Thunder Valley K8 (TVK8)
