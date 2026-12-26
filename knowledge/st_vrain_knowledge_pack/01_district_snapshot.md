@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-24T08:39:02.855760-07:00
+generated_at: 2026-12-26T07:51:49.767052-07:00
 coverage_window_days: 90
 section_title: District snapshot
 ---

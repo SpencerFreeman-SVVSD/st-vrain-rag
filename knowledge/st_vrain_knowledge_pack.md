@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-24T08:39:02.855760-07:00
+generated_at: 2026-12-26T07:51:49.767052-07:00
 source_count: 8
 source_urls:
   - https://www.svvsd.org/wp-sitemap.xml
@@ -5538,7 +5538,7 @@ Source: https://www.svvsd.org/departments/athletics-activites-fine-arts/fine-art
 ### District-Wide Fine Arts Events
 
 - Canonical URL: https://www.svvsd.org/departments/athletics-activites-fine-arts/fine-arts/performing-arts/district-wide-fine-arts-events/
-- Last modified: 2026-10-05T14:24:13-06:00
+- Last modified: 2026-12-23T10:32:49-07:00
 
 Mark your calendars!
 We’ve got some special events on the horizon you won’t want to miss. Events listed below are listed by the date of the event and are open to the public.
@@ -5625,7 +5625,7 @@ Source: https://www.svvsd.org/departments/athletics-activites-fine-arts/fine-art
 ### High School Honor Choir
 
 - Canonical URL: https://www.svvsd.org/departments/athletics-activites-fine-arts/fine-arts/performing-arts/district-wide-fine-arts-events/high-school-honor-choir/
-- Last modified: 2026-12-22T16:37:05-07:00
+- Last modified: 2026-12-23T10:26:21-07:00
 
 Event Details
 The High School Honor Choir Festival brings together the best high school singers in SVVSD for intensive music making, including the opportunity to rehearse with renowned guest conductors and artists and culminating in a public concert.
@@ -6172,7 +6172,7 @@ Source: https://www.svvsd.org/departments/athletics-activites-fine-arts/fine-art
 ### Middle School & High School Honor Band
 
 - Canonical URL: https://www.svvsd.org/departments/athletics-activites-fine-arts/fine-arts/performing-arts/district-wide-fine-arts-events/middle-school-high-school-honor-band/
-- Last modified: 2026-02-04T19:16:49-07:00
+- Last modified: 2026-12-23T10:54:58-07:00
 
 Event Details
 The Middle School and High School Honor Band Festival brings together talented musicians in SVVSD selected through an audition process. These students come together for intensive music making, including the opportunity to rehearse with renowned guest conductors and artists and culminating in a public concert.
@@ -6459,7 +6459,7 @@ Source: https://www.svvsd.org/departments/athletics-activites-fine-arts/fine-art
 ### Middle School Honor Choir
 
 - Canonical URL: https://www.svvsd.org/departments/athletics-activites-fine-arts/fine-arts/performing-arts/district-wide-fine-arts-events/middle-school-honor-choir/
-- Last modified: 2026-12-21T15:03:21-07:00
+- Last modified: 2026-12-23T09:22:26-07:00
 
 Event Details
 The Middle School Honor Choir Festival brings together the best middle school singers in SVVSD for intensive music making, including the opportunity to rehearse with renowned guest conductors and artists and culminating in an evening public concert.
