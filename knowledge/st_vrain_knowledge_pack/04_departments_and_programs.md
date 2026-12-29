@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-28T11:56:20.174706-07:00
+generated_at: 2026-12-29T09:29:35.191143-07:00
 coverage_window_days: 90
 section_title: Departments and programs
 ---
