@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-29T09:29:35.191143-07:00
+generated_at: 2026-12-31T09:19:05.957707-07:00
 coverage_window_days: 90
 section_title: Departments and programs
 ---
@@ -15550,9 +15550,6 @@ Student Attendance Liaison
 Buildings: Main Street School; Silver Creek HS
 303-702-7819
 johnston_carilynn@svvsd.org
-Sarah Knighten
-Districtwide MTSS Specialist
-knighten_sarah@svvsd.org
 Danielle Maida
 Student Engagement Counselor
 TRT Specialist / Counseling Support for Lyons ES; Lyons MS/HS
@@ -15637,10 +15634,6 @@ Martha Bustillos
 Translation/Interpretation Services Coordinator
 303-702-7886
 bustillos_martha@svvsd.org
-Rosa Castorena
-Translation/Interpretation Services Liaison
-303-702-7804
-castorena_rosa@svvsd.org
 Griselda Guzman
 Translation/Interpretation Services Liaison
 303-702-7803
@@ -15653,10 +15646,6 @@ Stephanie Maturino-Gonzalez
 Translation/Interpretation Services Liaison
 303-775-3596
 maturino_stephanie@svvsd.org
-Adriana (Lupita) Ramirez
-Translation/Interpretation Services Liaison
-720-491-8899
-ramirez_adriana@svvsd.org
 Miriam Rodgriguez
 Translation/Interpretation Services Liaison
 x57845
@@ -15683,15 +15672,9 @@ Gifted Coordinator-Secondary and Charters
 (303) 702-7808
 nelson_jaimarie@svvsd.org
 Health Services
-Jennifer Alford
-District School Nurse
-alford_jennifer@svvsd.org
-Joni Creighton
-District School Nurse
-creighton_johnita@svvsd.org
-Emily Dietrick
-District School Nurse
-dietrick_emily@svvsd.org
+Laura Davis
+1:1 Student Nurse
+davis_laura@svvsd.org
 Penny Dutka
 District School Nurse
 dutka_penny@svvsd.org
@@ -15699,15 +15682,14 @@ Jessica Emerson
 District School Nurse
 emerson_jessica@svvsd.org
 Bronwyn Fraser
-Lead Hearing & Vision Screener
-303-678-5662
+Hearing & Vision Screener
 fraser_bronwyn@svvsd.org
+Consuelo Garcia
+1:1 Student Nurse
+garcia_consuelo@svvsd.org
 Marianne Lee
 District School Nurse
 Lee_Marianne@svvsd.org
-Karen Luttrell
-1:1 Student Nurse
-luttrell_karen@svvsd.org
 Jamie Lyles
 District School Nurse
 lyles_jamie@svvsd.org
@@ -15715,12 +15697,12 @@ Andrea Martinez-Wilson
 Secretary for Health Services
 303-702-7821
 martinezwilsn_andrea@svvsd.org
-Lauren McIntyre
-District School Nurse
-McIntyre_Lauren@svvsd.org
 Chris McNiff
 District School Nurse
 mcniff_christine@svvsd.org
+LaKedra Peterson
+District School Nurse
+peterson_lakedra@svvsd.org
 Samantha Przygocki
 District School Nurse
 przygocki_sam@svvsd.org
@@ -15733,19 +15715,19 @@ springstead_michele@svvsd.org
 Debra Stamback
 District School Nurse
 stamback_debra@svvsd.org
-Wendi Stewart
-District School Nurse – Child Find
-stewart_wendi@svvsd.org
 Gloria Strong
 District School Nurse
 strong_gloria@svvsd.org
 Amy Szymanski
 District School Nurse
 szymanski_amy@svvsd.org
+Jen Tripp
+District School Nurse
+tripp_jen@svvsd.org
 Raquel Villalobos
 District Health Clerk
 villalobos_raquel@svvsd.org
-Crystal WAters
+Crystal Waters
 1:1 Student Nurse
 waters_crystal@svvsd.org
 Kayla West

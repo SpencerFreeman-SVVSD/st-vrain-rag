@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-29T09:29:35.191143-07:00
+generated_at: 2026-12-31T09:19:05.957707-07:00
 coverage_window_days: 90
 section_title: Latest news and alerts
 ---
@@ -7,6 +7,20 @@ section_title: Latest news and alerts
 # Latest news and alerts
 
 ### District news
+
+### St. Vrain’s P-TEACH Program Receives National Media Attention
+
+- Published: 2026-12-29T11:54:15-07:00
+- Source URL: https://www.svvsd.org/2026/12/29/st-vrains-p-teach-program-receives-national-media-attention/
+
+St. Vrain Valley Schools’ Pathways to Teaching (P-TEACH) program is featured in The Washington Post’s Ripple series, highlighting innovative approaches to developing the next generation of educators.
+Through a partnership with the University of Colorado Denver, P-TEACH provides high school students and aspiring educators with opportunities to earn college credit, engage in hands-on classroom experiences, learn from experienced educators, and access paid apprenticeship opportunities.
+The article highlights the impact of this pathway through the story of P-TEACH graduate Deejha Blash-Lopez, who returned to Mountain View Elementary, where she once attended as a student, to teach kindergarten.
+By investing in future educators, St. Vrain is strengthening the teacher workforce, advancing the teaching profession, and building a sustainable pipeline of highly qualified educators.
+Read the full article in The Washington Post
+Learn more about St. Vrain’s P-TEACH program
+
+Source: https://www.svvsd.org/2026/12/29/st-vrains-p-teach-program-receives-national-media-attention/
 
 ### Superintendent’s Update: A Season of Gratitude and Celebration
 
@@ -154,21 +168,6 @@ the team partnered with Make-A-Wish to support a drone show for a wish recipient
 “What makes Danny an exceptional educator is the trust he places in his students,” said Joe McBreen, assistant superintendent of innovation for St. Vrain Valley Schools. “He gives them the tools and the responsibility to take an idea from a sketch to the night sky. When students see a crowd look up at a show they created, they see what they’re capable of and what their work can mean to someone else.”
 
 Source: https://www.svvsd.org/2026/12/07/danny-hernandez-named-educator-of-the-year-by-congressman-joe-neguse/
-
-### A Domino Effect for Good: Centennial Elementary Donates 500+ Boxes of Cereal
-
-- Published: 2026-12-01T11:06:21-07:00
-- Source URL: https://www.svvsd.org/2026/12/01/a-domino-effect-for-good-cetennial-elementary-donates-500-boxes-of-cereal/
-
-In the weeks leading up to Thanksgiving, Centennial Elementary families and community members donated at least 560 boxes of cereal, to be donated to the Carbon Valley Help Center. “Our goal was 500,” said Sarah Larson, Innovation Lab Teacher, “so our community really exceeded expectations.” The project was part of Centennial Cares, a program where students use innovation and design thinking on projects that give back to the local community.
-Larson and her students had an idea: before donating, what if they could use the boxes to produce a domino effect through the entire school? “We had done something like this years ago, but there weren’t quite enough boxes to loop the entire school,” Larson said, “so our students were really motivated to try again and donate more boxes to make it a whole school event.”
-Innovation Lab students tested out the distance needed between each box, working in groups to line up all of the cereal. Then, the entire school came out from their classrooms, to very carefully line the halls. Anticipation built as students near the starting line counted down. “Three, two, one!” A selected student tipped the first box over, and off they went, speeding up through the hallways, followed closely by the cheers of students echoing after them.
-In the aftermath, Innovation Lab students collected each box, stacking them for donation. Members of the Carbon Valley Help Center were present for the domino run, cheering alongside the students, with Executive Director Anita Ray commenting that this number of donations would last through the winter holidays.
-The project embodies Centennial Elementary’s Innovation with Heart philosophy, engaging the entire school community, making a tangible difference, and having fun in the process.
-Watch a video of the domino run
-.
-
-Source: https://www.svvsd.org/2026/12/01/a-domino-effect-for-good-cetennial-elementary-donates-500-boxes-of-cereal/
 
 ### District alerts
 
