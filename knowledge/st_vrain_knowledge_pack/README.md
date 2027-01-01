@@ -1,12 +1,12 @@
 ---
-generated_at: 2026-12-31T09:19:05.957707-07:00
+generated_at: 2027-01-01T09:36:10.560258-07:00
 source_count: 8
 source_urls:
   - https://www.svvsd.org/wp-sitemap.xml
   - https://www.svvsd.org/feed/
   - https://www.svvsd.org/alerts/feed/
-  - https://www.svvsd.org/about/board-of-education/board-meetings/2026-board-meetings/
   - https://www.svvsd.org/about/board-of-education/board-meetings/2027-board-meetings/
+  - https://www.svvsd.org/about/board-of-education/board-meetings/2028-board-meetings/
   - https://www.svvsd.org/departments/financial-services/required-financial-transparency/
   - https://www.cde.state.co.us/schoolview/explore/profile/0470
   - https://www.cde.state.co.us/schoolview/frameworks/official/0470

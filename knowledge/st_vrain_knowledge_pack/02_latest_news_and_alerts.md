@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-31T09:19:05.957707-07:00
+generated_at: 2027-01-01T09:36:10.560258-07:00
 coverage_window_days: 90
 section_title: Latest news and alerts
 ---

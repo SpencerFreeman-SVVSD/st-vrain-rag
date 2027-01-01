@@ -1,5 +1,5 @@
 ---
-generated_at: 2026-12-31T09:19:05.957707-07:00
+generated_at: 2027-01-01T09:36:10.560258-07:00
 coverage_window_days: 90
 section_title: Board meetings and governance
 ---
@@ -1078,125 +1078,6 @@ LDA-R – Student Teaching and Internships
 
 Source: https://www.svvsd.org/about/board-of-education/board-policies/section-l-education-agency-relations/
 
-### 2026 Board Meetings
-
-- Canonical URL: https://www.svvsd.org/about/board-of-education/board-meetings/2026-board-meetings/
-- Last modified: 2026-01-22T12:31:06-07:00
-
-2026 Board Meetings
-Board of Education meetings are typically held on the first and third Wednesdays of each month and begin at 6:00 p.m., unless otherwise specified in the event listing below. Regular Board of Education meetings are held at 395 S. Pratt Parkway in Longmont and are live-streamed at
-https://stvra.in/boemeetings
-.
-Study Sessions are also held at 395 S. Pratt Parkway in Longmont and are typically scheduled for the third Wednesday of each month and begin at 6:00 p.m., unless otherwise specified in the event listing below.
-Board of Education Study Session
-December 16, 2026
-Board of Education Regular Meeting
-December 9, 2026
-Board of Education Board Retreat
-December 4, 2026
-Board of Education Member Events for December
-December 1, 2026
-Board of Education Study Session
-November 18, 2026
-Board of Education Regular Meeting
-November 11, 2026
-Board of Education Study Session
-November 11, 2026
-Board of Education Member Events for November
-November 1, 2026
-Board of Education Regular Meeting
-October 28, 2026
-Board of Education Study Session
-October 28, 2026
-Joint Meeting with Longmont City Council
-October 21, 2026
-Board of Education Study Session – Canceled
-October 21, 2026
-Board of Education Regular Meeting
-October 14, 2026
-Board of Education Member Events for October
-October 1, 2026
-Board of Education Regular Meeting
-September 23, 2026
-Board of Education Study Session
-September 16, 2026
-Board of Education Regular Meeting
-September 9, 2026
-Board of Education Member Events for September
-September 1, 2026
-Board of Education Regular Meeting
-August 26, 2026
-Board of Education Study Session
-August 19, 2026
-Board of Education Regular Meeting
-August 12, 2026
-Board of Education Member Events for August
-August 1, 2026
-Board of Education Member Events for July
-July 1, 2026
-Board of Education Regular Meeting
-June 24, 2026
-Board of Education Study Session
-June 24, 2026
-Board of Education Study Session
-June 17, 2026
-Board of Education Regular Meeting
-June 10, 2026
-Board of Education Member Events for June
-June 1, 2026
-Board of Education Regular Meeting
-May 27, 2026
-Board of Education Study Session
-May 27, 2026
-Board of Education Study Session
-May 20, 2026
-Board of Education Regular Meeting
-May 13, 2026
-Board of Education Member Events for May
-May 1, 2026
-Board of Education Regular Meeting
-April 22, 2026
-Board of Education Study Session
-April 22, 2026
-Board of Education Study Session
-April 15, 2026
-Board of Education Special Meeting
-April 15, 2026
-Board of Education Regular Meeting
-April 8, 2026
-Board of Education Member Events for April
-April 1, 2026
-Board of Education Regular Meeting
-March 25, 2026
-Board of Education Study Session
-March 25, 2026
-Board of Education Regular Meeting
-March 11, 2026
-Board of Education Member Events for March
-March 1, 2026
-Board of Education Regular Meeting
-February 25, 2026
-Board of Education Study Session
-February 25, 2026
-Board of Education Study Session
-February 18, 2026
-Board of Education Regular Meeting
-February 11, 2026
-Board of Education Member Events for February
-February 1, 2026
-Board of Education Regular Meeting
-January 28, 2026
-Board of Education Study Session
-January 28, 2026
-Board of Education Study Session
-January 21, 2026
-Board of Education Regular Meeting
-January 14, 2026
-Board of Education Member Events for January
-January 1, 2026
-
-Source: https://www.svvsd.org/about/board-of-education/board-meetings/2026-board-meetings/
-
 ### 2027 Board Meetings
 
 - Canonical URL: https://www.svvsd.org/about/board-of-education/board-meetings/2027-board-meetings/
@@ -1266,482 +1147,175 @@ January 1, 2027
 
 Source: https://www.svvsd.org/about/board-of-education/board-meetings/2027-board-meetings/
 
-### Board of Education Study Session
-
-- Meeting date: December 16, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-study-session-123/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-study-session-123/
-
-### Board of Education Regular Meeting
-
-- Meeting date: December 9, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-181/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-181/
-
-### Board of Education Board Retreat
-
-- Meeting date: December 4, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-board-retreat-2/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-board-retreat-2/
-
-### Board of Education Member Events for December
-
-- Meeting date: December 1, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-member-events-for-december-10/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-member-events-for-december-10/
-
-### Board of Education Study Session
-
-- Meeting date: November 18, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-study-session-121/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-study-session-121/
-
-### Board of Education Regular Meeting
-
-- Meeting date: November 11, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-180/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-180/
-
-### Board of Education Study Session
-
-- Meeting date: November 11, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-study-session-122/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-study-session-122/
-
-### Board of Education Member Events for November
-
-- Meeting date: November 1, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-member-events-for-november-10/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-member-events-for-november-10/
-
-### Board of Education Regular Meeting
-
-- Meeting date: October 28, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-179/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-179/
-
-### Board of Education Study Session
-
-- Meeting date: October 28, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-study-session-120/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-study-session-120/
-
-### Joint Meeting with Longmont City Council
-
-- Meeting date: October 21, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/longmont-city-council-meeting-the-board-of-education/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/longmont-city-council-meeting-the-board-of-education/
-
-### Board of Education Study Session – Canceled
-
-- Meeting date: October 21, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-study-session-119/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-study-session-119/
-
-### Board of Education Regular Meeting
-
-- Meeting date: October 14, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-178/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-178/
-
-### Board of Education Member Events for October
-
-- Meeting date: October 1, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-member-events-for-october-10/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-member-events-for-october-10/
-
-### Board of Education Regular Meeting
-
-- Meeting date: September 23, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-177/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-177/
-
-### Board of Education Study Session
-
-- Meeting date: September 16, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-study-session-118/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-study-session-118/
-
-### Board of Education Regular Meeting
-
-- Meeting date: September 9, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-176/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-176/
-
-### Board of Education Member Events for September
-
-- Meeting date: September 1, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-member-events-for-september-11/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-member-events-for-september-11/
-
-### Board of Education Regular Meeting
-
-- Meeting date: August 26, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-175/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-175/
-
-### Board of Education Study Session
-
-- Meeting date: August 19, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-study-session-117/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-study-session-117/
-
-### Board of Education Regular Meeting
-
-- Meeting date: August 12, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-174/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-174/
-
-### Board of Education Member Events for August
-
-- Meeting date: August 1, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-member-events-for-august-7/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-member-events-for-august-7/
-
-### Board of Education Member Events for July
-
-- Meeting date: July 1, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-member-events-for-july-7/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-member-events-for-july-7/
-
-### Board of Education Regular Meeting
-
-- Meeting date: June 24, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-173/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-173/
-
-### Board of Education Study Session
-
-- Meeting date: June 24, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-study-session-116/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-study-session-116/
-
-### Board of Education Study Session
-
-- Meeting date: June 17, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-study-session-115/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-study-session-115/
-
-### Board of Education Regular Meeting
-
-- Meeting date: June 10, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-172/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-172/
-
-### Board of Education Member Events for June
-
-- Meeting date: June 1, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-member-events-for-june-9/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-member-events-for-june-9/
-
-### Board of Education Regular Meeting
-
-- Meeting date: May 27, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-171/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-171/
-
-### Board of Education Study Session
-
-- Meeting date: May 27, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-study-session-114/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-study-session-114/
-
-### Board of Education Study Session
-
-- Meeting date: May 20, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-study-session-113/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-study-session-113/
-
-### Board of Education Regular Meeting
-
-- Meeting date: May 13, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-170/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-170/
-
-### Board of Education Member Events for May
-
-- Meeting date: May 1, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-member-events-for-may-9/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-member-events-for-may-9/
-
-### Board of Education Regular Meeting
-
-- Meeting date: April 22, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-169/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-169/
-
-### Board of Education Study Session
-
-- Meeting date: April 22, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-study-session-112/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-study-session-112/
-
-### Board of Education Study Session
-
-- Meeting date: April 15, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-study-session-111/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-study-session-111/
-
-### Board of Education Special Meeting
-
-- Meeting date: April 15, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-special-meeting-9/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-special-meeting-9/
-
-### Board of Education Regular Meeting
-
-- Meeting date: April 8, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-168/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-168/
-
-### Board of Education Member Events for April
-
-- Meeting date: April 1, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-member-events-for-april-9/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-member-events-for-april-9/
-
-### Board of Education Regular Meeting
-
-- Meeting date: March 25, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-167/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-167/
-
-### Board of Education Study Session
-
-- Meeting date: March 25, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-study-session-110/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-study-session-110/
-
-### Board of Education Regular Meeting
-
-- Meeting date: March 11, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-166/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-166/
-
-### Board of Education Member Events for March
-
-- Meeting date: March 1, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-member-events-for-march-11/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-member-events-for-march-11/
-
-### Board of Education Regular Meeting
-
-- Meeting date: February 25, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-165/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-165/
-
-### Board of Education Study Session
-
-- Meeting date: February 25, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-study-session-109/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-study-session-109/
-
-### Board of Education Study Session
-
-- Meeting date: February 18, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-study-session-108/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-study-session-108/
-
-### Board of Education Regular Meeting
-
-- Meeting date: February 11, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-164/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-164/
-
-### Board of Education Member Events for February
-
-- Meeting date: February 1, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-member-events-for-february-11/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-member-events-for-february-11/
-
-### Board of Education Regular Meeting
-
-- Meeting date: January 28, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-163/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-163/
-
-### Board of Education Study Session
-
-- Meeting date: January 28, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-study-session-107/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-study-session-107/
-
-### Board of Education Study Session
-
-- Meeting date: January 21, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-study-session-106/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-study-session-106/
-
-### Board of Education Regular Meeting
-
-- Meeting date: January 14, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-162/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-regular-meeting-162/
-
-### Board of Education Member Events for January
-
-- Meeting date: January 1, 2026
-- Detail URL: https://www.svvsd.org/boardmeetings/board-of-education-member-events-for-january-10/
-
-The linked detail page did not expose enough unique text to inline beyond the year index entry.
-
-Source: https://www.svvsd.org/boardmeetings/board-of-education-member-events-for-january-10/
+### St. Vrain Valley Schools
+
+- Canonical URL: https://www.svvsd.org/
+- Last modified: 2026-12-31T14:34:06-07:00
+
+We are the future of America.
+We are providing current and future generations a strong competitive advantage so that all students can achieve success in a globalized world.
+Learn More
+Join our Team
+Focus Programs
+Enroll in St. Vrain
+Online Payments
+Infinite Campus
+Safe2Tell
+Nutrition & Menus
+Job Openings
+Advancing Academic Excellence
+24.5
+credits required for graduation – among the most rigorous requirements in the state.
+679
+industry certifications earned by students in the 2024-2025 school year.
+$59
+million dollars received in competitive grant awards since January 2018.
+120+
+district-level partnerships and 435+ direct to school partnerships.
+More Achievements
+Families
+Students
+Staff
+Community
+Quick Links
+Enrollment
+Infinite Campus
+Payments
+Schoology
+Academics
+St. Vrain provides a rigorous academic foundation designed to prepare students for career and postsecondary readiness, including over 70 instructional focus programs.
+Find a Focus Program
+Safety & Well-Being
+Students safety and well-being is paramount, with over $45 million invested in safety upgrades over the past decade, as well as significant investments in mental health resources.
+Learn more
+Get Involved
+St. Vrain has many opportunities for parents and caregivers to be involved in their student’s education, including our nationally recognized program, Leadership St. Vrain.
+Learn more
+Community Schools
+St. Vrain supports working families by providing high-quality before- and after-school childcare programming that is available in all elementary school communities.
+Learn more
+Enrollment
+St. Vrain Valley Schools promotes open enrollment so that families can select the school and program that best meets their students interests and needs.
+Learn more
+Get Social
+St. Vrain promotes communication and safe interaction on social media to promote parent, student, and community engagement with our schools and programs.
+Follow us
+Quick Links
+Schoology
+Classlink
+Lunch Menus
+Concurrent Enrollment
+Students in St. Vrain have many opportunities to earn college credit while in high school through concurrent enrollment in courses with partner colleges and universities.
+Learn more
+Athletics & Activities
+St. Vrain offers a robust portfolio of athletics, arts, and other activities to engage students beyond the school day.
+Learn More
+Advanced Placement
+The AP® Program is continuously introducing new resources and processes designed to help students earn college credit and placement.
+Learn more
+Graduation
+St. Vrain has some of the most rigorous graduation requirements in Colorado, designed to best prepare students for postsecondary success.
+Learn More
+Innovation Center
+Student learning at the Innovation Center transcends the traditional classroom and provides experiential opportunities that are developing today’s students into tomorrow’s leaders, innovators, and changemakers.
+Visit the Innovation Center
+Career Elevation & Technology Center
+The CETC offers classes that provide real-world, hands-on experiences in pathways that are high-wage, high-growth, high-demand, and with a post-secondary trajectory.
+Visit the CETC
+Quick Links
+Staff Portal
+Infinite Visions
+Help Desk
+Curricular Resources
+Our content leadership teams designed a set of 21st century curricular resources to supply our students with a guaranteed and viable curriculum aligned with the new Colorado Academic Standards.
+Learn more
+Benefits
+St. Vrain values the health and well-being of its employees and seeks to establish and maintain a culture of health and wellness.
+Learn more
+Open Positions
+We hope you will consider a career with St. Vrain Valley Schools and join our highly effective and supportive team of professionals who are having a significant impact in the lives of many students and families.
+Search and Apply
+Professional Development
+There are many professional development opportunities available to build the capacity of all district employees through staff development that improves the learning of all the children we serve.
+Register for Courses
+Human Resources
+We select, recruit and retain exceptional employees who exemplify the vision and goals of St. Vrain Valley Schools by meeting the educational, emotional, and social needs of our students.
+Learn more
+Wellness
+In an effort to improve the health of all SVVSD employees and promote a healthier and happier workforce, the district has established an active Worksite Wellness Program.
+Learn more
+Quick Links
+Financial Transparency
+Records Request
+Senior Volunteers
+There are many ways for the community to get involved with our students and schools, including earning credit toward their property taxes by volunteering with the district.
+Learn more
+Promotional Flyers
+Businesses and organizations seeking to distribute an electronic flyer to benefit the students and parents of the St. Vrain Valley Schools may do so by following the guidelines below.
+Learn more
+Facility Use
+Most of the St. Vrain Valley School District’s schools and fields are available for use by community groups. We support and encourage community use with priority given to youth activities.
+Learn more
+Educator Highlight
+Maddie Angelino, Ashley Beaudoin, Krista Chiaravalle, Rebekah Cook, John Fuller, Phil Hernon, Molly Johnson, Lena Lahey, Kyle Manuel, Elaine Olson, Anthony Rodriguez, Christie Rolph, Heather Walls, Nicole Weiss
+9th Grade Team, Longmont High
+“What truly sets this team apart is their genuine care for students. They go above and beyond to ensure our newest Trojans feel welcomed, connected, valued, and confident in their ability to succeed.”
+Watch the video
+Join our team today
+Join a team of over 5,000 employees dedicated to helping students succeed.
+Apply Today
+Featured Stories
+St. Vrain Valley Schools Recognized Among Colorado’s Best Employers for Second Consecutive Year
+For the second consecutive year, St. Vrain Valley Schools has been recognized by Forbes as one of Colorado’s Best Employers, ranking as a top employer in Boulder County and among the state’s highest-ranked employers in education. The continued recognition highlights St. Vrain’s commitment to investing in the exceptional people who…
+St. Vrain Valley Schools
+Teaching: A Career Worth Choosing
+By the end of her first year teaching, Mary Kusbel expected to feel exhausted. Instead, she felt energized. “It’s really easy when you’re on social media to see people focusing on the challenges facing public education or saying teacher burnout is at an all-time high,” Kusbel said. “That made me…
+St. Vrain Valley Schools
+What Does it Mean to be Future-Ready?
+What is the role of public education in a time of rapid change? The World Economic Forum predicts that 65% of children entering kindergarten today will work in job categories that do not yet exist.¹ How can public education prepare students so that by the time they have completed their…
+St. Vrain Valley Schools
+Upcoming Board Meetings
+Jan
+1
+Board of Education Member Events for January
+January 1, 2027 – –
+Jan
+13
+Board of Education Regular Meeting
+January 13, 2027 – 6:00 p.m.
+Jan
+20
+Board of Education Study Session
+January 20, 2027 – 6:00 p.m.
+Previous Board Meetings
+Dec
+16
+Board of Education Study Session
+December 16, 2026 – 6:00 p.m.
+Dec
+9
+Board of Education Regular Meeting
+December 9, 2026 – 6:00 p.m.
+Dec
+4
+Board of Education Board Retreat
+December 4, 2026 – 5:00 p.m.
+All Board Meetings
+District News
+St. Vrain’s P-TEACH Program Receives National Media Attention
+St. Vrain Valley Schools’ Pathways to Teaching (P-TEACH) program is featured in The Washington Post’s Ripple series, highlighting innovative approaches to developing the next generation of educators. Through a partnership with the University of Colorado Denver, P-TEACH provides high school students and aspiring educators with opportunities to earn college credit,…
+St. Vrain Valley Schools
+Superintendent’s Update: A Season of Gratitude and Celebration
+https://vimeo.com/1241007482 In partnership with Make-A-Wish Colorado, the Innovation Center’s student drone performance team traveled to Holyoke to create a special show for Nathaniel, lovingly known as Bubba, and the community that has supported his family. Superintendent’s Update Dear St. Vrain Valley Community, As we close out an outstanding first semester,…
+St. Vrain Valley Schools
+St. Vrain Valley Schools to Launch Student Opportunity Tax Credit Fund in 2027
+St. Vrain Valley Schools is partnering to launch the St. Vrain Student Opportunity Tax Credit Fund, an independent Scholarship Granting Organization (SGO) that will expand access to educational opportunities for students across the district. Beginning Jan. 1, 2027, a new federal tax credit will allow eligible taxpayers to receive a…
+St. Vrain Valley Schools
+All News
+This is the St. Vrain Advantage
+Discover upcoming events, celebrations, and stories from across St. Vrain.
+
+Source: https://www.svvsd.org/
 
 ### Board of Education Study Session
 
