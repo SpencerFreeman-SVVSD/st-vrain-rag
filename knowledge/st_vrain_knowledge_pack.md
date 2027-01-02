@@ -1,5 +1,5 @@
 ---
-generated_at: 2027-01-01T09:36:10.560258-07:00
+generated_at: 2027-01-02T08:16:43.753247-07:00
 source_count: 8
 source_urls:
   - https://www.svvsd.org/wp-sitemap.xml
@@ -20839,7 +20839,7 @@ Source: https://www.svvsd.org/about/board-of-education/board-meetings/2027-board
 ### St. Vrain Valley Schools
 
 - Canonical URL: https://www.svvsd.org/
-- Last modified: 2026-12-31T14:34:06-07:00
+- Last modified: 2027-01-01T14:34:21-07:00
 
 We are the future of America.
 We are providing current and future generations a strong competitive advantage so that all students can achieve success in a globalized world.
